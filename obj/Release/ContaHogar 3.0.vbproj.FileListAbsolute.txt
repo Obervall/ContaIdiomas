@@ -5,9 +5,6 @@ C:\ComptaLlar\Hogar\bin\Release\arm64\SqlServerSpatial170.dll
 C:\ComptaLlar\Hogar\bin\Release\Ajuda_ContaHogar_CAT.pdf
 C:\ComptaLlar\Hogar\bin\Release\Ayuda_ContaHogar_ES.pdf
 C:\ComptaLlar\Hogar\bin\Release\Help_ContaHogar_EN.pdf
-C:\ComptaLlar\Hogar\bin\Release\Manual_Importacion_Bancaria.pdf
-C:\ComptaLlar\Hogar\bin\Release\Manual_Import_Bank_Transactions.pdf
-C:\ComptaLlar\Hogar\bin\Release\Manual_Transaccions_Bancarias.pdf
 C:\ComptaLlar\Hogar\bin\Release\Version.pdf
 C:\ComptaLlar\Hogar\bin\Release\Logo ContaHogar.ico
 C:\ComptaLlar\Hogar\bin\Release\Politica de Privacidad.pdf
@@ -783,3 +780,14 @@ C:\ComptaLlar\Hogar\obj\Release\ContaHogar3.0.exe
 C:\ComptaLlar\Hogar\obj\Release\ContaHogar3.0.pdb
 C:\ComptaLlar\Hogar\obj\Release\ContaHogar.Cabecera.resources
 C:\ComptaLlar\Hogar\bin\Release\Usuarios.mdb
+C:\ComptaLlar\Hogar\bin\Release\Aide_ContaHogar_FR.pdf
+C:\ComptaLlar\Hogar\bin\Release\Ajuda_ContaHogar_PT.pdf
+C:\ComptaLlar\Hogar\bin\Release\Guida_ContaHogar_IT.pdf
+C:\ComptaLlar\Hogar\bin\Release\Hilfe_ContaHogar_DE.pdf
+C:\ComptaLlar\Hogar\bin\Release\Bank_Transactions_Manual_EN.pdf
+C:\ComptaLlar\Hogar\bin\Release\Handbuch_Banktransaktionen_DE.pdf
+C:\ComptaLlar\Hogar\bin\Release\Manuale_Transazioni_Bancarie_IT.pdf
+C:\ComptaLlar\Hogar\bin\Release\Manual_Importacion_Bancaria_ES.pdf
+C:\ComptaLlar\Hogar\bin\Release\Manual_Transaccions_Bancaries_CAT.pdf
+C:\ComptaLlar\Hogar\bin\Release\Manual_Transaçoes_Bancos_PT.pdf
+C:\ComptaLlar\Hogar\bin\Release\Manuel_transactions_bancaires_FR.pdf

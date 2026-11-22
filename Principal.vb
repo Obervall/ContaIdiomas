@@ -628,7 +628,20 @@ Public Class Principal
     "Aide_ContaHogar_FR.pdf",
     "Guida_ContaHogar_IT.pdf",
     "Ajuda_ContaHogar_PT.pdf",
-    "Version.pdf"
+    "Manual_Importacion_Bancaria_ES.pdf",
+    "Manual_Transaccions_Bancaries_CAT.pdf",
+    "Bank_Transactions_Manual_EN.pdf",
+    "Handbuch_Banktransaktionen_DE.pdf",
+    "Manuel_transactions_bancaires_FR.pdf",
+    "Manuale_Transazioni_Bancarie_IT.pdf",
+    "Manual_Transaçoes_Bancos_PT.pdf",
+    "Cronologia_versioni_IT.pdf",
+    "Historial_Versiones_ES.pdf",
+    "Historial_versions_CAT.pdf",
+    "Historico_Versoes_PT.pdf",
+    "Historique_versions_FR.pdf",
+    "Version_History_EN.pdf",
+    "Versionsgeschichte_DE.pdf"
 }
 
         For Each nombrePDF As String In documentosPDF
@@ -2353,9 +2366,12 @@ Public Class Principal
         e.Cancel = False
     End Sub
 
-
     Private Sub BtnHistorialVersiones_Click(sender As Object, e As EventArgs) Handles BtnHistorialVersiones.Click
         HistorialDeVersionesToolStripMenuItem.PerformClick()
+    End Sub
+
+    Private Sub HistorialDeVersionesToolStripMenuItem_Click(sender As Object, e As EventArgs) Handles HistorialDeVersionesToolStripMenuItem.Click
+        AbrirHistorialVersionesInternacional()
     End Sub
 
     Private Sub BtnStore_Click(sender As Object, e As EventArgs) Handles BtnStore.Click
@@ -2381,13 +2397,6 @@ Public Class Principal
             ' Salvavidas por si el PC tuviera la tienda deshabilitada
             MsgBox("No se pudo abrir la Microsoft Store: " & ex.Message, MsgBoxStyle.Exclamation)
         End Try
-    End Sub
-
-    Private Sub HistorialDeVersionesToolStripMenuItem_Click(sender As Object, e As EventArgs) Handles HistorialDeVersionesToolStripMenuItem.Click
-        Dim Proceso As New Process
-        Proceso.StartInfo.FileName = IO.Path.Combine(carpetaDB, "Version.pdf")
-        Proceso.StartInfo.Verb = "open"
-        Proceso.Start()
     End Sub
 
     Private Sub CambiarColorBarraMenu()
