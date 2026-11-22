@@ -351,40 +351,40 @@ Public Class Principal
             End If
 
             ' 2. 🛡️ EL ESCUDO: El candado de los 30 días SOLO muerde si el usuario es de la Store
-            If esInstalacionStore AndAlso My.Settings.LicenciaActivada = False Then
+            'If esInstalacionStore AndAlso My.Settings.LicenciaActivada = False Then
 
-                ' ¿Es la primera vez en la vida que abre el programa? Sembramos la fecha de inicio
-                If My.Settings.FechaPrimerArranque = #1/1/0001# Then
-                    My.Settings.FechaPrimerArranque = Date.Now
-                    My.Settings.Save()
-                End If
-                ' Calculamos matemáticamente cuántos días reales han transcurrido en el disco duro
-                Dim diasEvaluacion As Integer = CInt(DateDiff(DateInterval.Day, My.Settings.FechaPrimerArranque, Date.Now))
-                vDiasRestantesDemoSoftonic = diasEvaluacion
+            '    ' ¿Es la primera vez en la vida que abre el programa? Sembramos la fecha de inicio
+            '    If My.Settings.FechaPrimerArranque = #1/1/0001# Then
+            '        My.Settings.FechaPrimerArranque = Date.Now
+            '        My.Settings.Save()
+            '    End If
+            '    ' Calculamos matemáticamente cuántos días reales han transcurrido en el disco duro
+            '    Dim diasEvaluacion As Integer = CInt(DateDiff(DateInterval.Day, My.Settings.FechaPrimerArranque, Date.Now))
+            '    vDiasRestantesDemoSoftonic = diasEvaluacion
 
-                ' 🪓 EL HACHAZO: Si los días superan el mes de gracia, cerramos el grifo comercial
-                If diasEvaluacion > 30 Then
-                    Dim msgVencido As String = rmse.GetString("PeriodoVencido")
-                    MsgBox(msgVencido, MsgBoxStyle.Critical, rmse.GetString("$this.Text") & " Premium")
+            '    ' 🪓 EL HACHAZO: Si los días superan el mes de gracia, cerramos el grifo comercial
+            '    If diasEvaluacion > 30 Then
+            '        Dim msgVencido As String = rmse.GetString("PeriodoVencido")
+            '        MsgBox(msgVencido, MsgBoxStyle.Critical, rmse.GetString("$this.Text") & " Premium")
 
-                    Dim vinculoProfundo As String = "ms-windows-store://pdp/?ProductId=9mwdq6fk2p72"
-                    Try
-                        System.Diagnostics.Process.Start(New System.Diagnostics.ProcessStartInfo(vinculoProfundo) With {.UseShellExecute = True})
-                    Catch ex As Exception
-                        System.Diagnostics.Process.Start(New System.Diagnostics.ProcessStartInfo("https://microsoft.com") With {.UseShellExecute = True})
-                    End Try
-                    Application.Exit()
-                    Return
-                Else
-                    ' ======================================
-                    ' 🚀 EL CHIVATO VISUAL DE LA REVOLUCIÓN
-                    ' ======================================
-                    ' Si el usuario de la Store está dentro del mes de gracia (días <= 30),
-                    ' invocamos tu función interna para que le pinte arriba en la barra de título (Me.Text)
-                    ' los días restantes en catalán, castellano o inglés de forma 100% elegante.
-                    VerificarPruebaInterna()
-                End If
-            End If
+            '        Dim vinculoProfundo As String = "ms-windows-store://pdp/?ProductId=9mwdq6fk2p72"
+            '        Try
+            '            System.Diagnostics.Process.Start(New System.Diagnostics.ProcessStartInfo(vinculoProfundo) With {.UseShellExecute = True})
+            '        Catch ex As Exception
+            '            System.Diagnostics.Process.Start(New System.Diagnostics.ProcessStartInfo("https://microsoft.com") With {.UseShellExecute = True})
+            '        End Try
+            '        Application.Exit()
+            '        Return
+            '    Else
+            '        ' ======================================
+            '        ' 🚀 EL CHIVATO VISUAL DE LA REVOLUCIÓN
+            '        ' ======================================
+            '        ' Si el usuario de la Store está dentro del mes de gracia (días <= 30),
+            '        ' invocamos tu función interna para que le pinte arriba en la barra de título (Me.Text)
+            '        ' los días restantes en catalán, castellano o inglés de forma 100% elegante.
+            '        VerificarPruebaInterna()
+            '    End If
+            'End If
         Catch ex As Exception
             ' Cortafuegos preventivo
         End Try
@@ -598,13 +598,40 @@ Public Class Principal
         End If
         Me.TsLabelFormulario.Text = resManager.GetString("Usuario") & ": " & txtAvisoBdActiva.Trim() & " " & rmse.GetString("MsgEspera")
 
+        '' =========================================================================
+        '' 🎯 5. SIEMBRA O ACTUALIZACIÓN AUTOMÁTICA DE MANUALES Y HISTORIAL (MSIX)
+        '' =========================================================================
+        'Dim documentosPDF() As String = {"Ayuda_ContaHogar_ES.pdf", "Help_ContaHogar_EN.pdf", "Ajuda_ContaHogar_CAT.pdf", "Version.pdf"}
+
+        'For Each nombrePDF As String In documentosPDF
+        '    ' 🚀 CAMBIO CLAVE: Cambiado de Application.StartupPath a AppDomain.CurrentDomain.BaseDirectory
+        '    Dim rutaOrigenFabrica As String = IO.Path.Combine(AppDomain.CurrentDomain.BaseDirectory, nombrePDF)
+        '    Dim rutaDestinoBunker As String = IO.Path.Combine(carpetaAppOficial, nombrePDF)
+
+        '    Try
+        '        If File.Exists(rutaOrigenFabrica) Then
+        '            File.Copy(rutaOrigenFabrica, rutaDestinoBunker, True)
+        '        End If
+        '    Catch ex As Exception
+        '        ' Cortafuegos silencioso
+        '    End Try
+        'Next
+
         ' =========================================================================
-        ' 🎯 5. SIEMBRA O ACTUALIZACIÓN AUTOMÁTICA DE MANUALES Y HISTORIAL (MSIX)
+        ' 🎯 5. SIEMBRA O ACTUALIZACIÓN AUTOMÁTICA DE MANUALES EN 7 IDIOMAS (MSIX)
         ' =========================================================================
-        Dim documentosPDF() As String = {"Ayuda_ContaHogar_ES.pdf", "Help_ContaHogar_EN.pdf", "Ajuda_ContaHogar_CAT.pdf", "Version.pdf"}
+        Dim documentosPDF() As String = {
+    "Ayuda_ContaHogar_ES.pdf",
+    "Help_ContaHogar_EN.pdf",
+    "Ajuda_ContaHogar_CAT.pdf",
+    "Hilfe_ContaHogar_DE.pdf",
+    "Aide_ContaHogar_FR.pdf",
+    "Guida_ContaHogar_IT.pdf",
+    "Ajuda_ContaHogar_PT.pdf",
+    "Version.pdf"
+}
 
         For Each nombrePDF As String In documentosPDF
-            ' 🚀 CAMBIO CLAVE: Cambiado de Application.StartupPath a AppDomain.CurrentDomain.BaseDirectory
             Dim rutaOrigenFabrica As String = IO.Path.Combine(AppDomain.CurrentDomain.BaseDirectory, nombrePDF)
             Dim rutaDestinoBunker As String = IO.Path.Combine(carpetaAppOficial, nombrePDF)
 
@@ -613,9 +640,10 @@ Public Class Principal
                     File.Copy(rutaOrigenFabrica, rutaDestinoBunker, True)
                 End If
             Catch ex As Exception
-                ' Cortafuegos silencioso
+                ' Cortafuegos silencioso por si el usuario tiene algún PDF abierto
             End Try
         Next
+
 
         ' =========================================================================
         ' 🎨 POSICIONAMIENTO LIMPIO Y SEGURO DE LA VENTANA (¡Simplificado!)

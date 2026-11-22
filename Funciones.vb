@@ -3464,101 +3464,130 @@ Module Funciones
         DgvCuentasBancarias()
     End Sub
 
+    'Public Sub AbrirSelectorAyudaInternacional()
+    '    ' =========================================================================
+    '    ' 🚀 REPARADO MODO MAESTRO: SELECTOR DE AYUDA CON CIERRE DE ASPA SEGURO (MSIX)
+    '    ' =========================================================================
+    '    Dim frm As New Form()
+    '    Dim lbl As New Label()
+    '    Dim btnES As New Button()
+    '    Dim btnEN As New Button()
+    '    Dim btnCAT As New Button()
+    '    Dim btnCancelar As New Button() ' 🚀 Nuevo botón de escape físico
+
+    '    ' Extraemos los letreros traducidos desde tu resManager
+    '    Dim txtTitulo As String = resManager.GetString("Ayuda")
+    '    If String.IsNullOrEmpty(txtTitulo) Then txtTitulo = "Help Manual"
+
+    '    Dim txtMensaje As String = resManager.GetString("SeleccioneIdiomaAyuda") & ":"
+    '    If String.IsNullOrEmpty(txtMensaje) Then txtMensaje = "Please select your preferred language for the help manual:"
+
+    '    Dim txtCancelar As String = resManager.GetString("Cancelar")
+    '    If String.IsNullOrEmpty(txtCancelar) Then txtCancelar = "Cancel"
+
+    '    frm.Text = txtTitulo
+    '    lbl.Text = txtMensaje
+
+    '    btnES.Text = "Español (PDF)"
+    '    btnEN.Text = "English (PDF)"
+    '    btnCAT.Text = "Català (PDF)"
+    '    btnCancelar.Text = txtCancelar
+
+    '    ' 🎯 LA CLAVE DEL CAMBIO RELACIONAL:
+    '    ' Asignamos respuestas lógicas únicas para cada idioma. Dejamos DialogResult.Cancel 
+    '    ' en exclusiva para el botón Cancelar y la X de la ventana, desvinculándolo del catalán.
+    '    btnES.DialogResult = DialogResult.Yes      ' Castellano -> Yes
+    '    btnEN.DialogResult = DialogResult.No       ' Inglés -> No
+    '    btnCAT.DialogResult = DialogResult.OK       ' Catalán -> OK
+    '    btnCancelar.DialogResult = DialogResult.Cancel ' Cancelar / Aspa X -> Cancel
+
+    '    ' --- Estética geométrica simétrica ajustada para 4 botones ---
+    '    frm.Size = New Size(540, 180) ' Ampliamos un poco el ancho del lienzo
+    '    frm.FormBorderStyle = FormBorderStyle.FixedDialog
+    '    frm.MaximizeBox = False
+    '    frm.MinimizeBox = False
+    '    frm.StartPosition = FormStartPosition.CenterScreen
+
+    '    lbl.SetBounds(20, 20, 500, 30)
+    '    lbl.Font = New Font(lbl.Font.FontFamily, 10, FontStyle.Regular)
+
+    '    ' Repartimos los 4 botones comerciales de forma equidistante en tu pantalla
+    '    btnES.SetBounds(20, 75, 110, 35)
+    '    btnEN.SetBounds(145, 75, 110, 35)
+    '    btnCAT.SetBounds(270, 75, 110, 35)
+    '    btnCancelar.SetBounds(395, 75, 110, 35)
+
+    '    frm.Controls.AddRange(New Control() {lbl, btnES, btnEN, btnCAT, btnCancelar})
+    '    frm.CancelButton = btnCancelar ' Si pulsan la tecla ESC del teclado, también saldrá en paz
+
+    '    ' ===========================================================
+    '    ' 🚀 CONFIGURACIÓN DE ACCIONES DINÁMICAS INMUNES AL ANTIVIRUS
+    '    ' ===========================================================
+    '    ' 1. Sabor de Boca Español: Al pulsar, arrastra el PDF al búnker seguro de AppData
+    '    AddHandler btnES.Click, Sub(s, ev)
+    '                                EjecutarPDFIdiomasSeguro("Ayuda_ContaHogar_ES.pdf")
+    '                                frm.Close()
+    '                            End Sub
+
+    '    ' 2. Sabor de Boca Catalán: Clonación e inicio libre de alertas visuales
+    '    AddHandler btnCAT.Click, Sub(s, ev)
+    '                                 EjecutarPDFIdiomasSeguro("Ajuda_ContaHogar_CAT.pdf")
+    '                                 frm.Close()
+    '                             End Sub
+
+    '    ' 3. Sabor de Boca Inglés: Apertura fina como la seda en el navegador internacional
+    '    AddHandler btnEN.Click, Sub(s, ev)
+    '                                EjecutarPDFIdiomasSeguro("Help_ContaHogar_EN.pdf")
+    '                                frm.Close()
+    '                            End Sub
+
+    '    ' Enfoque dinámico inteligente: asignamos el botón por defecto adaptado al mercado internacional
+    '    Dim culturaActiva As String = My.Settings.CulturaUsuario.ToString().Trim().ToLower()
+    '    If culturaActiva = "ca" Then
+    '        frm.AcceptButton = btnCAT
+    '        btnCAT.Focus()
+    '    ElseIf culturaActiva = "es" Then
+    '        frm.AcceptButton = btnES
+    '        btnES.Focus()
+    '    Else
+    '        ' Si el idioma es inglés ("en") o cualquiera de los nuevos (de, fr, it, pt), 
+    '        ' ponemos el foco por defecto en el botón de Inglés como estándar global.
+    '        frm.AcceptButton = btnEN
+    '        btnEN.Focus()
+    '    End If
+
+    '    ' Desplegamos la ventana modal en el monitor y capturamos la respuesta
+    '    Dim resultado As DialogResult = frm.ShowDialog()
+    '    frm.Dispose()
+    'End Sub
+
     Public Sub AbrirSelectorAyudaInternacional()
-        ' =========================================================================
-        ' 🚀 REPARADO MODO MAESTRO: SELECTOR DE AYUDA CON CIERRE DE ASPA SEGURO (MSIX)
-        ' =========================================================================
-        Dim frm As New Form()
-        Dim lbl As New Label()
-        Dim btnES As New Button()
-        Dim btnEN As New Button()
-        Dim btnCAT As New Button()
-        Dim btnCancelar As New Button() ' 🚀 Nuevo botón de escape físico
+        ' Detectamos el código de idioma activo de 2 letras ("es", "ca", "en", "de", "fr", "it", "pt")
+        Dim idiomaActivo As String = My.Settings.CulturaUsuario.ToString().Trim().ToLower()
+        If idiomaActivo.Length > 2 Then idiomaActivo = idiomaActivo.Substring(0, 2)
 
-        ' Extraemos los letreros traducidos desde tu resManager
-        Dim txtTitulo As String = resManager.GetString("Ayuda")
-        If String.IsNullOrEmpty(txtTitulo) Then txtTitulo = "Help Manual"
+        Dim archivoManual As String
 
-        Dim txtMensaje As String = resManager.GetString("SeleccioneIdiomaAyuda") & ":"
-        If String.IsNullOrEmpty(txtMensaje) Then txtMensaje = "Please select your preferred language for the help manual:"
+        Select Case idiomaActivo
+            Case "es"
+                archivoManual = "Ayuda_ContaHogar_ES.pdf"
+            Case "ca"
+                archivoManual = "Ajuda_ContaHogar_CAT.pdf"
+            Case "de"
+                archivoManual = "Hilfe_ContaHogar_DE.pdf"
+            Case "fr"
+                archivoManual = "Aide_ContaHogar_FR.pdf"
+            Case "it"
+                archivoManual = "Guida_ContaHogar_IT.pdf"
+            Case "pt"
+                archivoManual = "Ajuda_ContaHogar_PT.pdf"
+            Case Else
+                ' Para "en" o cualquier otro idioma internacional, abrimos el manual en inglés
+                archivoManual = "Help_ContaHogar_EN.pdf"
+        End Select
 
-        Dim txtCancelar As String = resManager.GetString("Cancelar")
-        If String.IsNullOrEmpty(txtCancelar) Then txtCancelar = "Cancel"
-
-        frm.Text = txtTitulo
-        lbl.Text = txtMensaje
-
-        btnES.Text = "Español (PDF)"
-        btnEN.Text = "English (PDF)"
-        btnCAT.Text = "Català (PDF)"
-        btnCancelar.Text = txtCancelar
-
-        ' 🎯 LA CLAVE DEL CAMBIO RELACIONAL:
-        ' Asignamos respuestas lógicas únicas para cada idioma. Dejamos DialogResult.Cancel 
-        ' en exclusiva para el botón Cancelar y la X de la ventana, desvinculándolo del catalán.
-        btnES.DialogResult = DialogResult.Yes      ' Castellano -> Yes
-        btnEN.DialogResult = DialogResult.No       ' Inglés -> No
-        btnCAT.DialogResult = DialogResult.OK       ' Catalán -> OK
-        btnCancelar.DialogResult = DialogResult.Cancel ' Cancelar / Aspa X -> Cancel
-
-        ' --- Estética geométrica simétrica ajustada para 4 botones ---
-        frm.Size = New Size(540, 180) ' Ampliamos un poco el ancho del lienzo
-        frm.FormBorderStyle = FormBorderStyle.FixedDialog
-        frm.MaximizeBox = False
-        frm.MinimizeBox = False
-        frm.StartPosition = FormStartPosition.CenterScreen
-
-        lbl.SetBounds(20, 20, 500, 30)
-        lbl.Font = New Font(lbl.Font.FontFamily, 10, FontStyle.Regular)
-
-        ' Repartimos los 4 botones comerciales de forma equidistante en tu pantalla
-        btnES.SetBounds(20, 75, 110, 35)
-        btnEN.SetBounds(145, 75, 110, 35)
-        btnCAT.SetBounds(270, 75, 110, 35)
-        btnCancelar.SetBounds(395, 75, 110, 35)
-
-        frm.Controls.AddRange(New Control() {lbl, btnES, btnEN, btnCAT, btnCancelar})
-        frm.CancelButton = btnCancelar ' Si pulsan la tecla ESC del teclado, también saldrá en paz
-
-        ' ===========================================================
-        ' 🚀 CONFIGURACIÓN DE ACCIONES DINÁMICAS INMUNES AL ANTIVIRUS
-        ' ===========================================================
-        ' 1. Sabor de Boca Español: Al pulsar, arrastra el PDF al búnker seguro de AppData
-        AddHandler btnES.Click, Sub(s, ev)
-                                    EjecutarPDFIdiomasSeguro("Ayuda_ContaHogar_ES.pdf")
-                                    frm.Close()
-                                End Sub
-
-        ' 2. Sabor de Boca Catalán: Clonación e inicio libre de alertas visuales
-        AddHandler btnCAT.Click, Sub(s, ev)
-                                     EjecutarPDFIdiomasSeguro("Ajuda_ContaHogar_CAT.pdf")
-                                     frm.Close()
-                                 End Sub
-
-        ' 3. Sabor de Boca Inglés: Apertura fina como la seda en el navegador internacional
-        AddHandler btnEN.Click, Sub(s, ev)
-                                    EjecutarPDFIdiomasSeguro("Help_ContaHogar_EN.pdf")
-                                    frm.Close()
-                                End Sub
-
-        ' Enfoque dinámico inteligente: asignamos el botón por defecto adaptado al mercado internacional
-        Dim culturaActiva As String = My.Settings.CulturaUsuario.ToString().Trim().ToLower()
-        If culturaActiva = "ca" Then
-            frm.AcceptButton = btnCAT
-            btnCAT.Focus()
-        ElseIf culturaActiva = "es" Then
-            frm.AcceptButton = btnES
-            btnES.Focus()
-        Else
-            ' Si el idioma es inglés ("en") o cualquiera de los nuevos (de, fr, it, pt), 
-            ' ponemos el foco por defecto en el botón de Inglés como estándar global.
-            frm.AcceptButton = btnEN
-            btnEN.Focus()
-        End If
-
-        ' Desplegamos la ventana modal en el monitor y capturamos la respuesta
-        Dim resultado As DialogResult = frm.ShowDialog()
-        frm.Dispose()
+        ' Ejecutamos directamente el PDF correspondiente sin ventanas intermedias
+        EjecutarPDFIdiomasSeguro(archivoManual)
     End Sub
 
     Public Sub AbrirSelectorManualImportarBancoInternacional()
