@@ -124,47 +124,47 @@
     <value>REVENU</value>
   </data>
   <data name="Label6.Text" xml:space="preserve">
-    <value>Note:</value>
+    <value>Note :</value>
   </data>
   <data name="Label4.Text" xml:space="preserve">
-    <value>Description:</value>
+    <value>Description :</value>
   </data>
   <data name="Label3.Text" xml:space="preserve">
-    <value>Nom:</value>
+    <value>Nom :</value>
   </data>
   <data name="Label2.Text" xml:space="preserve">
     <value>Type :</value>
   </data>
   <data name="GroupBox1.Text" xml:space="preserve">
-    <value>Données du concept comptable: </value>
+    <value>Détails de la catégorie : </value>
   </data>
   <data name="BtnCancelar.Text" xml:space="preserve">
     <value>Annuler</value>
   </data>
   <data name="BtnAceptar.Text" xml:space="preserve">
-    <value>Accepter</value>
+    <value>OK</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Nouveau concept comptable</value>
+    <value>Nouvelle catégorie comptable</value>
   </data>
   <data name="SeleccionarTipo" xml:space="preserve">
-    <value>Sélectionnez le type de concept comptable</value>
+    <value>Sélectionnez le type de catégorie</value>
   </data>
   <data name="IntroducirDescripcion" xml:space="preserve">
-    <value>Entrez une description pour le concept comptable</value>
+    <value>Saisissez une description pour la catégorie</value>
   </data>
   <data name="MsgNombre" xml:space="preserve">
-    <value>Entrez un code pour identifier le concept comptable.
-Ils peuvent être des Nombres (1,2,3,4..) ou des Lettres
-(Plus recommandé... Loisirs, voiture, loyer, salaire,...)</value>
+    <value>Saisissez un code pour identifier la catégorie.
+Utilisez des chiffres (1,2,3,4...) ou des lettres.
+(De préférence : Loisirs, Auto, Loyer, Salaire,...)</value>
   </data>
   <data name="NoNombreSaldo" xml:space="preserve">
-    <value>Impossible de créer un Concept avec le nom SOLDE</value>
+    <value>Impossible de créer une catégorie nommée SALDO</value>
   </data>
   <data name="YaExisteConcepto" xml:space="preserve">
-    <value>existe déjà dans Accounting Concepts</value>
+    <value>existe déjà dans les catégories comptables</value>
   </data>
   <data name="MsgDatosNombre" xml:space="preserve">
-    <value>Il n’y a AUCUNE donnée sur Name...</value>
+    <value>Le nom est obligatoire</value>
   </data>
 </root>

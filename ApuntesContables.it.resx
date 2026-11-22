@@ -118,49 +118,49 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="Label1.Text" xml:space="preserve">
-    <value>Reg.:</value>
+    <value>Rec.:</value>
   </data>
   <data name="GroupBox1.Text" xml:space="preserve">
     <value>Record</value>
   </data>
   <data name="GroupBox2.Text" xml:space="preserve">
-    <value>Edizione</value>
+    <value>Modifica</value>
   </data>
   <data name="GroupBox3.Text" xml:space="preserve">
-    <value>Rapporti</value>
+    <value>Report</value>
   </data>
   <data name="BtnSalir.Text" xml:space="preserve">
-    <value>Esci</value>
+    <value>Chiudi</value>
   </data>
   <data name="Label3.Text" xml:space="preserve">
-    <value>Conteggio:</value>
+    <value>Conto:</value>
   </data>
   <data name="GroupBox4.Text" xml:space="preserve">
-    <value>Resoconti</value>
+    <value>Conti</value>
   </data>
   <data name="Label4.Text" xml:space="preserve">
-    <value>Concetto:</value>
+    <value>Categoria:</value>
   </data>
   <data name="GroupBox5.Text" xml:space="preserve">
-    <value>Concetti</value>
+    <value>Categorie</value>
   </data>
   <data name="Label6.Text" xml:space="preserve">
-    <value>Fino a:</value>
+    <value>Al:</value>
   </data>
   <data name="Label5.Text" xml:space="preserve">
-    <value>Da:</value>
+    <value>Dal:</value>
   </data>
   <data name="GroupBox6.Text" xml:space="preserve">
     <value>Date</value>
   </data>
   <data name="Label9.Text" xml:space="preserve">
-    <value>Bilanciamento:</value>
+    <value>Saldo:</value>
   </data>
   <data name="Label8.Text" xml:space="preserve">
-    <value>Spese:</value>
+    <value>Uscite:</value>
   </data>
   <data name="Label7.Text" xml:space="preserve">
-    <value>Reddito:</value>
+    <value>Entrate:</value>
   </data>
   <data name="GroupBox7.Text" xml:space="preserve">
     <value>Totali</value>
@@ -169,74 +169,74 @@
     <value>Navigazione</value>
   </data>
   <data name="LblApuntes.Text" xml:space="preserve">
-    <value>NOTE</value>
+    <value>MOVIMENTI</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Note contabili</value>
+    <value>Movimenti contabili</value>
   </data>
   <data name="ToolTipLabelApuntes" xml:space="preserve">
-    <value>Elimina: Elimina le righe selezionate
-Con F5: Filtra per descrizione
-Con F6: Aggiorna la griglia delle note e rimuovi i filtri</value>
+    <value>Canc: elimina le righe selezionate
+F5: filtra per descrizione
+F6: aggiorna i movimenti e rimuovi i filtri</value>
   </data>
   <data name="EliminarApuntes" xml:space="preserve">
-    <value>Note cancellate!!</value>
+    <value>Movimenti eliminati!</value>
   </data>
   <data name="EliminarApuntesError" xml:space="preserve">
-    <value>Errore nell'eliminazione delle voci relative al concetto contabile</value>
+    <value>Impossibile eliminare i movimenti della categoria</value>
   </data>
   <data name="ToolTipListBox" xml:space="preserve">
-    <value>Con il tasto Esc: Chiudi la lista</value>
+    <value>Esc: chiudi elenco</value>
   </data>
   <data name="ToolTipChekedList" xml:space="preserve">
-    <value>Open Concept List per selezione multipla</value>
+    <value>Apri l’elenco per selezionare più categorie</value>
   </data>
   <data name="ToolTipFechas" xml:space="preserve">
-    <value>Abilita o disabilita l'accesso ai dati prima dell'anno fiscale in corso</value>
+    <value>Abilita o disabilita l’accesso agli esercizi precedenti</value>
   </data>
   <data name="ToolTipExcel" xml:space="preserve">
-    <value>Esporta le note in Excel</value>
+    <value>Esporta movimenti in Excel</value>
   </data>
   <data name="ToolTipAumentar" xml:space="preserve">
-    <value>Aumenta la dimensione del font</value>
+    <value>Aumenta dimensione testo</value>
   </data>
   <data name="ToolTipNormal" xml:space="preserve">
-    <value>Ripristina la misurazione Fomt</value>
+    <value>Ripristina dimensione testo</value>
   </data>
   <data name="ToolTipF5" xml:space="preserve">
     <value>Filtra per descrizione</value>
   </data>
   <data name="ToolTipTraspasar" xml:space="preserve">
-    <value>Trasferimento da un account all'altro</value>
+    <value>Trasferisci tra conti</value>
   </data>
   <data name="MsgText3" xml:space="preserve">
-    <value>Vari concetti selezionati</value>
+    <value>Più categorie selezionate</value>
   </data>
   <data name="MsgText4" xml:space="preserve">
-    <value>VARI CONCETTI</value>
+    <value>PIÙ CATEGORIE</value>
   </data>
   <data name="MsgText2" xml:space="preserve">
-    <value>Introduzione delle Note</value>
+    <value>Inserisci movimenti</value>
   </data>
   <data name="MsgText1" xml:space="preserve">
-    <value>Avviso di filtro</value>
+    <value>Avviso filtri</value>
   </data>
   <data name="RutaExcelExiste" xml:space="preserve">
-    <value>Il percorso C esiste già:\HomeAccount3.0\Excel</value>
+    <value>Cartella già esistente: C:\ContaHogar3.0\Excel</value>
   </data>
   <data name="RutaExcelCreada" xml:space="preserve">
-    <value>Percorso C:\HomeAccount3.0\Excel, creato</value>
+    <value>Cartella creata: C:\ContaHogar3.0\Excel</value>
   </data>
   <data name="MsgAviso1" xml:space="preserve">
-    <value>Ci sono diversi concetti selezionati.
-Filtra prima per account e date,
-poi da Concetti Vari</value>
+    <value>Sono selezionate più categorie.
+Filtra prima per conti e date,
+poi per categorie.</value>
   </data>
   <data name="MsgSaldos1" xml:space="preserve">
-    <value>I saldi iniziali NON possono essere saldati</value>
+    <value>Non puoi eliminare i saldi iniziali</value>
   </data>
   <data name="MsgSaldos2" xml:space="preserve">
-    <value>I saldi iniziali NON possono essere modificati</value>
+    <value>Non puoi modificare i saldi iniziali</value>
   </data>
   <data name="ArchivosDeExcel" xml:space="preserve">
     <value>File Excel</value>
@@ -245,49 +245,49 @@ poi da Concetti Vari</value>
     <value>Tutti i file</value>
   </data>
   <data name="ExportacionCompletada" xml:space="preserve">
-    <value>Esportazione completata con successo</value>
+    <value>Esportazione completata</value>
   </data>
   <data name="ErrorExportacion" xml:space="preserve">
-    <value>Esportazione di errori</value>
+    <value>Esportazione non riuscita</value>
   </data>
   <data name="AbrirArchivo" xml:space="preserve">
-    <value>Vuoi aprire subito il file Excel generato?</value>
+    <value>Aprire ora il file Excel generato?</value>
   </data>
   <data name="ErrorAbrirArchivo" xml:space="preserve">
-    <value>Non è stato possibile aprire Excel automaticamente</value>
+    <value>Impossibile aprire automaticamente il file Excel</value>
   </data>
   <data name="ToolTipImportarBanco" xml:space="preserve">
-    <value>Estratto conto della Banca di Importazione</value>
+    <value>Importa estratto conto</value>
   </data>
   <data name="SeleccionaExtracto" xml:space="preserve">
-    <value>Seleziona l'estratto conto Excel della tua banca</value>
+    <value>Seleziona l’estratto conto in formato Excel</value>
   </data>
   <data name="ProcederaAnalizarArchivo" xml:space="preserve">
-    <value>L'Archivio sarà analizzato</value>
+    <value>Il file verrà analizzato</value>
   </data>
   <data name="ImportacionBancaria" xml:space="preserve">
     <value>Importazione bancaria</value>
   </data>
   <data name="ErrorAbrirExcelBanco" xml:space="preserve">
-    <value>Errore nell'apertura del file bancario</value>
+    <value>Impossibile aprire il file bancario</value>
   </data>
   <data name="ErrorDesmenuzarCuenta" xml:space="preserve">
-    <value>Ricerca o suddivisione degli errori Note del conto</value>
+    <value>Impossibile trovare o analizzare le note del conto</value>
   </data>
   <data name="NoSeEncuentraManualPdf" xml:space="preserve">
-    <value>Il file PDF del Manuale non si trovava nella cartella dell'applicazione</value>
+    <value>Il manuale PDF non è stato trovato nella cartella dell’applicazione</value>
   </data>
   <data name="ErrorAbrirManual" xml:space="preserve">
-    <value>Errore nell'apertura del Manuale PDF</value>
+    <value>Impossibile aprire il manuale PDF</value>
   </data>
   <data name="NoTieneCoordenadasProcesarExcel" xml:space="preserve">
-    <value>Questo Account NON ha coordinate né il formato corretto (1,1,1,1,1).
-Se hai bisogno di aiuto, tocca il pulsante PDF adiacente.</value>
+    <value>Le coordinate di questo conto sono assenti o non rispettano il formato (1,1,1,1,1).
+Per assistenza, fai clic sul pulsante PDF accanto.</value>
   </data>
   <data name="ToolTipManualBancarioPdf" xml:space="preserve">
-    <value>Scarica il manuale di aiuto</value>
+    <value>Scarica la guida</value>
   </data>
   <data name="Label2.Text" xml:space="preserve">
-    <value>* Clicca con il tasto destro su una descrizione per filtrare - F6 per rimuovere i filtri.</value>
+    <value>* Clic destro su una descrizione per filtrare - F6 per rimuovere i filtri.</value>
   </data>
 </root>

@@ -131,7 +131,7 @@
     <value>79, 24</value>
   </data>
   <data name="MantenimientosToolStripMenuItem.Text" xml:space="preserve">
-    <value>&amp;Wartung</value>
+    <value>Verwalten</value>
   </data>
   <data name="ApuntesToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
     <value>75, 24</value>
@@ -155,7 +155,7 @@
     <value>96, 24</value>
   </data>
   <data name="HerramientasToolStripMenuItem.Text" xml:space="preserve">
-    <value>Tools</value>
+    <value>Werkzeuge</value>
   </data>
   <data name="AyudaToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
     <value>55, 24</value>
@@ -170,7 +170,7 @@
     <value>Aktuelle Version: Verfügbare Version</value>
   </data>
   <data name="BarraDeMenu.Text" xml:space="preserve">
-    <value>Menüleiste</value>
+    <value>BarraDeMenu</value>
   </data>
   <data name="CambiarEjercicioActivoToolStripMenuItem.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
@@ -195,10 +195,10 @@
     <value>231, 26</value>
   </data>
   <data name="CambiarEjercicioActivoToolStripMenuItem.Text" xml:space="preserve">
-    <value>Aktive Übung ändern</value>
+    <value>Buchungsjahr wechseln</value>
   </data>
   <data name="CambiarEjercicioActivoToolStripMenuItem.ToolTipText" xml:space="preserve">
-    <value>Aktive Übung ändern</value>
+    <value>Buchungsjahr wechseln</value>
   </data>
   <data name="PreferenciasToolStripMenuItem.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
@@ -216,10 +216,10 @@
     <value>231, 26</value>
   </data>
   <data name="PreferenciasToolStripMenuItem.Text" xml:space="preserve">
-    <value>Präferenzen</value>
+    <value>Einstellungen</value>
   </data>
   <data name="PreferenciasToolStripMenuItem.ToolTipText" xml:space="preserve">
-    <value>Präferenzen</value>
+    <value>Einstellungen</value>
   </data>
   <data name="SalirToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
     <value>228, 6</value>
@@ -237,19 +237,19 @@
     <value>231, 26</value>
   </data>
   <data name="SalirMenu.Text" xml:space="preserve">
-    <value>Beenden</value>
+    <value>Schließen</value>
   </data>
   <data name="SalirMenu.ToolTipText" xml:space="preserve">
-    <value>Anwendung beenden</value>
+    <value>Ausstiegsantrag</value>
   </data>
   <data name="BarraDeHerramientasMenu.Size" type="System.Drawing.Size, System.Drawing">
     <value>258, 26</value>
   </data>
   <data name="BarraDeHerramientasMenu.Text" xml:space="preserve">
-    <value>Symbolleiste</value>
+    <value>Toolbar</value>
   </data>
   <data name="BarraDeHerramientasMenu.ToolTipText" xml:space="preserve">
-    <value>Symbolleiste ein-/ausblenden</value>
+    <value>Symbolleiste ausblenden/anzeigen</value>
   </data>
   <data name="BarraDeEstadoMenu.Size" type="System.Drawing.Size, System.Drawing">
     <value>258, 26</value>
@@ -267,7 +267,7 @@
     <value>Bar und Menü mit Farben</value>
   </data>
   <data name="BarraYMenuConColores.ToolTipText" xml:space="preserve">
-    <value>Farben in der Leiste und im Menü ausblenden/anzeigen</value>
+    <value>Farben in Leiste und Menü anzeigen</value>
   </data>
   <data name="ConceptosContablesToolStripMenuItem.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
@@ -281,10 +281,10 @@
     <value>250, 26</value>
   </data>
   <data name="ConceptosContablesToolStripMenuItem.Text" xml:space="preserve">
-    <value>Buchhaltungskonzepte</value>
+    <value>Buchungskategorien</value>
   </data>
   <data name="ConceptosContablesToolStripMenuItem.ToolTipText" xml:space="preserve">
-    <value>Buchhaltungskonzepte hinzufügen, bearbeiten, löschen oder einsehen</value>
+    <value>Buchungskategorien hinzufügen, bearbeiten, löschen oder anzeigen</value>
   </data>
   <data name="CuentasToolStripMenuItem.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
@@ -301,7 +301,7 @@
     <value>250, 26</value>
   </data>
   <data name="CuentasToolStripMenuItem.ToolTipText" xml:space="preserve">
-    <value>Hinzufügen, Bearbeiten, Löschen oder Bankkonten</value>
+    <value>Bankkonten hinzufügen, bearbeiten, löschen oder anzeigen</value>
   </data>
   <data name="TiposDeCuentasToolStripMenuItem.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
@@ -328,10 +328,10 @@
     <value>289, 26</value>
   </data>
   <data name="VerApuntesToolStripMenuItem.Text" xml:space="preserve">
-    <value>Siehe Notizen</value>
+    <value>Buchungen anzeigen</value>
   </data>
   <data name="VerApuntesToolStripMenuItem.ToolTipText" xml:space="preserve">
-    <value>Notizen hinzufügen, bearbeiten, löschen oder einsehen</value>
+    <value>Buchungen hinzufügen, bearbeiten, löschen oder anzeigen</value>
   </data>
   <data name="IntroducirApuntesToolStripMenuItem.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
@@ -345,10 +345,10 @@
     <value>289, 26</value>
   </data>
   <data name="IntroducirApuntesToolStripMenuItem.Text" xml:space="preserve">
-    <value>Geben Sie Notizen ein</value>
+    <value>Buchungen erfassen</value>
   </data>
   <data name="IntroducirApuntesToolStripMenuItem.ToolTipText" xml:space="preserve">
-    <value>Geben Sie mehrere Buchhaltungsnotizen hintereinander ein</value>
+    <value>Mehrere Buchungen nacheinander erfassen</value>
   </data>
   <data name="IntroducirTraspasosToolStripMenuItem.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
@@ -363,10 +363,10 @@
     <value>289, 26</value>
   </data>
   <data name="IntroducirTraspasosToolStripMenuItem.Text" xml:space="preserve">
-    <value>Geben Sie Überweisungen ein</value>
+    <value>Umbuchungen erfassen</value>
   </data>
   <data name="IntroducirTraspasosToolStripMenuItem.ToolTipText" xml:space="preserve">
-    <value>Geben Sie Überweisungen zwischen Konten ein</value>
+    <value>Umbuchungen zwischen Konten erfassen</value>
   </data>
   <data name="ToolStripSeparator1.Size" type="System.Drawing.Size, System.Drawing">
     <value>286, 6</value>
@@ -387,10 +387,10 @@
     <value>289, 26</value>
   </data>
   <data name="ApuntesPeriodicosToolStripMenuItem.Text" xml:space="preserve">
-    <value>Übliche Notizen</value>
+    <value>Wiederkehrende Buchungen</value>
   </data>
   <data name="ApuntesPeriodicosToolStripMenuItem.ToolTipText" xml:space="preserve">
-    <value>Häufig verwendete Notizen hinzufügen, bearbeiten, löschen oder anzeigen</value>
+    <value>Wiederkehrende Buchungen hinzufügen, bearbeiten, löschen oder anzeigen</value>
   </data>
   <data name="IntroducirDaToolStripMenuItem.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
@@ -404,10 +404,10 @@
     <value>273, 26</value>
   </data>
   <data name="IntroducirDaToolStripMenuItem.Text" xml:space="preserve">
-    <value>Geben Sie Budgetdaten ein</value>
+    <value>Budgets erfassen</value>
   </data>
   <data name="IntroducirDaToolStripMenuItem.ToolTipText" xml:space="preserve">
-    <value>Geben Sie Beträge für Budgets ein</value>
+    <value>Budgetbeträge eingeben</value>
   </data>
   <data name="VerDesviaciónPresupuestosToolStripMenuItem.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
@@ -422,10 +422,10 @@
     <value>273, 26</value>
   </data>
   <data name="VerDesviaciónPresupuestosToolStripMenuItem.Text" xml:space="preserve">
-    <value>Siehe Budgetabweichung</value>
+    <value>Budgetabweichung anzeigen</value>
   </data>
   <data name="VerDesviaciónPresupuestosToolStripMenuItem.ToolTipText" xml:space="preserve">
-    <value>Budgetdiagramm und Abweichung anzeigen</value>
+    <value>Diagramm und Werte zur Budgetabweichung anzeigen</value>
   </data>
   <data name="ListadosDeApuntesToolStripMenuItem.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
@@ -439,25 +439,25 @@
     <value>347, 26</value>
   </data>
   <data name="ListadosDeApuntesToolStripMenuItem.Text" xml:space="preserve">
-    <value>Notizlisten</value>
+    <value>Buchungsberichte</value>
   </data>
   <data name="OrdenadoPorFechasToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
     <value>356, 26</value>
   </data>
   <data name="OrdenadoPorFechasToolStripMenuItem.Text" xml:space="preserve">
-    <value>Sortiert nach Datum</value>
+    <value>Nach Datum</value>
   </data>
   <data name="OrdenadoPorConceptosToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
     <value>356, 26</value>
   </data>
   <data name="OrdenadoPorConceptosToolStripMenuItem.Text" xml:space="preserve">
-    <value>Sortiert nach Konzepten</value>
+    <value>Nach Kategorie</value>
   </data>
   <data name="OrdenadoporImportesToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
     <value>356, 26</value>
   </data>
   <data name="OrdenadoporImportesToolStripMenuItem.Text" xml:space="preserve">
-    <value>Nach Beträgen sortiert</value>
+    <value>Nach Betrag</value>
   </data>
   <data name="ToolStripSeparator11.Size" type="System.Drawing.Size, System.Drawing">
     <value>353, 6</value>
@@ -466,19 +466,19 @@
     <value>356, 26</value>
   </data>
   <data name="SoloIngresosOrdenadoPorFechasToolStripMenuItem.Text" xml:space="preserve">
-    <value>Einkommen nur nach Datum sortiert</value>
+    <value>Nur Einnahmen – nach Datum</value>
   </data>
   <data name="SoloIngresosOrdenadoPorConceptosToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
     <value>356, 26</value>
   </data>
   <data name="SoloIngresosOrdenadoPorConceptosToolStripMenuItem.Text" xml:space="preserve">
-    <value>Einkommen nur nach Konzepten sortiert</value>
+    <value>Nur Einnahmen – nach Kategorie</value>
   </data>
   <data name="SoloIngresosOrdenadoPorImportesToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
     <value>356, 26</value>
   </data>
   <data name="SoloIngresosOrdenadoPorImportesToolStripMenuItem.Text" xml:space="preserve">
-    <value>Einkommen nur nach Beträgen sortiert</value>
+    <value>Nur Einnahmen – nach Betrag</value>
   </data>
   <data name="ToolStripSeparator12.Size" type="System.Drawing.Size, System.Drawing">
     <value>353, 6</value>
@@ -487,19 +487,19 @@
     <value>356, 26</value>
   </data>
   <data name="SoloGastosOrdenadoPorFechasToolStripMenuItem.Text" xml:space="preserve">
-    <value>Nur Ausgaben, sortiert nach Datum</value>
+    <value>Nur Ausgaben – nach Datum</value>
   </data>
   <data name="SoloGastosOrdenadoPorConceptosToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
     <value>356, 26</value>
   </data>
   <data name="SoloGastosOrdenadoPorConceptosToolStripMenuItem.Text" xml:space="preserve">
-    <value>Nur Ausgaben, sortiert nach Konzepten</value>
+    <value>Nur Ausgaben – nach Kategorie</value>
   </data>
   <data name="SoloGastosOrdenadoPorImportesToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
     <value>356, 26</value>
   </data>
   <data name="SoloGastosOrdenadoPorImportesToolStripMenuItem.Text" xml:space="preserve">
-    <value>Nur Ausgaben, sortiert nach Beträgen</value>
+    <value>Nur Ausgaben – nach Betrag</value>
   </data>
   <data name="ListadosDeApuntesPeriodicosToolStripMenuItem.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
@@ -514,25 +514,25 @@
     <value>347, 26</value>
   </data>
   <data name="ListadosDeApuntesPeriodicosToolStripMenuItem.Text" xml:space="preserve">
-    <value>Liste der üblichen Notizen</value>
+    <value>Berichte zu Dauerbuchungen</value>
   </data>
   <data name="OrdenadoPorFechasToolStripMenuItem1.Size" type="System.Drawing.Size, System.Drawing">
     <value>356, 26</value>
   </data>
   <data name="OrdenadoPorFechasToolStripMenuItem1.Text" xml:space="preserve">
-    <value>Sortiert nach Datum</value>
+    <value>Nach Datum</value>
   </data>
   <data name="OrdenadoPorConceptosToolStripMenuItem1.Size" type="System.Drawing.Size, System.Drawing">
     <value>356, 26</value>
   </data>
   <data name="OrdenadoPorConceptosToolStripMenuItem1.Text" xml:space="preserve">
-    <value>Sortiert nach Konzepten</value>
+    <value>Nach Kategorie</value>
   </data>
   <data name="OrdenadoPorImportesToolStripMenuItem2.Size" type="System.Drawing.Size, System.Drawing">
     <value>356, 26</value>
   </data>
   <data name="OrdenadoPorImportesToolStripMenuItem2.Text" xml:space="preserve">
-    <value>Nach Beträgen sortiert</value>
+    <value>Nach Betrag</value>
   </data>
   <data name="ToolStripSeparator13.Size" type="System.Drawing.Size, System.Drawing">
     <value>353, 6</value>
@@ -541,19 +541,19 @@
     <value>356, 26</value>
   </data>
   <data name="SoloIngresosOrdenadoPorFechasToolStripMenuItem1.Text" xml:space="preserve">
-    <value>Einkommen nur nach Datum sortiert</value>
+    <value>Nur Einnahmen – nach Datum</value>
   </data>
   <data name="SoloIngresosOrdenadoPorConceptosToolStripMenuItem1.Size" type="System.Drawing.Size, System.Drawing">
     <value>356, 26</value>
   </data>
   <data name="SoloIngresosOrdenadoPorConceptosToolStripMenuItem1.Text" xml:space="preserve">
-    <value>Einkommen nur nach Konzepten sortiert</value>
+    <value>Nur Einnahmen – nach Kategorie</value>
   </data>
   <data name="SoloIngresosOrdenadoPorImportesToolStripMenuItem1.Size" type="System.Drawing.Size, System.Drawing">
     <value>356, 26</value>
   </data>
   <data name="SoloIngresosOrdenadoPorImportesToolStripMenuItem1.Text" xml:space="preserve">
-    <value>Einkommen nur nach Beträgen sortiert</value>
+    <value>Nur Einnahmen – nach Betrag</value>
   </data>
   <data name="ToolStripSeparator14.Size" type="System.Drawing.Size, System.Drawing">
     <value>353, 6</value>
@@ -562,19 +562,19 @@
     <value>356, 26</value>
   </data>
   <data name="SoloGastosOrdenadoPorFechasToolStripMenuItem1.Text" xml:space="preserve">
-    <value>Nur Ausgaben, sortiert nach Datum</value>
+    <value>Nur Ausgaben – nach Datum</value>
   </data>
   <data name="SoloGastosOrdenadoPorConceptosToolStripMenuItem1.Size" type="System.Drawing.Size, System.Drawing">
     <value>356, 26</value>
   </data>
   <data name="SoloGastosOrdenadoPorConceptosToolStripMenuItem1.Text" xml:space="preserve">
-    <value>Nur Ausgaben, sortiert nach Konzepten</value>
+    <value>Nur Ausgaben – nach Kategorie</value>
   </data>
   <data name="SoloGastosOrdenadoPorImportesToolStripMenuItem1.Size" type="System.Drawing.Size, System.Drawing">
     <value>356, 26</value>
   </data>
   <data name="SoloGastosOrdenadoPorImportesToolStripMenuItem1.Text" xml:space="preserve">
-    <value>Nur Ausgaben, sortiert nach Beträgen</value>
+    <value>Nur Ausgaben – nach Betrag</value>
   </data>
   <data name="ToolStripSeparator2.Size" type="System.Drawing.Size, System.Drawing">
     <value>344, 6</value>
@@ -591,7 +591,7 @@
     <value>347, 26</value>
   </data>
   <data name="GráficosDeIngresosPorConceptoToolStripMenuItem.Text" xml:space="preserve">
-    <value>Einkommensdiagramme nach Konzept</value>
+    <value>Einnahmendiagramme nach Kategorie</value>
   </data>
   <data name="GráficosDeGastosPorConceptoToolStripMenuItem.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
@@ -608,7 +608,7 @@
     <value>347, 26</value>
   </data>
   <data name="GráficosDeGastosPorConceptoToolStripMenuItem.Text" xml:space="preserve">
-    <value>Spesendiagramme nach Konzept</value>
+    <value>Ausgabendiagramme nach Kategorie</value>
   </data>
   <data name="HacerCopiaDeSeguridadToolStripMenuItem.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
@@ -627,7 +627,7 @@
     <value>270, 26</value>
   </data>
   <data name="HacerCopiaDeSeguridadToolStripMenuItem.Text" xml:space="preserve">
-    <value>Erstellen Sie ein Backup</value>
+    <value>Sicherung</value>
   </data>
   <data name="HacerCopiaDeSeguridadToolStripMenuItem.ToolTipText" xml:space="preserve">
     <value>Backup erstellen</value>
@@ -665,10 +665,10 @@
     <value>270, 26</value>
   </data>
   <data name="ReiniciarBaseDeDatosToolStripMenuItem.Text" xml:space="preserve">
-    <value>Datenbank neu starten</value>
+    <value>Datenbank zurücksetzen</value>
   </data>
   <data name="ReiniciarBaseDeDatosToolStripMenuItem.ToolTipText" xml:space="preserve">
-    <value>Datenbank neu starten</value>
+    <value>Datenbank zurücksetzen</value>
   </data>
   <data name="CompactarBaseDeDatosToolStripMenuItem.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
@@ -685,10 +685,10 @@
     <value>270, 26</value>
   </data>
   <data name="CompactarBaseDeDatosToolStripMenuItem.Text" xml:space="preserve">
-    <value>Kompakte Datenbank</value>
+    <value>Datenbank komprimieren</value>
   </data>
   <data name="CompactarBaseDeDatosToolStripMenuItem.ToolTipText" xml:space="preserve">
-    <value>Kompakte Datenbank</value>
+    <value>Datenbank komprimieren</value>
   </data>
   <data name="ToolStripSeparator3.Size" type="System.Drawing.Size, System.Drawing">
     <value>267, 6</value>
@@ -738,10 +738,10 @@
     <value>270, 26</value>
   </data>
   <data name="CalculadoraToolStripMenuItem.Text" xml:space="preserve">
-    <value>Kalkulator</value>
+    <value>Taschenrechner</value>
   </data>
   <data name="CalculadoraToolStripMenuItem.ToolTipText" xml:space="preserve">
-    <value>Rechner öffnen</value>
+    <value>Öffnen des Taschenrechners</value>
   </data>
   <data name="ToolStripSeparator16.Size" type="System.Drawing.Size, System.Drawing">
     <value>267, 6</value>
@@ -779,7 +779,7 @@
     <value>361, 26</value>
   </data>
   <data name="ArchivoDeAyudaToolStripMenuItem.Text" xml:space="preserve">
-    <value>Hilfedatei</value>
+    <value>Hilfearchiv</value>
   </data>
   <data name="ArchivoDeAyudaToolStripMenuItem.ToolTipText" xml:space="preserve">
     <value>Inhalt der Hilfedatei</value>
@@ -798,7 +798,7 @@
     <value>361, 26</value>
   </data>
   <data name="AcercaDeToolStripMenuItem.Text" xml:space="preserve">
-    <value>Um ...</value>
+    <value>Über ...</value>
   </data>
   <data name="AcercaDeToolStripMenuItem.ToolTipText" xml:space="preserve">
     <value>Über die Anwendung</value>
@@ -856,7 +856,7 @@
     <value>361, 26</value>
   </data>
   <data name="ImportaAntiguoContahogarToolStripMenuItem.Text" xml:space="preserve">
-    <value>Alte Contahogar-Datenbank importieren</value>
+    <value>Alte ContaHogar-Datenbank importieren</value>
   </data>
   <data name="ToolStripSeparator21.Size" type="System.Drawing.Size, System.Drawing">
     <value>358, 6</value>
@@ -998,16 +998,16 @@
     <value>Spende/Beitrag</value>
   </data>
   <data name="BarraDeEstado.Text" xml:space="preserve">
-    <value>Statusleiste</value>
+    <value>BarraDeEstado</value>
   </data>
   <data name="TsLabelHora.Text" xml:space="preserve">
-    <value>TsLabelTime</value>
+    <value>TsLabelHora</value>
   </data>
   <data name="TsLabelFormulario.Text" xml:space="preserve">
-    <value>Warten...</value>
+    <value>In der Warteschleife...</value>
   </data>
   <data name="BarraDeHerramientas.Text" xml:space="preserve">
-    <value>Symbolleiste</value>
+    <value>BarraDeHerramientas</value>
   </data>
   <data name="BtnCambiarEjercicioActivo.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
@@ -1038,7 +1038,7 @@
 </value>
   </data>
   <data name="BtnCambiarEjercicioActivo.Text" xml:space="preserve">
-    <value>Aktive Übung ändern</value>
+    <value>Buchungsjahr wechseln</value>
   </data>
   <data name="BtnPreferencias.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
@@ -1053,7 +1053,7 @@
 </value>
   </data>
   <data name="BtnPreferencias.Text" xml:space="preserve">
-    <value>Präferenzen</value>
+    <value>Einstellungen</value>
   </data>
   <data name="BtnSalir.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
@@ -1065,7 +1065,7 @@
 </value>
   </data>
   <data name="BtnSalir.Text" xml:space="preserve">
-    <value>Anwendung beenden</value>
+    <value>Ausstiegsantrag</value>
   </data>
   <data name="BtnConceptos.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
@@ -1077,7 +1077,7 @@
 </value>
   </data>
   <data name="BtnConceptos.Text" xml:space="preserve">
-    <value>Buchhaltungskonzepte hinzufügen, bearbeiten, löschen oder einsehen</value>
+    <value>Buchungskategorien hinzufügen, bearbeiten, löschen oder anzeigen</value>
   </data>
   <data name="BtnCuentasBancarias.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
@@ -1091,7 +1091,7 @@
 </value>
   </data>
   <data name="BtnCuentasBancarias.Text" xml:space="preserve">
-    <value>Bankkonten hinzufügen, bearbeiten, löschen oder einsehen</value>
+    <value>Bankkonten hinzufügen, bearbeiten, löschen oder ansehen</value>
   </data>
   <data name="BtnTipoCuentas.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
@@ -1102,7 +1102,7 @@
 </value>
   </data>
   <data name="BtnTipoCuentas.Text" xml:space="preserve">
-    <value>Bankkontotyp hinzufügen, bearbeiten, löschen oder abfragen</value>
+    <value>Kontotyp hinzufügen, bearbeiten, löschen oder anzeigen</value>
   </data>
   <data name="BtnApuntesContables.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
@@ -1117,7 +1117,7 @@
 </value>
   </data>
   <data name="BtnApuntesContables.Text" xml:space="preserve">
-    <value>Notizen hinzufügen, bearbeiten, löschen oder einsehen</value>
+    <value>Buchungen hinzufügen, bearbeiten, löschen oder anzeigen</value>
   </data>
   <data name="BtnIntroducirApuntes.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
@@ -1129,7 +1129,7 @@
 </value>
   </data>
   <data name="BtnIntroducirApuntes.Text" xml:space="preserve">
-    <value>Geben Sie mehrere Buchhaltungsnotizen hintereinander ein</value>
+    <value>Mehrere Buchungen nacheinander erfassen</value>
   </data>
   <data name="BtnTraspasoCuentas.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
@@ -1141,7 +1141,7 @@
 </value>
   </data>
   <data name="BtnTraspasoCuentas.Text" xml:space="preserve">
-    <value>Geben Sie Überweisungen zwischen Konten ein</value>
+    <value>Umbuchungen zwischen Konten erfassen</value>
   </data>
   <data name="BtnApuntesPeriodicos.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
@@ -1156,7 +1156,7 @@
 </value>
   </data>
   <data name="BtnApuntesPeriodicos.Text" xml:space="preserve">
-    <value>Häufig verwendete Notizen hinzufügen, bearbeiten, löschen oder anzeigen</value>
+    <value>Wiederkehrende Buchungen hinzufügen, bearbeiten, löschen oder anzeigen</value>
   </data>
   <data name="BtnPresupuestos.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
@@ -1169,7 +1169,7 @@
 </value>
   </data>
   <data name="BtnPresupuestos.Text" xml:space="preserve">
-    <value>Geben Sie Beträge für Budgets ein</value>
+    <value>Budgetbeträge eingeben</value>
   </data>
   <data name="BtnDesviacionPresupuestos.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
@@ -1181,7 +1181,7 @@
 </value>
   </data>
   <data name="BtnDesviacionPresupuestos.Text" xml:space="preserve">
-    <value>Budgetdiagramm und Abweichung anzeigen</value>
+    <value>Diagramm und Werte zur Budgetabweichung anzeigen</value>
   </data>
   <data name="BtnCopiaSeguridad.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
@@ -1226,7 +1226,7 @@
 </value>
   </data>
   <data name="BtnCompactarBaseDatos.Text" xml:space="preserve">
-    <value>Kompakte Datenbank</value>
+    <value>Datenbank komprimieren</value>
   </data>
   <data name="BtnIniciarBaseDatos.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
@@ -1238,7 +1238,7 @@
 </value>
   </data>
   <data name="BtnIniciarBaseDatos.Text" xml:space="preserve">
-    <value>Datenbank neu starten</value>
+    <value>Datenbank zurücksetzen</value>
   </data>
   <data name="BtnCalculadora.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
@@ -1281,7 +1281,7 @@
 </value>
   </data>
   <data name="BtnCalculadora.Text" xml:space="preserve">
-    <value>Rechner öffnen</value>
+    <value>Öffnen des Taschenrechners</value>
   </data>
   <data name="BtnActivarSoftware.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
@@ -1586,7 +1586,7 @@
     <value>409, 137</value>
   </data>
   <data name="LblDonacion.Text" xml:space="preserve">
-    <value>Diese App ist kostenlos, aber um euch alle zu erreichen, fallen Kosten für die Codezertifizierung an. Ich würde mich über eine Spende freuen. Klickt einfach auf den Button. Vielen Dank</value>
+    <value>Diese App ist kostenlos, aber um euch alle zu erreichen, habe ich einige Gebühren für die Code-Zertifizierung, ich schätze eine Spende. Klicken Sie auf die Taste, danke</value>
   </data>
   <data name="$this.Icon" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
@@ -7767,22 +7767,22 @@
     <value>TsLabelDia</value>
   </data>
   <data name="LblNotificacion.Text" xml:space="preserve">
-    <value>"Software im Demo-Modus. Bitte aktivieren Sie die App, um diese Warnung zu entfernen."</value>
+    <value>"Software im Demo-Modus. Bitte aktivieren Sie die Anwendung, um diese Warnung zu entfernen."</value>
   </data>
   <data name="LblAvisoActivacion" xml:space="preserve">
-    <value>"Software im Demomodus. Bitte aktivieren Sie die Software, um diese Warnung zu entfernen.“</value>
+    <value>"Software im Demo-Modus. Bitte aktivieren Sie die Software, um diese Warnung zu entfernen."</value>
   </data>
   <data name="TraspasoCuentas" xml:space="preserve">
-    <value>Übertragung zwischen Konten</value>
+    <value>Umbuchung zwischen Konten</value>
   </data>
   <data name="MsgEspera" xml:space="preserve">
-    <value>Warten...</value>
+    <value>Warten ...</value>
   </data>
   <data name="CuentasToolStripMenuItem.Text" xml:space="preserve">
     <value>Bankkonten</value>
   </data>
   <data name="PreguntaBackup" xml:space="preserve">
-    <value>Bist du dir sicher, dass du die Datenbank wiederherstellen kannst?</value>
+    <value>Möchten Sie die Datenbank wirklich wiederherstellen?</value>
   </data>
   <data name="RestaurarBD" xml:space="preserve">
     <value>Datenbank wiederherstellen</value>
@@ -7794,16 +7794,16 @@
     <value>WIEDERHERSTELLEN</value>
   </data>
   <data name="CompactacionOk" xml:space="preserve">
-    <value>Die Verdichtung wurde erfolgreich durchgeführt</value>
+    <value>Verdichtung erfolgreich abgeschlossen</value>
   </data>
   <data name="Compactar" xml:space="preserve">
     <value>COMPACT</value>
   </data>
   <data name="CompactarError" xml:space="preserve">
-    <value>Datenbankkomprimierungsfehler</value>
+    <value>Fehler beim Verdichten der Datenbank</value>
   </data>
   <data name="MsgVaciarBD" xml:space="preserve">
-    <value>Sind Sie sicher, die Datenbank der NOTIZEN – PERIODISCHE NOTIZEN und BUDGETS für das Haushaltsjahr – zu LEEREN und ZU STARTEN</value>
+    <value>Möchten Sie wirklich alle Buchungen, Dauerbuchungen und Budgets für dieses Buchungsjahr löschen:</value>
   </data>
   <data name="MsgVaciarBD2" xml:space="preserve">
     <value>Ich empfehle, ein Backup zu machen</value>
@@ -7812,199 +7812,199 @@
     <value>EMPTY-Datenbank</value>
   </data>
   <data name="MsgVaciarBD4" xml:space="preserve">
-    <value>Das Datenbank-Flushing beginnt gleich</value>
+    <value>Die Datenbankspülung wird gestartet</value>
   </data>
   <data name="MsgNoVaciarBD" xml:space="preserve">
-    <value>Die POSTEN und BUCHHALTUNGSKONTEN werden nicht eliminiert</value>
+    <value>Buchungskategorien und Konten bleiben erhalten</value>
   </data>
   <data name="ApuntesContablesVaciado" xml:space="preserve">
-    <value>Buchhaltungsnotizen, leeren!</value>
+    <value>Kontobuchungen gelöscht!</value>
   </data>
   <data name="ApuntesPeriodicosVaciado" xml:space="preserve">
-    <value>Periodische Noten, Entleerung!</value>
+    <value>Wiederkehrende Buchungen gelöscht!</value>
   </data>
   <data name="PresupuestosVaciado" xml:space="preserve">
-    <value>Budgets, Empty!</value>
+    <value>Budgets gelöscht!</value>
   </data>
   <data name="ArchivoToolStripMenuItem.Text" xml:space="preserve">
-    <value>&amp;Home</value>
+    <value>&amp;Start</value>
   </data>
   <data name="ListadoApuntesOrdenadoFechas" xml:space="preserve">
-    <value>Liste der nach Datum sortierten Notizen</value>
+    <value>Buchungen nach Datum</value>
   </data>
   <data name="ListadoApuntesOrdenadoConceptos" xml:space="preserve">
-    <value>Liste der nach Konzepten sortierten Notizen</value>
+    <value>Buchungen nach Kategorie</value>
   </data>
   <data name="ListadoApuntesOrdenadoImportes" xml:space="preserve">
-    <value>Liste der nach Beträgen sortierten Banknoten</value>
+    <value>Buchungen nach Betrag</value>
   </data>
   <data name="ListadoApuntesSoloIngresosFechas" xml:space="preserve">
-    <value>Liste der Einträge Nur Einkünfte nach Daten geordnet</value>
+    <value>Buchungen nach Datum – Nur Einnahmen</value>
   </data>
   <data name="ListadoApuntesSoloIngresosConceptos" xml:space="preserve">
-    <value>Liste der Einträge nur nach Konzepten geordnete Einkünfte</value>
+    <value>Buchungen nach Kategorie – Nur Einnahmen</value>
   </data>
   <data name="ListadoApuntesSoloIngresosImportes" xml:space="preserve">
-    <value>Liste der Einträge nur nach Beträgen geordnet</value>
+    <value>Buchungen nach Betrag – Nur Einnahmen</value>
   </data>
   <data name="ListadoApuntesSoloGastosFechas" xml:space="preserve">
-    <value>Liste der Posten, nur nach Daten sortierte Ausgaben</value>
+    <value>Buchungen nach Datum – Nur Ausgaben</value>
   </data>
   <data name="ListadoApuntesSoloGastosConceptos" xml:space="preserve">
-    <value>Liste der Posten Nur nach Konzepten geordnete Ausgaben</value>
+    <value>Buchungen nach Kategorie – Nur Ausgaben</value>
   </data>
   <data name="ListadoApuntesSoloGastosImportes" xml:space="preserve">
-    <value>Nur Postenliste nach Beträgen sortiert</value>
+    <value>Buchungen nach Betrag – Nur Ausgaben</value>
   </data>
   <data name="ListadoPeriodicosFechas" xml:space="preserve">
-    <value>Liste der nach Datum sortierten Zeitschriften</value>
+    <value>Dauerbuchungen nach Datum</value>
   </data>
   <data name="ListadoPeriodicosConceptos" xml:space="preserve">
-    <value>Liste periodischer Noten, geordnet nach Konzepten</value>
+    <value>Dauerbuchungen nach Kategorie</value>
   </data>
   <data name="ListadoPeriodicosImportes" xml:space="preserve">
-    <value>Liste der periodischen Noten sortiert nach Beträgen</value>
+    <value>Dauerbuchungen nach Betrag</value>
   </data>
   <data name="ListadoPeriodicosSoloIngresosFechas" xml:space="preserve">
-    <value>Liste periodischer Einträge Nur Einkünfte nach Daten sortiert</value>
+    <value>Dauerbuchungen nach Datum – Nur Einnahmen</value>
   </data>
   <data name="ListadoPeriodicosSoloIngresosConceptos" xml:space="preserve">
-    <value>Liste periodischer Forderungen Nur Einkommen nach Konzepten geordnet</value>
+    <value>Dauerbuchungen nach Kategorie – Nur Einnahmen</value>
   </data>
   <data name="ListadoPeriodicosSoloIngresosImportes" xml:space="preserve">
-    <value>Liste der periodischen Forderungen: Nur Einkünfte sortiert nach Beträgen</value>
+    <value>Dauerbuchungen nach Betrag – Nur Einnahmen</value>
   </data>
   <data name="ListadoPeriodicosSoloGastosFechas" xml:space="preserve">
-    <value>Liste der periodischen Posten Nur Ausgaben nach Daten sortiert</value>
+    <value>Dauerbuchungen nach Datum – Nur Ausgaben</value>
   </data>
   <data name="ListadoPeriodicosSoloGastosConceptos" xml:space="preserve">
-    <value>Liste periodischer Posten Nur Ausgaben nach Konzepten geordnet</value>
+    <value>Dauerbuchungen nach Kategorie – Nur Ausgaben</value>
   </data>
   <data name="ListadoPeriodicosSoloGastosImportes" xml:space="preserve">
-    <value>Liste der periodischen Posten Nur nach Beträgen sortierte Ausgaben</value>
+    <value>Dauerbuchungen nach Betrag – Nur Ausgaben</value>
   </data>
   <data name="ImportandoApuntes" xml:space="preserve">
-    <value>Ich importiere die NOTEN von Contahogar, warte ein paar Sekunden</value>
+    <value>Buchungen: Import aus ContaHogar läuft. Bitte warten</value>
   </data>
   <data name="RealizarCopiaSeguridad" xml:space="preserve">
-    <value>Willst du zurückgehen?
-Die Datenbank vor dem Import der Notizen zu überprüfen?</value>
+    <value>Datenbank sichern,
+bevor die Buchungen importiert werden?</value>
   </data>
   <data name="RecomiendaCopiaSeguridad" xml:space="preserve">
-    <value>Willst du ohne Rückschritt weitermachen?
-Es wird empfohlen, dies durchzuführen, um Datenverlust zu vermeiden. Diese Maßnahme kann nicht rückgängig gemacht werden</value>
+    <value>Willst du weitermachen, ohne ein Backup zu machen?
+Es wird empfohlen, dies durchzuführen, um Datenverlust zu vermeiden. Diese Aktion kann nicht rückgängig gemacht werden</value>
   </data>
   <data name="Advertencia" xml:space="preserve">
     <value>Warnung</value>
   </data>
   <data name="TransferenciaApuntes" xml:space="preserve">
-    <value>Transfer abgeschlossen ANMERKUNGEN</value>
+    <value>Buchungen: Übertragung abgeschlossen</value>
   </data>
   <data name="RegistrosCopiados" xml:space="preserve">
     <value>Kopierte Aufzeichnungen</value>
   </data>
   <data name="ErrorTransferenciaApuntes" xml:space="preserve">
-    <value>Fehler während der Übertragung ANMERKUNGEN</value>
+    <value>Buchungen: Übertragung fehlgeschlagen</value>
   </data>
   <data name="ImportandoApuntesPeriodicos" xml:space="preserve">
-    <value>Importiert von Contahogar, die PERIODISCHEN NOTIZEN, warte ein paar Sekunden</value>
+    <value>Dauerbuchungen: Import aus ContaHogar läuft. Bitte warten</value>
   </data>
   <data name="TransferenciaApuntesPeriodicos" xml:space="preserve">
-    <value>Übertragung abgeschlossen PERIODISCHE NOTEN</value>
+    <value>Dauerbuchungen: Übertragung abgeschlossen</value>
   </data>
   <data name="ErrorTransferenciaApuntesPeriodicos" xml:space="preserve">
-    <value>Fehler während der Übertragung PERIODISCHE NOTEN</value>
+    <value>Dauerbuchungen: Übertragung fehlgeschlagen</value>
   </data>
   <data name="ImportandoEjercicios" xml:space="preserve">
-    <value>Importiere von Contahogar die ÜBUNGEN, warte ein paar Sekunden...</value>
+    <value>Buchungsjahre: Import aus ContaHogar läuft. Bitte warten...</value>
   </data>
   <data name="TransferenciaEjercicios" xml:space="preserve">
-    <value>Transfer abgeschlossen ÜBUNGEN</value>
+    <value>Buchungsjahre: Übertragung abgeschlossen</value>
   </data>
   <data name="RegistrosOmitidos" xml:space="preserve">
-    <value>Übersprungene Rekorde</value>
+    <value>Weggelassene Aufzeichnungen</value>
   </data>
   <data name="ErrorTransferenciaEjercicios" xml:space="preserve">
-    <value>Fehler während des Transfers ÜBUNGEN</value>
+    <value>Buchungsjahre: Übertragung fehlgeschlagen</value>
   </data>
   <data name="ImportandoConceptos" xml:space="preserve">
-    <value>Importiere von Contahogar, die KONZEPTE, Warte ein paar Sekunden...</value>
+    <value>Kategorien: Import aus ContaHogar läuft. Bitte warten...</value>
   </data>
   <data name="TransferenciaConceptos" xml:space="preserve">
-    <value>Transfer abgeschlossen KONZEPTE</value>
+    <value>Kategorien: Übertragung abgeschlossen</value>
   </data>
   <data name="ErrorTransferenciaConceptos" xml:space="preserve">
-    <value>Fehler während der Übertragung KONZEPTE</value>
+    <value>Kategorien: Übertragung fehlgeschlagen</value>
   </data>
   <data name="ImportandoCuentas" xml:space="preserve">
-    <value>Importiere von Contahogar, die KONTEN, warte ein paar Sekunden...</value>
+    <value>Konten: Import aus ContaHogar läuft. Bitte warten...</value>
   </data>
   <data name="TransferenciaCuentas" xml:space="preserve">
-    <value>Abgeschlossene ÜBERTRAGUNGSKONTEN</value>
+    <value>Konten: Übertragung abgeschlossen</value>
   </data>
   <data name="ErrorTransferenciaCuentas" xml:space="preserve">
-    <value>Fehler während der KONTOÜBERTRAGUNG</value>
+    <value>Konten: Übertragung fehlgeschlagen</value>
   </data>
   <data name="ImportandoPresupuestos" xml:space="preserve">
-    <value>Import aus Contahogar, die BUDGETS, warte ein paar Sekunden...</value>
+    <value>Budgets: Import aus ContaHogar läuft. Bitte warten...</value>
   </data>
   <data name="TransferenciaPresupuestos" xml:space="preserve">
-    <value>Transfer abgeschlossen QUOTES</value>
+    <value>Budgets: Übertragung abgeschlossen</value>
   </data>
   <data name="ErrorTransferenciaPresupuestos" xml:space="preserve">
-    <value>Fehler während der Übertragung QUOTES</value>
+    <value>Budgets: Übertragung fehlgeschlagen</value>
   </data>
   <data name="BackupOk" xml:space="preserve">
-    <value>Erfolgreiche Sicherung</value>
+    <value>Backup erfolgreich abgeschlossen</value>
   </data>
   <data name="ImportarContahogar" xml:space="preserve">
-    <value>IMPORTKONTAKT</value>
+    <value>IMPORT-CONTAHOGAR</value>
   </data>
   <data name="ExisteCHDB2" xml:space="preserve">
-    <value>Die CHDB2.mdb-Datei existiert bereits in C:\HomeAccount3.0
-Der Import wird durchgeführt</value>
+    <value>Die CHDB2.mdb-Datei existiert bereits in C:\ContaHogar3.0
+Der Import wird fortgesetzt</value>
   </data>
   <data name="YaExisteRuta" xml:space="preserve">
-    <value>Route C existiert bereits:\ContaHogar3.0
-Kopiere die CHDB2.mdb-Datei vom alten Contahogar in den Ordner C:\ContaHogar3.0
-um den Importprozess durchführen zu können</value>
+    <value>Route C:\ContaHogar3.0 existiert bereits
+Kopieren Sie die CHDB2.mdb-Datei vom alten ContaHogar in den Ordner C:\ContaHogar3.0
+um den Importprozess durchzuführen</value>
   </data>
   <data name="RutaCreada" xml:space="preserve">
-    <value>Pfad C:\HomeAccount3.0, erstellt.
-Kopiere die CHDB2.mdb-Datei vom alten Contahogar in den Ordner C:\ContaHogar3.0
-um den Importprozess durchführen zu können</value>
+    <value>Pfad C:\ContaHogar3.0, erstellt.
+Kopieren Sie die CHDB2.mdb-Datei vom alten ContaHogar in den Ordner C:\ContaHogar3.0
+um den Importprozess durchzuführen</value>
   </data>
   <data name="ButtonActualizar.Text" xml:space="preserve">
-    <value>Excel-Schaltfläche aktualisieren</value>
+    <value>Excel aktualisieren</value>
   </data>
   <data name="MsgExisteClonMigracion" xml:space="preserve">
-    <value>Die ausgewählte Datenbank besitzt bereits die relationale Struktur des New Age. Prozess aus Sicherheitsgründen abgebrochen</value>
+    <value>Diese Datenbank verwendet bereits die neue relationale Struktur. Der Import wurde zum Schutz Ihrer Daten abgebrochen.</value>
   </data>
   <data name="ImportaciónRelacionalCompletada" xml:space="preserve">
-    <value>Relationaler Import mit absolutem Erfolg abgeschlossen! Die Meister der Konzepte, Berichte und Ihr historisches Notizbuch wurden in das New Age integriert</value>
+    <value>Import abgeschlossen! Kategorien, Konten und bisherige Buchungen wurden in die neue Datenbank übernommen.</value>
   </data>
   <data name="ActualizacionCompletada" xml:space="preserve">
     <value>Update abgeschlossen</value>
   </data>
   <data name="MsgImportarAyuda" xml:space="preserve">
-    <value>Anleitung: Kopieren Sie die Akte Ihrer alten Contahogar-CHDB2.mdb, die muss in C:\Program Files (x86)\HomeAccount\ auf die
-C:\HomeAccount3.0, das erstellt wurde, falls nicht, als du diesen Import akzeptiert hast</value>
+    <value>Kopieren Sie CHDB2.mdb aus der früheren ContaHogar-Installation unter C:\Program Files (x86)\ContaHogar\ nach
+C:\ContaHogar3.0. Falls der Zielordner noch nicht vorhanden war, wurde er beim Bestätigen des Imports erstellt.</value>
   </data>
   <data name="DeseaContinuar" xml:space="preserve">
     <value>Willst du weitermachen?</value>
   </data>
   <data name="NoExisteCHDB2" xml:space="preserve">
-    <value>Die CHDB2.mdb-Datei existiert in C:\HomeAccount3.0 NICHT</value>
+    <value>CHDB2.mdb wurde in C:\ContaHogar3.0 nicht gefunden</value>
   </data>
   <data name="MsgImportarCopiaPreventiva" xml:space="preserve">
-    <value>Erfolgreich generierte präemptive Sicherung in</value>
+    <value>Präventives Backup erfolgreich generiert in</value>
   </data>
   <data name="MsgImportar1" xml:space="preserve">
-    <value>Diese Funktion wurde entwickelt, um die Notizen aus der alten ContaHogar-Datenbank zur neuen ContaHogar 3.0-Datenbank hinzuzufügen,
- Die CHBD2.mdb Datei wird auf deinem Computer gesichert und durchsucht; falls sie nicht in deinem üblichen Ordner ist, wähle den richtigen Speicherort aus. Willst du weitermachen?</value>
+    <value>Diese Funktion importiert Buchungen aus der alten ContaHogar-Datenbank in ContaHogar 3.0.
+ Nach der Sicherung sucht die Anwendung nach CHBD2.mdb. Falls die Datei nicht im üblichen Ordner liegt, wählen Sie den richtigen Speicherort. Fortfahren?</value>
   </data>
   <data name="ErrorCriticoPuenteRescate" xml:space="preserve">
-    <value>Kritischer Fehler beim Initialisieren des gebridgeten Rettungsdatenspeichers</value>
+    <value>Kritischer Fehler beim Initialisieren des Datenspeichers mit Rescue Bridge</value>
   </data>
   <data name="ErrorCriticoRestauracion" xml:space="preserve">
     <value>Kritischer Fehler während der Datenbankwiederherstellung</value>
@@ -8013,24 +8013,24 @@ C:\HomeAccount3.0, das erstellt wurde, falls nicht, als du diesen Import akzepti
     <value>Sichtbares Eulenlogo</value>
   </data>
   <data name="BtnImportarContaHogar.Text" xml:space="preserve">
-    <value>Import der alten Datenbank Contahogar 2.0</value>
+    <value>Alte ContaHogar 2.0-Datenbank importieren</value>
   </data>
   <data name="PeriodoVencido" xml:space="preserve">
-    <value>Die 30-tägige Probezeit ist abgelaufen.
-Die Premium-Lizenz erwerben unter
-Microsoft Store, um fortzufahren.</value>
+    <value>Der 30-tägige Testzeitraum ist abgelaufen.
+Kaufen Sie zum Fortfahren die Premium-Lizenz
+im Microsoft Store.</value>
   </data>
   <data name="MnuEvolucionCuentas.Text" xml:space="preserve">
-    <value>Entwicklung der Kontosalden bis zu einem bestimmten Zeitpunkt</value>
+    <value>Saldenverlauf nach Konto zum Stichtag</value>
   </data>
   <data name="MnuEvolucionConceptos.Text" xml:space="preserve">
-    <value>Entwicklung von Ausgaben/Einnahmen nach Konzept bis zu einem bestimmten Datum</value>
+    <value>Ausgaben und Einnahmen nach Kategorie zum Stichtag</value>
   </data>
   <data name="MsgSoftonic" xml:space="preserve">
-    <value>Danke, dass Sie unsere Software ausprobiert haben! 
-Dies ist eine Probeversion, die auf 25 Noten begrenzt ist. 
-Wenn du mehr Anmeldungen machen musst, kannst du den Schritt wagen
-jederzeit auf die Premium-Version.</value>
+    <value>Vielen Dank, dass Sie unsere Software testen!
+Die Testversion ist auf 25 Buchungen begrenzt.
+Wenn Sie mehr Buchungen erfassen möchten, können Sie
+jederzeit zur Premium-Version wechseln.</value>
   </data>
   <data name="BtnStore.Text" xml:space="preserve">
     <value>Premium-Version</value>
@@ -8039,15 +8039,15 @@ jederzeit auf die Premium-Version.</value>
     <value>Versionsverlauf</value>
   </data>
   <data name="ValorarToolStripMenuItem.Text" xml:space="preserve">
-    <value>Bewertung von ContaHogar 3.0 Premium</value>
+    <value>ContaHogar 3.0 Premium mit Sternen bewerten</value>
   </data>
   <data name="ValorarToolStripMenuItem.ToolTipText" xml:space="preserve">
-    <value>Bewertung von ContaHogar 3.0 Premium</value>
+    <value>ContaHogar 3.0 Premium mit Sternen bewerten</value>
   </data>
   <data name="ImportaAntiguoContahogarToolStripMenuItem.ToolTipText" xml:space="preserve">
-    <value>Alte Contahogar-Datenbank importieren</value>
+    <value>Alte ContaHogar-Datenbank importieren</value>
   </data>
   <data name="BtnEstrella.ToolTipText" xml:space="preserve">
-    <value>Bewertung mit ContaHogar 3.0 Premium Stars</value>
+    <value>ContaHogar 3.0 Premium mit Sternen bewerten</value>
   </data>
 </root>

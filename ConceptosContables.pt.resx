@@ -118,7 +118,7 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="LblNumRegistros.Text" xml:space="preserve">
-    <value>(Não filtrado)</value>
+    <value>(Sem filtro)</value>
   </data>
   <data name="Label1.Text" xml:space="preserve">
     <value>Reg.:</value>
@@ -130,16 +130,16 @@
     <value>Edição</value>
   </data>
   <data name="GroupBox3.Text" xml:space="preserve">
-    <value>Informação</value>
+    <value>Relatórios</value>
   </data>
   <data name="BtnSalir.Text" xml:space="preserve">
-    <value>Sair</value>
+    <value>Fechar</value>
   </data>
   <data name="CmbTipoConcepto.Items" xml:space="preserve">
     <value>DESPESA</value>
   </data>
   <data name="CmbTipoConcepto.Items1" xml:space="preserve">
-    <value>RENDA</value>
+    <value>RECEITA</value>
   </data>
   <data name="CmbTipoConcepto.Items2" xml:space="preserve">
     <value>ESPECIAL</value>
@@ -148,30 +148,30 @@
     <value>Tipo:</value>
   </data>
   <data name="GroupBox4.Text" xml:space="preserve">
-    <value>Conceito de tipo</value>
+    <value>Tipo de categoria</value>
   </data>
   <data name="GroupBox8.Text" xml:space="preserve">
-    <value>Deslocar</value>
+    <value>Navegação</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Conceitos Contábeis</value>
+    <value>Categorias contabilísticas</value>
   </data>
   <data name="LblConceptos.Text" xml:space="preserve">
-    <value>CEPTEIS</value>
+    <value>CATEGORIAS</value>
   </data>
   <data name="ListadoConceptosContablesFiltrado" xml:space="preserve">
-    <value>Lista de conceitos contábeis. Filtrado por:</value>
+    <value>Lista de categorias contabilísticas. Filtro:</value>
   </data>
   <data name="ListadoConceptosContables" xml:space="preserve">
-    <value>Lista de conceitos contábeis.</value>
+    <value>Lista de categorias contabilísticas.</value>
   </data>
   <data name="Concepto_Contable" xml:space="preserve">
-    <value>Conceito de Contabilidade</value>
+    <value>Categoria contabilística</value>
   </data>
   <data name="Desc_TRASPASO" xml:space="preserve">
-    <value>Conceito de sistema de transferência entre contas bancárias, usado para saques em caixas eletrônicos...</value>
+    <value>Categoria de sistema para transferências entre contas, incluindo levantamentos em caixas automáticas...</value>
   </data>
   <data name="Desc_SALDO" xml:space="preserve">
-    <value>Conceito do sistema para o Balanço de Abertura</value>
+    <value>Categoria de sistema para o saldo inicial</value>
   </data>
 </root>

@@ -118,20 +118,20 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="Label1.Text" xml:space="preserve">
-    <value>HomeBudget 3.0 Premium
+    <value>ContaHogar 3.0 Premium
 
-I made this application having as a reference,
-the one from ContaHogar, created by Eugenio Glez.
+I developed this application based on
+ContaHogar, created by Eugenio Glez.
 
 
-You can send impressions and suggestions to:
+You can send feedback and suggestions to:
 </value>
   </data>
   <data name="BtnAceptar.Text" xml:space="preserve">
-    <value>Accept</value>
+    <value>OK</value>
   </data>
   <data name="Label2.Text" xml:space="preserve">
-    <value>Application reformed by Antonio Oberholzer</value>
+    <value>Application reworked by Antonio Oberholzer</value>
   </data>
   <data name="LblVersion.Text" xml:space="preserve">
     <value>Version</value>
@@ -140,18 +140,18 @@ You can send impressions and suggestions to:
     <value>contahogar2@gmail.com</value>
   </data>
   <data name="BtnPrivacidad.Text" xml:space="preserve">
-    <value>Privacy Policy</value>
+    <value>Privacy policy</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>About HomeBudget 3.0 Premium</value>
+    <value>About ContaHogar 3.0 Premium</value>
   </data>
   <data name="VersionDisponible" xml:space="preserve">
-    <value>Available Version</value>
+    <value>Available version</value>
   </data>
   <data name="VersionInstalada" xml:space="preserve">
-    <value>Installed Version</value>
+    <value>Installed version</value>
   </data>
   <data name="BtnPayPal.Text" xml:space="preserve">
-    <value>Donation</value>
+    <value>Donate</value>
   </data>
 </root>

@@ -121,36 +121,36 @@
     <value>Colonnes</value>
   </data>
   <data name="TsBtnColumnas.ToolTipText" xml:space="preserve">
-    <value>Graphiques à colonnes</value>
+    <value>Graphiques en colonnes</value>
   </data>
   <data name="TsBtnAreas.Text" xml:space="preserve">
-    <value>Domaines</value>
+    <value>Aires</value>
   </data>
   <data name="TsBtnAreas.ToolTipText" xml:space="preserve">
-    <value>Graphiques de type de zone</value>
+    <value>Graphiques en aires</value>
   </data>
   <data name="TsBtnLineas.Text" xml:space="preserve">
-    <value>Lignes</value>
+    <value>Courbes</value>
   </data>
   <data name="TsBtnLineas.ToolTipText" xml:space="preserve">
-    <value>Graphiques de type de ligne</value>
+    <value>Graphiques en courbes</value>
   </data>
   <data name="TSBtnImprimir.Text" xml:space="preserve">
-    <value>OutilStripButton1</value>
+    <value>ToolStripButton1</value>
   </data>
   <data name="ToolStrip1.Text" xml:space="preserve">
-    <value>OutilStrip1</value>
+    <value>ToolStrip1</value>
   </data>
   <data name="Chart1.Text" xml:space="preserve">
-    <value>Graphique1</value>
+    <value>Chart1</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Graphique</value>
+    <value>Graphiques</value>
   </data>
   <data name="TituloGrafico" xml:space="preserve">
-    <value>Tableau des variations budgétaires</value>
+    <value>Graphique des écarts budgétaires</value>
   </data>
   <data name="TSBtnImprimir.ToolTipText" xml:space="preserve">
-    <value>Imprimé</value>
+    <value>Imprimer</value>
   </data>
 </root>

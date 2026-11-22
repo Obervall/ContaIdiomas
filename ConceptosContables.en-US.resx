@@ -121,7 +121,7 @@
     <value>(Unfiltered)</value>
   </data>
   <data name="Label1.Text" xml:space="preserve">
-    <value>Rec.:</value>
+    <value>Recs:</value>
   </data>
   <data name="GroupBox1.Text" xml:space="preserve">
     <value>Records</value>
@@ -130,25 +130,25 @@
     <value>Edit</value>
   </data>
   <data name="GroupBox3.Text" xml:space="preserve">
-    <value>Information</value>
+    <value>Reports</value>
   </data>
   <data name="BtnSalir.Text" xml:space="preserve">
-    <value>Exit</value>
+    <value>Close</value>
   </data>
   <data name="Label3.Text" xml:space="preserve">
     <value>Type:</value>
   </data>
   <data name="GroupBox4.Text" xml:space="preserve">
-    <value>Type Concept</value>
+    <value>Category type</value>
   </data>
   <data name="GroupBox8.Text" xml:space="preserve">
-    <value>Navigation</value>
+    <value>Navigate</value>
   </data>
   <data name="LblConceptos.Text" xml:space="preserve">
-    <value>CONCEPTS</value>
+    <value>CATEGORIES</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Accounting Concepts</value>
+    <value>Accounting categories</value>
   </data>
   <data name="CmbTipoConcepto.Items" xml:space="preserve">
     <value>EXPENSE</value>
@@ -160,18 +160,18 @@
     <value>SPECIAL</value>
   </data>
   <data name="Concepto_Contable" xml:space="preserve">
-    <value>Accounting Concept</value>
+    <value>Accounting category</value>
   </data>
   <data name="ListadoConceptosContables" xml:space="preserve">
-    <value>List of Accounting Concepts.</value>
+    <value>Accounting category list.</value>
   </data>
   <data name="ListadoConceptosContablesFiltrado" xml:space="preserve">
-    <value>List of Accounting Concepts. Filtered by:</value>
+    <value>Accounting category list. Filtered by:</value>
   </data>
   <data name="Desc_TRASPASO" xml:space="preserve">
-    <value>Concept of system for the transfer between bank accounts, used for ATM withdrawals...</value>
+    <value>System category for transfers between accounts, including ATM withdrawals...</value>
   </data>
   <data name="Desc_SALDO" xml:space="preserve">
-    <value>System concept for the Opening Balance</value>
+    <value>System category for the opening balance</value>
   </data>
 </root>

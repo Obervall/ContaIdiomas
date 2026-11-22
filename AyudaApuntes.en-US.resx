@@ -118,29 +118,29 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="$this.Text" xml:space="preserve">
-    <value>Quick Introduction Guide</value>
+    <value>Quick start guide</value>
   </data>
   <data name="TextoManualCompleto" xml:space="preserve">
-    <value>Step 1: Select a Concept
-• a) If the concept is already filtered in the accounting entries, it will appear selected by default.
-• b) Expand the list using the arrow and select the desired one with the mouse.
-• c) Click on the field and type the first letter: each press will cycle through the concepts starting with that letter. Press Enter when the desired one is selected.
-Step 2: Enter a Description
-• a) Leave the default description of the selected concept and press Enter to jump directly to the Amount.
-• b) Add text to the generic description: if the text exists in the history, the search box will open with matches. Press the Down Arrow to navigate the list, select the desired one, and press Enter.
-• c) Select all text, press Delete, and type at least 3 letters to open the search box. Navigate with the Down Arrow, select the desired option, and press Enter.
-• d) For a new description, type the desired text and press Enter. The system will ask for confirmation to add it; confirm by pressing Yes.
-Step 3: Enter the Amount
+    <value>Step 1: Select a category
+• a) If the entries are already filtered by category, that category is selected by default.
+• b) Click the drop-down arrow and select a category with the mouse.
+• c) Click the field and type the first letter. Each press cycles through categories starting with that letter. Press Enter to confirm.
+Step 2: Enter a description
+• a) Keep the default description for the category and press Enter to go straight to Amount.
+• b) Add text to the default description. If it matches a previous description, the search list opens. Use the Down Arrow to select a match and press Enter.
+• c) Select all the text, press Delete and type at least 3 letters to open the search list. Use the Down Arrow to select a match and press Enter.
+• d) To add a new description, type it and press Enter. When asked to confirm, click Yes.
+Step 3: Enter the amount
 • Enter the amount and press Enter.
-Step 4: Select the Bank Account
-• a) If the bank account is already filtered in the accounting entries, it will appear selected by default.
-• b) Expand the list using the arrow and select the desired one with the mouse.
-• c) Click on the field and type the first letter: each press will cycle through the accounts starting with that letter. Press Enter when the desired one is selected.
-Step 5: Finalize the Entry
-• a) Enter a Note, if necessary.
-• b) Press Accept and Next to keep entering transactions, or Accept and Exit to finish.</value>
+Step 4: Select the bank account
+• a) If the entries are already filtered by bank account, that account is selected by default.
+• b) Click the drop-down arrow and select an account with the mouse.
+• c) Click the field and type the first letter. Each press cycles through accounts starting with that letter. Press Enter to confirm.
+Step 5: Finish the entry
+• a) Enter a note if needed.
+• b) Click Save and next to enter another entry, or Save and close to finish.</value>
   </data>
   <data name="MiCuadroTextoAyuda.Text" xml:space="preserve">
-    <value>Text Box</value>
+    <value>Text box</value>
   </data>
 </root>

@@ -118,7 +118,7 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="LblEditando.Text" xml:space="preserve">
-    <value>EDITING ACCOUNTING CONCEPT</value>
+    <value>EDITING CATEGORY</value>
   </data>
   <data name="Label6.Text" xml:space="preserve">
     <value>Note:</value>
@@ -133,45 +133,45 @@
     <value>Type:</value>
   </data>
   <data name="GroupBox1.Text" xml:space="preserve">
-    <value>Accounting Concept Data: </value>
+    <value>Category details: </value>
   </data>
   <data name="BtnCancelar.Text" xml:space="preserve">
     <value>Cancel</value>
   </data>
   <data name="BtnAceptar.Text" xml:space="preserve">
-    <value>Accept</value>
+    <value>OK</value>
   </data>
   <data name="BtnEliminar.Text" xml:space="preserve">
     <value>Delete</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Edit Accounting Concept</value>
+    <value>Edit category</value>
   </data>
   <data name="LblEliminando" xml:space="preserve">
-    <value>DELETE ACCOUNTING CONCEPT !!</value>
+    <value>DELETE CATEGORY!</value>
   </data>
   <data name="EliminarConcepto" xml:space="preserve">
-    <value>Are You Sure to Delete the Accounting Concept</value>
+    <value>Are you sure you want to delete the category</value>
   </data>
   <data name="EliminarConcepto2" xml:space="preserve">
-    <value>and all his Transactions of All the Exercises?.</value>
+    <value>and all its entries from every accounting year?</value>
   </data>
   <data name="EliminarConcepto3" xml:space="preserve">
-    <value>Accounting Concept Registration, Deletion !!</value>
+    <value>Category deleted!</value>
   </data>
   <data name="EliminarConcepto4" xml:space="preserve">
-    <value>Error in Deleting the Accounting Item Record</value>
+    <value>Could not delete the category</value>
   </data>
   <data name="ToolTipDescripcion" xml:space="preserve">
-    <value>Description of the Concept</value>
+    <value>Category description</value>
   </data>
   <data name="ConceptoSistemaNoBorrar" xml:space="preserve">
-    <value>System Concept, Cannot Be Deleted</value>
+    <value>System categories cannot be deleted</value>
   </data>
   <data name="Concepto_No_Editable" xml:space="preserve">
-    <value>This Concept is Not Editable, It Belongs to the System</value>
+    <value>This system category cannot be edited</value>
   </data>
   <data name="AdvertenciaBorradoCascada" xml:space="preserve">
-    <value>⚠️ WARNING: This action will irreversibly delete all historical entries, periodic entries, and budgets associated with this concept</value>
+    <value>⚠️ WARNING: This permanently deletes all past and recurring entries and budgets linked to this category</value>
   </data>
 </root>

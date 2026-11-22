@@ -36,7 +36,7 @@ Public Class AcercaDe
             If IO.File.Exists(rutaCompletaPDF) Then
                 ' Opción 1: Abre el archivo PDF local de forma nativa
                 Proceso.StartInfo.FileName = rutaCompletaPDF
-                Proceso.StartInfo.Verb = "open"
+                Proceso.StartInfo.UseShellExecute = True ' Obligatorio en .NET moderno / MSIX
                 Proceso.Start()
             Else
                 ' Opción 2: Si no existe el local, abre la URL en el navegador predeterminado

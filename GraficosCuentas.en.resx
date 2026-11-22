@@ -121,25 +121,25 @@
     <value>Columns</value>
   </data>
   <data name="TsBtnColumnas.ToolTipText" xml:space="preserve">
-    <value>Column Charts</value>
+    <value>Column charts</value>
   </data>
   <data name="TsBtnAreas.Text" xml:space="preserve">
     <value>Areas</value>
   </data>
   <data name="TsBtnAreas.ToolTipText" xml:space="preserve">
-    <value>Area Type Charts</value>
+    <value>Area charts</value>
   </data>
   <data name="TsBtnLineas.Text" xml:space="preserve">
     <value>Lines</value>
   </data>
   <data name="TsBtnLineas.ToolTipText" xml:space="preserve">
-    <value>Line Type Charts</value>
+    <value>Line charts</value>
   </data>
   <data name="TsBtnPastel.Text" xml:space="preserve">
-    <value>Cake</value>
+    <value>Pie</value>
   </data>
   <data name="TsBtnPastel.ToolTipText" xml:space="preserve">
-    <value>Pie Charts</value>
+    <value>Pie charts</value>
   </data>
   <data name="TSBtnImprimir.Text" xml:space="preserve">
     <value>ToolStripButton1</value>
@@ -151,12 +151,12 @@
     <value>Chart1</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Graphics</value>
+    <value>Charts</value>
   </data>
   <data name="TituloGrafico" xml:space="preserve">
-    <value>Bank Account Chart</value>
+    <value>Chart by bank account</value>
   </data>
   <data name="TSBtnImprimir.ToolTipText" xml:space="preserve">
-    <value>Print Graphic</value>
+    <value>Print chart</value>
   </data>
 </root>

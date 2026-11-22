@@ -118,7 +118,7 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="LblEditando.Text" xml:space="preserve">
-    <value>BEARBEITUNG DES BUCHHALTUNGSKONZEPTS</value>
+    <value>KATEGORIE BEARBEITEN</value>
   </data>
   <data name="Label6.Text" xml:space="preserve">
     <value>Notiz:</value>
@@ -133,45 +133,45 @@
     <value>Typ:</value>
   </data>
   <data name="GroupBox1.Text" xml:space="preserve">
-    <value>Daten zum Rechnungslegungskonzept: </value>
+    <value>Kategoriedaten: </value>
   </data>
   <data name="BtnCancelar.Text" xml:space="preserve">
     <value>Abbrechen</value>
   </data>
   <data name="BtnAceptar.Text" xml:space="preserve">
-    <value>Buchen</value>
+    <value>OK</value>
   </data>
   <data name="BtnEliminar.Text" xml:space="preserve">
-    <value>Beseitigen</value>
+    <value>Löschen</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Buchhaltungskonzept bearbeiten</value>
+    <value>Kategorie bearbeiten</value>
   </data>
   <data name="Concepto_No_Editable" xml:space="preserve">
-    <value>Dieses Konzept ist nicht bearbeitbar, es gehört dem System</value>
+    <value>Diese Systemkategorie kann nicht bearbeitet werden</value>
   </data>
   <data name="EliminarConcepto" xml:space="preserve">
-    <value>Sind Sie sicher, dass Sie das Buchhaltungskonzept eliminieren</value>
+    <value>Möchten Sie wirklich die Kategorie</value>
   </data>
   <data name="EliminarConcepto2" xml:space="preserve">
-    <value>und all seine Notizen zu allen Übungen?.</value>
+    <value>und alle zugehörigen Buchungen aus sämtlichen Buchungsjahren löschen?</value>
   </data>
   <data name="EliminarConcepto4" xml:space="preserve">
-    <value>Fehler beim Löschen des Buchhaltungsposten-Datensatzes</value>
+    <value>Kategorie konnte nicht gelöscht werden</value>
   </data>
   <data name="EliminarConcepto3" xml:space="preserve">
-    <value>Buchhaltungskonzeptregistrierung, Löschung !!</value>
+    <value>Kategorie gelöscht!</value>
   </data>
   <data name="ConceptoSistemaNoBorrar" xml:space="preserve">
-    <value>Systemkonzept kann nicht eliminiert werden</value>
+    <value>Systemkategorien können nicht gelöscht werden</value>
   </data>
   <data name="LblEliminando" xml:space="preserve">
-    <value>ELIMINIERT DAS BUCHHALTUNGSKONZEPT!!</value>
+    <value>KATEGORIE LÖSCHEN!</value>
   </data>
   <data name="ToolTipDescripcion" xml:space="preserve">
-    <value>Beschreibung des Konzepts</value>
+    <value>Kategoriebeschreibung</value>
   </data>
   <data name="AdvertenciaBorradoCascada" xml:space="preserve">
-    <value>⚠️ WARNUNG: Diese Aktion löscht unwiderruflich alle historischen Einträge, wiederkehrenden Einträge und Budgets, die mit diesem Konzept verknüpft sind</value>
+    <value>⚠️ WARNUNG: Alle bisherigen und wiederkehrenden Buchungen sowie Budgets dieser Kategorie werden endgültig gelöscht</value>
   </data>
 </root>

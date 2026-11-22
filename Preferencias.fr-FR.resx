@@ -118,37 +118,37 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="GBoxPantalla.Text" xml:space="preserve">
-    <value>Écran principal d'accueil :</value>
+    <value>Fenêtre principale au démarrage :</value>
   </data>
   <data name="ChbPantallaCompleta.Text" xml:space="preserve">
     <value>Plein écran</value>
   </data>
   <data name="ChbPantallaCierre.Text" xml:space="preserve">
-    <value>Écran selon dernière clôture</value>
+    <value>Rétablir la dernière taille de fenêtre</value>
   </data>
   <data name="BtnSalir.Text" xml:space="preserve">
-    <value>Enregistrer et quitter</value>
+    <value>Enregistrer et fermer</value>
   </data>
   <data name="GroupBox1.Text" xml:space="preserve">
-    <value>Imprimer des rapports:</value>
+    <value>Imprimer les rapports :</value>
   </data>
   <data name="CheckBox3.Text" xml:space="preserve">
-    <value>Directement vers l'imprimante par défaut</value>
+    <value>Utiliser l’imprimante par défaut</value>
   </data>
   <data name="CheckBox2.Text" xml:space="preserve">
-    <value>Choisissez l'imprimante</value>
+    <value>Choisir l’imprimante</value>
   </data>
   <data name="CheckBox1.Text" xml:space="preserve">
-    <value>Aperçu avant impression</value>
+    <value>Afficher l’aperçu avant impression</value>
   </data>
   <data name="TxtBaseDatos.Text" xml:space="preserve">
     <value>C:\</value>
   </data>
   <data name="GroupBox2.Text" xml:space="preserve">
-    <value>Emplacement de la base de données :</value>
+    <value>Emplacement de la base :</value>
   </data>
   <data name="Label1.Text" xml:space="preserve">
-    <value>Devise:</value>
+    <value>Devise :</value>
   </data>
   <data name="TxtPathExportar.Text" xml:space="preserve">
     <value>C:\</value>
@@ -175,10 +175,10 @@
     <value>Italiano</value>
   </data>
   <data name="Label2.Text" xml:space="preserve">
-    <value>Langue :</value>
+    <value>Langue :</value>
   </data>
   <data name="GroupBox3.Text" xml:space="preserve">
-    <value>Exportation de chemins Excel :</value>
+    <value>Dossier d’export Excel :</value>
   </data>
   <data name="CmbMonedas.Items" xml:space="preserve">
     <value>Español</value>
@@ -205,42 +205,42 @@
     <value>Créer un utilisateur</value>
   </data>
   <data name="IntroduceNombreUsuario" xml:space="preserve">
-    <value>Saisissez le nom du nouvel utilisateur ou de l’entreprise
-(ex : Maria ou Company2)</value>
+    <value>Saisissez le nom du nouvel utilisateur ou de la nouvelle entreprise
+(p. ex. María ou Entreprise2)</value>
   </data>
   <data name="NuevoUsuario" xml:space="preserve">
     <value>Nouvel utilisateur</value>
   </data>
   <data name="YaExisteArchivoMismoNombre" xml:space="preserve">
-    <value>Un fichier de base de données portant ce nom existe déjà</value>
+    <value>Un fichier de base de données existe déjà sous le nom</value>
   </data>
   <data name="BtnCambiarEmpresa.Text" xml:space="preserve">
     <value>Changer d’utilisateur</value>
   </data>
   <data name="PreguntaTraspasoEmpresa" xml:space="preserve">
-    <value>La nouvelle base de données sera créée vide. 
+    <value>La nouvelle base de données sera vide.
  
-Souhaitez-vous transférer et maintenir les concepts et comptes bancaires de l’utilisateur actuel : {0} le nouvel utilisateur {1} ?</value>
+Voulez-vous copier les catégories et les comptes bancaires de {0} vers le nouvel utilisateur {1} ?</value>
   </data>
   <data name="TraspasoDatosDinamico" xml:space="preserve">
-    <value>Transfert dynamique de données</value>
+    <value>Transfert dynamique des données</value>
   </data>
   <data name="ExitoRotundo" xml:space="preserve">
-    <value>L’utilisateur {0} créé et enregistré avec succès ! 
+    <value>L’utilisateur {0} a bien été créé et enregistré !
 
-L’application redémarrera immédiatement pour charger le nouveau profil.</value>
+L’application va redémarrer pour charger le nouveau profil.</value>
   </data>
   <data name="ErrorGenerarUsuario" xml:space="preserve">
-    <value>Nouvel utilisateur comptable générant des erreurs</value>
+    <value>Impossible de créer le nouvel utilisateur comptable</value>
   </data>
   <data name="ErrorCambioUsuario" xml:space="preserve">
-    <value>Erreur lors du changement de compagnie sous la chaleur</value>
+    <value>Impossible de changer d’entreprise sans redémarrage</value>
   </data>
   <data name="ExitoCambioUsuario" xml:space="preserve">
-    <value>Connecté avec succès à l’entreprise : {0}. 
-Les données ont été mises à jour à l’écran.</value>
+    <value>Connexion à l’entreprise {0} réussie.
+Les données affichées ont été actualisées.</value>
   </data>
   <data name="CambioUsuario" xml:space="preserve">
-    <value>Changement utilisateur</value>
+    <value>Changement d’utilisateur</value>
   </data>
 </root>

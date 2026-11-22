@@ -118,16 +118,16 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="Label10.Text" xml:space="preserve">
-    <value>Saldo Totale:</value>
+    <value>Saldo totale:</value>
   </data>
   <data name="Label9.Text" xml:space="preserve">
-    <value>Inserisci la descrizione 2</value>
+    <value>Compila Descrizione 2</value>
   </data>
   <data name="Label8.Text" xml:space="preserve">
     <value>Descrizione:</value>
   </data>
   <data name="LblBuscarLetras.Text" xml:space="preserve">
-    <value>Descrizione della ricerca:</value>
+    <value>Cerca descrizione:</value>
   </data>
   <data name="Label7.Text" xml:space="preserve">
     <value>€</value>
@@ -136,93 +136,93 @@
     <value>Nota:</value>
   </data>
   <data name="Label5.Text" xml:space="preserve">
-    <value>Conteggio:</value>
+    <value>Conto:</value>
   </data>
   <data name="Label4.Text" xml:space="preserve">
     <value>Importo:</value>
   </data>
   <data name="Label3.Text" xml:space="preserve">
-    <value>Descrizione della banca:</value>
+    <value>Descrizione bancaria:</value>
   </data>
   <data name="Label2.Text" xml:space="preserve">
-    <value>Concetto:</value>
+    <value>Categoria:</value>
   </data>
   <data name="Label1.Text" xml:space="preserve">
     <value>Data:</value>
   </data>
   <data name="GroupBox1.Text" xml:space="preserve">
-    <value>Dati Excel bancari:</value>
+    <value>Dati del file Excel bancario:</value>
   </data>
   <data name="BtnCancelar.Text" xml:space="preserve">
-    <value>Cancella</value>
+    <value>Annulla</value>
   </data>
   <data name="BtnSaltarApuntes.Text" xml:space="preserve">
-    <value>Nota saltante</value>
+    <value>Salta registrazione</value>
   </data>
   <data name="BtnAceptarOtro.Text" xml:space="preserve">
-    <value>Accetta e altro</value>
+    <value>Salva e continua</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Iniziare con Excel Banking</value>
+    <value>Importazione da Excel bancario</value>
   </data>
   <data name="ErrorLlenarDesplegable" xml:space="preserve">
-    <value>Errore nel compilare il menu a tendina.
+    <value>Impossibile popolare l’elenco a discesa.
 Errore</value>
   </data>
   <data name="SelecDescripcion" xml:space="preserve">
-    <value>Seleziona Descrizione o Tipo da Ricercare (almeno 3)</value>
+    <value>Seleziona una descrizione o digita almeno 3 lettere per cercare</value>
   </data>
   <data name="ImporteAsiento" xml:space="preserve">
-    <value>Quantità dell'iscrizione</value>
+    <value>Importo della registrazione</value>
   </data>
   <data name="BtnDescripcion" xml:space="preserve">
-    <value>Descrizioni di riempimento, da Note salvate</value>
+    <value>Compila le descrizioni dalle registrazioni salvate</value>
   </data>
   <data name="ErrorBuscarLetrasDescripcion" xml:space="preserve">
-    <value>Errore nella ricerca di lettere nella descrizione</value>
+    <value>Errore nella ricerca nella descrizione</value>
   </data>
   <data name="EjercicioActual" xml:space="preserve">
-    <value>L'anno dell'Anno Fiscale non coincide con l'Anno Corrente,
-la data del 31 dicembre dell'anno dell'Anno Fiscale è stabilita</value>
+    <value>L’esercizio non coincide con l’anno corrente.
+La data viene impostata al 31 dicembre dell’esercizio</value>
   </data>
   <data name="Fecha31Diciembre" xml:space="preserve">
-    <value>Data fissata per il 31 dicembre</value>
+    <value>Data impostata al 31 dicembre</value>
   </data>
   <data name="ErrorGrabarRegistro" xml:space="preserve">
-    <value>Errore nel salvare il record, verificare che la data sia corretta e che l'importo non abbia lettere...
+    <value>Impossibile salvare il record. Verifica che la data sia valida e che l’importo non contenga lettere…
 Errore</value>
   </data>
   <data name="NoCantidadImporte" xml:space="preserve">
-    <value>Nessuna somma</value>
+    <value>Nessun importo inserito</value>
   </data>
   <data name="BtnAyuda.Text" xml:space="preserve">
-    <value>Aiuto (?)</value>
+    <value>Guida (?)</value>
   </data>
   <data name="BtnAyuda" xml:space="preserve">
-    <value>Consulta l'aiuto per inserire appunti</value>
+    <value>Apri la guida alla registrazione dei movimenti</value>
   </data>
   <data name="SelecCuenta" xml:space="preserve">
-    <value>Seleziona il Conto a cui si riferisce la Voce</value>
+    <value>Seleziona il conto della registrazione</value>
   </data>
   <data name="ConceptoSeleccionado" xml:space="preserve">
-    <value>Concetto selezionato</value>
+    <value>Categoria selezionata</value>
   </data>
   <data name="ExtractoCompletado" xml:space="preserve">
-    <value>Revisione estratti conto bancari completata!</value>
+    <value>Verifica dell’estratto conto completata!</value>
   </data>
   <data name="ErrorEnExtracto" xml:space="preserve">
-    <value>Errore che assorbe la registrazione del gateway</value>
+    <value>Impossibile leggere la registrazione dall’interfaccia di importazione</value>
   </data>
   <data name="ErrorSaltarApunte" xml:space="preserve">
-    <value>Errore di Skip Note</value>
+    <value>Impossibile saltare la registrazione</value>
   </data>
   <data name="ErrorGuardarApunte" xml:space="preserve">
-    <value>Errore nel salvare la voce effettiva</value>
+    <value>Impossibile salvare la registrazione effettiva</value>
   </data>
   <data name="TxtABuscar" xml:space="preserve">
-    <value>Cerca testo, minimo 3 lettere</value>
+    <value>Testo da cercare, almeno 3 lettere</value>
   </data>
   <data name="LblAyudaBuscar.Text" xml:space="preserve">
-    <value>Digita 3 lettere per filtrare o Elimina e premi Invio per vedere tutte</value>
+    <value>Digita 3 lettere per filtrare oppure premi Canc e poi Invio per mostrare tutto</value>
   </data>
 </root>

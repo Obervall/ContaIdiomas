@@ -118,20 +118,20 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="Label1.Text" xml:space="preserve">
-    <value>Haushaltsbuch 3.0 Premium
+    <value>ContaHogar 3.0 Premium
 
-Diese Anwendung wurde mit Bezug auf die von Eugenio Glez entwickelte,
-Anwendung ContaHogar erstellt.
+Bei der Entwicklung dieser Anwendung habe ich mich an
+ContaHogar von Eugenio Glez. orientiert.
 
 
-Eindrücke und Anregungen können Sie senden an:
+Feedback und Anregungen bitte an:
 </value>
   </data>
   <data name="BtnAceptar.Text" xml:space="preserve">
-    <value>Ok</value>
+    <value>OK</value>
   </data>
   <data name="Label2.Text" xml:space="preserve">
-    <value>Anwendung renoviert von Antonio Oberholzer</value>
+    <value>Anwendung überarbeitet von Antonio Oberholzer</value>
   </data>
   <data name="LblVersion.Text" xml:space="preserve">
     <value>Version</value>
@@ -143,7 +143,7 @@ Eindrücke und Anregungen können Sie senden an:
     <value>Datenschutzerklärung</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Über Haushaltsbuch 3.0 Premium</value>
+    <value>Über ContaHogar 3.0 Premium</value>
   </data>
   <data name="VersionDisponible" xml:space="preserve">
     <value>Verfügbare Version</value>
@@ -152,6 +152,6 @@ Eindrücke und Anregungen können Sie senden an:
     <value>Installierte Version</value>
   </data>
   <data name="BtnPayPal.Text" xml:space="preserve">
-    <value>Spende</value>
+    <value>Spenden</value>
   </data>
 </root>

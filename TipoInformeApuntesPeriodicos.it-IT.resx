@@ -121,24 +121,24 @@
     <value>Raggruppato per date</value>
   </data>
   <data name="RadioButton3.Text" xml:space="preserve">
-    <value>Raggruppato per account</value>
+    <value>Raggruppato per Conti</value>
   </data>
   <data name="RadioButton2.Text" xml:space="preserve">
-    <value>Raggruppato per concetti</value>
+    <value>Raggruppa per categoria</value>
   </data>
   <data name="RadioButton1.Text" xml:space="preserve">
-    <value>Dettagli di tutte le mosse</value>
+    <value>Dettaglio di tutte le mosse</value>
   </data>
   <data name="GroupBox1.Text" xml:space="preserve">
-    <value>Seleziona il tipo di Report</value>
+    <value>Seleziona il tipo di report</value>
   </data>
   <data name="BtnAceptar.Text" xml:space="preserve">
-    <value>Accetta</value>
+    <value>OK</value>
   </data>
   <data name="BtnCancelar.Text" xml:space="preserve">
-    <value>Cancella</value>
+    <value>Annulla</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Tipo di rapporto Note periodiche</value>
+    <value>Tipo di report per movimenti ricorrenti</value>
   </data>
 </root>

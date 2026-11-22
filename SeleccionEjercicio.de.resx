@@ -118,28 +118,28 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="Label1.Text" xml:space="preserve">
-    <value>Steuerjahr:</value>
+    <value>Buchungsjahr:</value>
   </data>
   <data name="BtnCrearNuevo.Text" xml:space="preserve">
-    <value>Neu anlegen</value>
+    <value>Neu erstellen</value>
   </data>
   <data name="BtnAceptar.Text" xml:space="preserve">
-    <value>&amp;Ok</value>
+    <value>&amp;OK</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Wählen Sie die Übung aus</value>
+    <value>Buchungsjahr auswählen</value>
   </data>
   <data name="MsgIntroEjercicio" xml:space="preserve">
-    <value>Das neue Haushaltsjahr beginnt</value>
+    <value>Neues Buchungsjahr eingeben</value>
   </data>
   <data name="MsgTituloEjercicio" xml:space="preserve">
-    <value>Neue Übung</value>
+    <value>Neues Buchungsjahr</value>
   </data>
   <data name="MsgEjercicioAño" xml:space="preserve">
-    <value>Jahr Geschäftsjahr = laufendes Jahr</value>
+    <value>Buchungsjahr = aktuelles Jahr</value>
   </data>
   <data name="MsgAvisoAño" xml:space="preserve">
-    <value>Das Haushaltsjahr muss ein Jahr zwischen 1900 und 3000 sein</value>
+    <value>Das Buchungsjahr muss zwischen 1900 und 3000 liegen</value>
   </data>
   <data name="MsgExiste" xml:space="preserve">
     <value>Es gibt bereits eine Aufzeichnung über die </value>
@@ -151,10 +151,10 @@
     <value>Es existieren keine Aufzeichnungen</value>
   </data>
   <data name="MsgErrorAñadirEjercicio" xml:space="preserve">
-    <value>Fehler beim Hinzufügen neuer Übung </value>
+    <value>Neues Buchungsjahr konnte nicht hinzugefügt werden </value>
   </data>
   <data name="MsgErrorBuscarEjercicio" xml:space="preserve">
-    <value>Fehlersuche nach der neuen Übung </value>
+    <value>Neues Buchungsjahr wurde nicht gefunden </value>
   </data>
   <data name="BtnCancelar.Text" xml:space="preserve">
     <value>Abbrechen</value>

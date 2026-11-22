@@ -118,60 +118,60 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="LblNumRegistros.Text" xml:space="preserve">
-    <value>(Non filtrato)</value>
+    <value>(Senza filtri)</value>
   </data>
   <data name="Label1.Text" xml:space="preserve">
-    <value>Reg.:</value>
+    <value>Rec.:</value>
   </data>
   <data name="GroupBox1.Text" xml:space="preserve">
     <value>Record</value>
   </data>
   <data name="GroupBox2.Text" xml:space="preserve">
-    <value>Edizione</value>
+    <value>Modifica</value>
   </data>
   <data name="GroupBox3.Text" xml:space="preserve">
-    <value>Rapporti</value>
+    <value>Report</value>
   </data>
   <data name="BtnSalir.Text" xml:space="preserve">
-    <value>Esci</value>
+    <value>Chiudi</value>
   </data>
   <data name="Label3.Text" xml:space="preserve">
     <value>Tipo:</value>
   </data>
   <data name="GroupBox4.Text" xml:space="preserve">
-    <value>Concetto di tipo</value>
+    <value>Tipo di categoria</value>
   </data>
   <data name="GroupBox8.Text" xml:space="preserve">
     <value>Navigazione</value>
   </data>
   <data name="LblConceptos.Text" xml:space="preserve">
-    <value>CONCETTI</value>
+    <value>CATEGORIE</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Concetti contabili</value>
+    <value>Categorie contabili</value>
   </data>
   <data name="CmbTipoConcepto.Items" xml:space="preserve">
-    <value>SPESE</value>
+    <value>USCITA</value>
   </data>
   <data name="CmbTipoConcepto.Items1" xml:space="preserve">
-    <value>REDDITO</value>
+    <value>ENTRATA</value>
   </data>
   <data name="CmbTipoConcepto.Items2" xml:space="preserve">
     <value>SPECIALE</value>
   </data>
   <data name="Concepto_Contable" xml:space="preserve">
-    <value>Concetto di Contabilità</value>
+    <value>Categoria contabile</value>
   </data>
   <data name="ListadoConceptosContables" xml:space="preserve">
-    <value>Elenco dei concetti contabili.</value>
+    <value>Elenco delle categorie contabili.</value>
   </data>
   <data name="ListadoConceptosContablesFiltrado" xml:space="preserve">
-    <value>Elenco dei concetti contabili. Filtrato da:</value>
+    <value>Elenco delle categorie contabili. Filtro:</value>
   </data>
   <data name="Desc_TRASPASO" xml:space="preserve">
-    <value>Concetto di sistema per il trasferimento tra conti bancari, utilizzato per prelievi ATM...</value>
+    <value>Categoria di sistema per i giroconti, compresi i prelievi al bancomat...</value>
   </data>
   <data name="Desc_SALDO" xml:space="preserve">
-    <value>Concetto di sistema per l'Opening Balance</value>
+    <value>Categoria di sistema per il saldo iniziale</value>
   </data>
 </root>

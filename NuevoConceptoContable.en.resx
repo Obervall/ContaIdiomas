@@ -136,35 +136,35 @@
     <value>Type:</value>
   </data>
   <data name="GroupBox1.Text" xml:space="preserve">
-    <value>Accounting Concept Data: </value>
+    <value>Category details: </value>
   </data>
   <data name="BtnCancelar.Text" xml:space="preserve">
     <value>Cancel</value>
   </data>
   <data name="BtnAceptar.Text" xml:space="preserve">
-    <value>Accept</value>
+    <value>OK</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>New Accounting Concept</value>
+    <value>New accounting category</value>
   </data>
   <data name="SeleccionarTipo" xml:space="preserve">
-    <value>Select the Type of Accounting Concept</value>
+    <value>Select the category type</value>
   </data>
   <data name="IntroducirDescripcion" xml:space="preserve">
-    <value>Enter a description for the Accounting Concept</value>
+    <value>Enter a description for the category</value>
   </data>
   <data name="MsgNombre" xml:space="preserve">
-    <value>Enter a Code to identify the Accounting Concept.
-They can be Numbers (1,2,3,4..) or Letters
-(More recommended... Leisure, Car, Rent, Salary,...)</value>
+    <value>Enter a code to identify the category.
+Use numbers (1,2,3,4...) or letters.
+(Recommended: Leisure, Car, Rent, Salary,...)</value>
   </data>
   <data name="NoNombreSaldo" xml:space="preserve">
-    <value>A Concept cannot be created with the name BALANCE</value>
+    <value>You cannot create a category named SALDO</value>
   </data>
   <data name="YaExisteConcepto" xml:space="preserve">
-    <value>already exists in Accounting Concepts</value>
+    <value>already exists in Accounting categories</value>
   </data>
   <data name="MsgDatosNombre" xml:space="preserve">
-    <value>There is NO Data on Name...</value>
+    <value>Name is required</value>
   </data>
 </root>

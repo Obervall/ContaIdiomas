@@ -118,42 +118,42 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="RadioButton9.Text" xml:space="preserve">
-    <value>Graphique mensuel 3D</value>
+    <value>Graphique du mois 3D</value>
   </data>
   <data name="RadioButton8.Text" xml:space="preserve">
-    <value>Graphique des dates 3D</value>
+    <value>Graphique de dates 3D</value>
   </data>
   <data name="RadioButton7.Text" xml:space="preserve">
-    <value>Graphique par comptes bancaires 3D</value>
+    <value>Graphique 3D des comptes bancaires</value>
   </data>
   <data name="RadioButton6.Text" xml:space="preserve">
-    <value>Graphique par concepts comptables 3D</value>
+    <value>Graphique 3D par catégorie</value>
   </data>
   <data name="RadioButton5.Text" xml:space="preserve">
-    <value>Graphique par......</value>
+    <value>Classement par ......</value>
   </data>
   <data name="RadioButton4.Text" xml:space="preserve">
-    <value>Graphique par mois</value>
+    <value>Classement par mois</value>
   </data>
   <data name="RadioButton3.Text" xml:space="preserve">
-    <value>Graphique par dates</value>
+    <value>Graphique par date</value>
   </data>
   <data name="RadioButton2.Text" xml:space="preserve">
-    <value>Graphique par comptes bancaires</value>
+    <value>Graphique par compte bancaire</value>
   </data>
   <data name="RadioButton1.Text" xml:space="preserve">
-    <value>Graphique par concepts comptables</value>
+    <value>Graphique par catégorie comptable</value>
   </data>
   <data name="GroupBox1.Text" xml:space="preserve">
     <value>Sélectionnez le type de graphique souhaité</value>
   </data>
   <data name="BtnAceptar.Text" xml:space="preserve">
-    <value>Accepter</value>
+    <value>OK</value>
   </data>
   <data name="BtnCancelar.Text" xml:space="preserve">
     <value>Annuler</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Type de graphique Notes périodiques</value>
+    <value>Type de graphique des écritures récurrentes</value>
   </data>
 </root>

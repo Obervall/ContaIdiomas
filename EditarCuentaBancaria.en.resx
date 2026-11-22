@@ -130,39 +130,39 @@
     <value>Name:</value>
   </data>
   <data name="Label2.Text" xml:space="preserve">
-    <value>Account Type:</value>
+    <value>Account type:</value>
   </data>
   <data name="GroupBox1.Text" xml:space="preserve">
-    <value>Bank Account Data: </value>
+    <value>Bank account details: </value>
   </data>
   <data name="BtnCancelar.Text" xml:space="preserve">
     <value>Cancel</value>
   </data>
   <data name="BtnAceptar.Text" xml:space="preserve">
-    <value>Accept</value>
+    <value>OK</value>
   </data>
   <data name="BtnEliminar.Text" xml:space="preserve">
     <value>Delete</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Edit Bank Account</value>
+    <value>Edit bank account</value>
   </data>
   <data name="LblEliminando" xml:space="preserve">
-    <value>DELETE BANK ACCOUNT !!</value>
+    <value>DELETE BANK ACCOUNT!</value>
   </data>
   <data name="EliminarCuenta" xml:space="preserve">
-    <value>Are you sure to delete the bank account</value>
+    <value>Are you sure you want to delete the bank account</value>
   </data>
   <data name="EliminarCuenta2" xml:space="preserve">
-    <value>and all his Transactions of All the Exercises?.</value>
+    <value>and all its entries from every accounting year?</value>
   </data>
   <data name="EliminarCuenta3" xml:space="preserve">
-    <value>Bank Account Registration, Deleted!!</value>
+    <value>Bank account deleted!</value>
   </data>
   <data name="EliminarCuenta4" xml:space="preserve">
-    <value>Error Deleting Bank Account Registration</value>
+    <value>Could not delete the bank account</value>
   </data>
   <data name="EliminarCuenta5" xml:space="preserve">
-    <value>Unable to Delete Bank Accounts</value>
+    <value>Bank accounts cannot be deleted</value>
   </data>
 </root>

@@ -118,10 +118,10 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="LblEditando.Text" xml:space="preserve">
-    <value>EDITAR CONTA BANCÁRIA</value>
+    <value>EDIÇÃO DE CONTA BANCÁRIA</value>
   </data>
   <data name="Label6.Text" xml:space="preserve">
-    <value>Observação:</value>
+    <value>Nota:</value>
   </data>
   <data name="Label4.Text" xml:space="preserve">
     <value>Número:</value>
@@ -139,7 +139,7 @@
     <value>Cancelar</value>
   </data>
   <data name="BtnAceptar.Text" xml:space="preserve">
-    <value>Aceitar</value>
+    <value>OK</value>
   </data>
   <data name="BtnEliminar.Text" xml:space="preserve">
     <value>Eliminar</value>
@@ -148,21 +148,21 @@
     <value>Editar conta bancária</value>
   </data>
   <data name="LblEliminando" xml:space="preserve">
-    <value>EXCLUA CONTA BANCÁRIA!!</value>
+    <value>ELIMINAR CONTA BANCÁRIA!</value>
   </data>
   <data name="EliminarCuenta" xml:space="preserve">
-    <value>Você tem certeza de que vai deletar a conta bancária</value>
+    <value>Tem a certeza de que pretende eliminar a conta bancária</value>
   </data>
   <data name="EliminarCuenta2" xml:space="preserve">
-    <value>e todas as suas Notas de Todos os Exercícios?.</value>
+    <value>e todos os seus movimentos de todos os exercícios?</value>
   </data>
   <data name="EliminarCuenta3" xml:space="preserve">
-    <value>Registro da conta bancária, excluído!!</value>
+    <value>Conta bancária eliminada!</value>
   </data>
   <data name="EliminarCuenta4" xml:space="preserve">
-    <value>Erro ao excluir o registro da conta bancária</value>
+    <value>Não foi possível eliminar a conta bancária</value>
   </data>
   <data name="EliminarCuenta5" xml:space="preserve">
-    <value>Não é possível excluir contas bancárias</value>
+    <value>Não é possível eliminar contas bancárias</value>
   </data>
 </root>

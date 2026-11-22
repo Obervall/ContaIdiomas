@@ -118,24 +118,24 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="Label1.Text" xml:space="preserve">
-    <value>Sélectionnez les éléments souhaités :</value>
+    <value>Sélectionnez les éléments souhaités :</value>
   </data>
   <data name="Label2.Text" xml:space="preserve">
-    <value>(Contrôle+Clic, pour une sélection multiple)</value>
+    <value>(Control+Clic, pour une sélection multiple)</value>
   </data>
   <data name="BtnTodos.Text" xml:space="preserve">
     <value>Sélectionner tout</value>
   </data>
   <data name="BtnContinuar.Text" xml:space="preserve">
-    <value>Continuer la 2D</value>
+    <value>Continuer en 2D</value>
   </data>
   <data name="BtnContinuar3D.Text" xml:space="preserve">
-    <value>Continuer la 3D</value>
+    <value>Continuer en 3D</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Sélection des données sur le revenu uniquement</value>
+    <value>Sélection des données uniquement sur le chiffre d’affaires</value>
   </data>
   <data name="MsgDeseleccionar" xml:space="preserve">
-    <value>Désélectionner tout</value>
+    <value>Tout désélectionner</value>
   </data>
 </root>

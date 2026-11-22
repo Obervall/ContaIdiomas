@@ -118,43 +118,43 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="RadioButton9.Text" xml:space="preserve">
-    <value>3D Monthly Chart</value>
+    <value>3D Month Chart</value>
   </data>
   <data name="RadioButton8.Text" xml:space="preserve">
     <value>3D Date Chart</value>
   </data>
   <data name="RadioButton7.Text" xml:space="preserve">
-    <value>Chart by 3D Bank Accounts</value>
+    <value>3D Bank Account Chart</value>
   </data>
   <data name="RadioButton6.Text" xml:space="preserve">
-    <value>Chart by 3D Accounting Concepts</value>
+    <value>3D chart by category</value>
   </data>
   <data name="RadioButton5.Text" xml:space="preserve">
-    <value>Chart by......</value>
+    <value>Chart by ......</value>
   </data>
   <data name="RadioButton4.Text" xml:space="preserve">
     <value>Chart by Months</value>
   </data>
   <data name="RadioButton3.Text" xml:space="preserve">
-    <value>Chart by Dates</value>
+    <value>Chart by date</value>
   </data>
   <data name="RadioButton2.Text" xml:space="preserve">
-    <value>Chart by Bank Accounts</value>
+    <value>Chart by bank account</value>
   </data>
   <data name="RadioButton1.Text" xml:space="preserve">
-    <value>Chart by Accounting Concepts</value>
+    <value>Chart by accounting category</value>
   </data>
   <data name="GroupBox1.Text" xml:space="preserve">
-    <value>Select the Type of Chart you want</value>
+    <value>Select the Chart Type you want</value>
   </data>
   <data name="BtnAceptar.Text" xml:space="preserve">
-    <value>Accept</value>
+    <value>OK</value>
   </data>
   <data name="BtnCancelar.Text" xml:space="preserve">
     <value>Cancel</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Tipo de Gráfico</value>
+    <value>Chart Type</value>
   </data>
   <data name="Label1.Text" xml:space="preserve">
     <value>Label1</value>

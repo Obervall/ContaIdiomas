@@ -127,19 +127,19 @@
     <value>Áreas</value>
   </data>
   <data name="TsBtnAreas.ToolTipText" xml:space="preserve">
-    <value>Gráficos de tipo de área</value>
+    <value>Gráficos de áreas</value>
   </data>
   <data name="TsBtnLineas.Text" xml:space="preserve">
     <value>Linhas</value>
   </data>
   <data name="TsBtnLineas.ToolTipText" xml:space="preserve">
-    <value>Gráficos de tipo de linha</value>
+    <value>Gráficos de linhas</value>
   </data>
   <data name="TsBtnPastel.Text" xml:space="preserve">
-    <value>Bolo</value>
+    <value>Circular</value>
   </data>
   <data name="TsBtnPastel.ToolTipText" xml:space="preserve">
-    <value>Gráficos de pizza</value>
+    <value>Gráficos circulares</value>
   </data>
   <data name="TSBtnImprimir.Text" xml:space="preserve">
     <value>ToolStripButton1</value>
@@ -148,15 +148,15 @@
     <value>ToolStrip1</value>
   </data>
   <data name="Chart1.Text" xml:space="preserve">
-    <value>Gráfico 1</value>
+    <value>Chart1</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
     <value>Gráficos</value>
   </data>
   <data name="TituloGrafico" xml:space="preserve">
-    <value>Tabela de Datas</value>
+    <value>Gráfico por data</value>
   </data>
   <data name="TSBtnImprimir.ToolTipText" xml:space="preserve">
-    <value>Impressão</value>
+    <value>Imprimir</value>
   </data>
 </root>

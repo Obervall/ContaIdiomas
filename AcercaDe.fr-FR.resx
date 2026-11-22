@@ -118,20 +118,20 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="Label1.Text" xml:space="preserve">
-    <value>FinancesFamille 3.0 Premium
+    <value>ContaHogar 3.0 Premium
 
-J'ai créé cette application en prenant pour référence,
-celle de ContaHogar, créée par Eugenio Glez.
+J’ai développé cette application en m’inspirant de
+ContaHogar, créé par Eugenio Glez.
 
 
-Vous pouvez envoyer vos impressions et suggestions à :
+Vous pouvez envoyer vos remarques et suggestions à :
 </value>
   </data>
   <data name="BtnAceptar.Text" xml:space="preserve">
-    <value>Accepter</value>
+    <value>OK</value>
   </data>
   <data name="Label2.Text" xml:space="preserve">
-    <value>Application rénovée par Antonio Oberholzer</value>
+    <value>Application remaniée par Antonio Oberholzer</value>
   </data>
   <data name="LblVersion.Text" xml:space="preserve">
     <value>Version</value>
@@ -143,7 +143,7 @@ Vous pouvez envoyer vos impressions et suggestions à :
     <value>Politique de confidentialité</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>À propos de FinancesFamille 3.0 Premium</value>
+    <value>À propos de ContaHogar 3.0 Premium</value>
   </data>
   <data name="VersionDisponible" xml:space="preserve">
     <value>Version disponible</value>
@@ -152,6 +152,6 @@ Vous pouvez envoyer vos impressions et suggestions à :
     <value>Version installée</value>
   </data>
   <data name="BtnPayPal.Text" xml:space="preserve">
-    <value>Don</value>
+    <value>Faire un don</value>
   </data>
 </root>

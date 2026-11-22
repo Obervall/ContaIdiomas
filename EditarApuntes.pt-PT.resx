@@ -118,31 +118,31 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="LblEditando.Text" xml:space="preserve">
-    <value>EDITANDO ENTRADA CONTÁBIL</value>
+    <value>EDIÇÃO DE MOVIMENTO</value>
   </data>
   <data name="Label7.Text" xml:space="preserve">
     <value>€</value>
   </data>
   <data name="Label6.Text" xml:space="preserve">
-    <value>Observação:</value>
+    <value>Nota:</value>
   </data>
   <data name="Label5.Text" xml:space="preserve">
     <value>Conta:</value>
   </data>
   <data name="Label4.Text" xml:space="preserve">
-    <value>Quantia:</value>
+    <value>Montante:</value>
   </data>
   <data name="Label3.Text" xml:space="preserve">
     <value>Descrição:</value>
   </data>
   <data name="Label2.Text" xml:space="preserve">
-    <value>Conceito:</value>
+    <value>Categoria:</value>
   </data>
   <data name="Label1.Text" xml:space="preserve">
     <value>Data:</value>
   </data>
   <data name="GroupBox1.Text" xml:space="preserve">
-    <value>Nota Dados: </value>
+    <value>Dados do movimento: </value>
   </data>
   <data name="BtnCancelar.Text" xml:space="preserve">
     <value>Cancelar</value>
@@ -151,42 +151,42 @@
     <value>Eliminar</value>
   </data>
   <data name="BtnAceptar.Text" xml:space="preserve">
-    <value>Aceitar</value>
+    <value>OK</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Editar notas</value>
+    <value>Editar movimentos</value>
   </data>
   <data name="LblEliminando" xml:space="preserve">
-    <value>EXCLUA A ENTRADA CONTÁBIL!!</value>
+    <value>ELIMINAR MOVIMENTO!</value>
   </data>
   <data name="MsgBoxRegistroBorrado" xml:space="preserve">
-    <value>Registro de Registro Contabilístico, Exclusão!!</value>
+    <value>Movimento eliminado!</value>
   </data>
   <data name="MsgBoxErrorEliminarRegistro" xml:space="preserve">
-    <value>Erro ao excluir o registro de registro de registro contábil</value>
+    <value>Não foi possível eliminar o movimento</value>
   </data>
   <data name="MsgBoxNoHayImporte" xml:space="preserve">
-    <value>Não existe NENHUM valor no valor</value>
+    <value>Nenhum montante introduzido</value>
   </data>
   <data name="MsgBoxErrorInsertar" xml:space="preserve">
-    <value>Processamento de erros da entrada</value>
+    <value>Não foi possível processar o movimento</value>
   </data>
   <data name="ToolTipSeleccionarCuenta" xml:space="preserve">
-    <value>Selecione a Conta à qual a Entrada se refere</value>
+    <value>Selecione a conta deste movimento</value>
   </data>
   <data name="ToolTipSeleccionarDescripcion" xml:space="preserve">
-    <value>Insira uma descrição para a entrada</value>
+    <value>Introduza uma descrição para o movimento</value>
   </data>
   <data name="ToolTipIngresarImporte" xml:space="preserve">
-    <value>Valor da Inscrição</value>
+    <value>Montante do movimento</value>
   </data>
   <data name="ToolTipSeleccionarConcepto" xml:space="preserve">
-    <value>Selecione o conceito ao qual a Nota se refere</value>
+    <value>Selecione a categoria do movimento</value>
   </data>
   <data name="MsgBoxEliminarApunte" xml:space="preserve">
-    <value>Você tem certeza de que vai deletar a entrada de contabilidade selecionada?</value>
+    <value>Eliminar o movimento selecionado?</value>
   </data>
   <data name="ToolTipModificaImporte" xml:space="preserve">
-    <value>Modificar Quantidade, se for -, digite + o Tipo é responsável por Mudar o sinal</value>
+    <value>Introduza um montante positivo (+), mesmo que seja negativo (-). O tipo determina o sinal.</value>
   </data>
 </root>

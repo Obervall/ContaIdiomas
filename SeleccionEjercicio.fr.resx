@@ -118,43 +118,43 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="Label1.Text" xml:space="preserve">
-    <value>Exercice:</value>
+    <value>Exercice :</value>
   </data>
   <data name="BtnCrearNuevo.Text" xml:space="preserve">
-    <value>Créer nouveau</value>
+    <value>Créer du nouveau</value>
   </data>
   <data name="BtnAceptar.Text" xml:space="preserve">
-    <value>&amp;Accepter</value>
+    <value>&amp;OK</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Sélectionnez l'exercice</value>
+    <value>Sélectionner l’exercice</value>
   </data>
   <data name="MsgIntroEjercicio" xml:space="preserve">
-    <value>Entrée dans la nouvelle année fiscale</value>
+    <value>Saisissez le nouvel exercice</value>
   </data>
   <data name="MsgTituloEjercicio" xml:space="preserve">
     <value>Nouvel exercice</value>
   </data>
   <data name="MsgEjercicioAño" xml:space="preserve">
-    <value>Année Exercice Fiscal = Année en cours</value>
+    <value>Exercice = année en cours</value>
   </data>
   <data name="MsgAvisoAño" xml:space="preserve">
-    <value>L’exercice fiscal doit être un an compris entre 1900 et 3000</value>
+    <value>L’exercice doit être compris entre 1900 et 3000</value>
   </data>
   <data name="MsgExiste" xml:space="preserve">
-    <value>Il existe déjà un enregistrement de la </value>
+    <value>Il existe déjà une trace de la </value>
   </data>
   <data name="MsgNoExiste" xml:space="preserve">
-    <value>Il n’existe aucun enregistrement de la </value>
+    <value>Il n’existe aucune trace de la </value>
   </data>
   <data name="MsgNoExistenReg" xml:space="preserve">
     <value>Aucun document n’existe</value>
   </data>
   <data name="MsgErrorAñadirEjercicio" xml:space="preserve">
-    <value>Erreur : Ajout d’un nouvel exercice </value>
+    <value>Impossible d’ajouter le nouvel exercice </value>
   </data>
   <data name="MsgErrorBuscarEjercicio" xml:space="preserve">
-    <value>Recherche d’erreur pour le nouvel exercice </value>
+    <value>Nouvel exercice introuvable </value>
   </data>
   <data name="BtnCancelar.Text" xml:space="preserve">
     <value>Annuler</value>

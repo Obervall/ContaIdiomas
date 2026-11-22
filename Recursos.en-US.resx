@@ -118,7 +118,7 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="Ejercicio" xml:space="preserve">
-    <value>Fiscal Year</value>
+    <value>Accounting year</value>
   </data>
   <data name="TitolApp" xml:space="preserve">
     <value>My Accounts with </value>
@@ -127,28 +127,28 @@
     <value>Version</value>
   </data>
   <data name="ToolTipAplicarFiltro" xml:space="preserve">
-    <value>Apply the filter to the Records</value>
+    <value>Apply the filter to Records</value>
   </data>
   <data name="ToolTipQuitarFiltro" xml:space="preserve">
-    <value>Remove the filter from the Records</value>
+    <value>Remove the filter from the Logs</value>
   </data>
   <data name="ToolTipAñadir" xml:space="preserve">
-    <value>Add Registration</value>
+    <value>Add Record</value>
   </data>
   <data name="ToolTipEditar" xml:space="preserve">
-    <value>Edit Registry</value>
+    <value>Edit Record</value>
   </data>
   <data name="ToolTipEliminar" xml:space="preserve">
-    <value>Delete Registry</value>
+    <value>Delete Record</value>
   </data>
   <data name="ToolTipBuscar" xml:space="preserve">
-    <value>Search Registry</value>
+    <value>Search Record</value>
   </data>
   <data name="ToolTipImprimir" xml:space="preserve">
     <value>Print</value>
   </data>
   <data name="ToolTipSeguirBuscando" xml:space="preserve">
-    <value>Press to Continue Searching or F3</value>
+    <value>Press to Continue Searching for F3</value>
   </data>
   <data name="ToolTipGraficos" xml:space="preserve">
     <value>Show Charts</value>
@@ -160,16 +160,16 @@
     <value>Exit/Close Window</value>
   </data>
   <data name="ToolTipPrimero" xml:space="preserve">
-    <value>Go to First Record</value>
+    <value>Go to first record</value>
   </data>
   <data name="ToolTipAnterior" xml:space="preserve">
-    <value>Go to Previous Record</value>
+    <value>Go to previous record</value>
   </data>
   <data name="ToolTipSiguiente" xml:space="preserve">
-    <value>Go to Next Record</value>
+    <value>Go to next record</value>
   </data>
   <data name="ToolTipUltimo" xml:space="preserve">
-    <value>Go to Last Record</value>
+    <value>Go to last record</value>
   </data>
   <data name="ToolTipEliminaSeleccion" xml:space="preserve">
     <value>Delete Selected Rows from the Grid
@@ -179,28 +179,28 @@ They are not removed from the database</value>
     <value>Invalid date format</value>
   </data>
   <data name="MsgDatos1" xml:space="preserve">
-    <value>There is no match with the data entered</value>
+    <value>There is no match with the entered data</value>
   </data>
   <data name="MsgDatos2" xml:space="preserve">
-    <value>There are no more Records that Match the data entered</value>
+    <value>No more Records Match the Entered Data</value>
   </data>
   <data name="MsgFila1" xml:space="preserve">
     <value>First Row Selected</value>
   </data>
   <data name="MsgFila2" xml:space="preserve">
-    <value>Last Row Selected</value>
+    <value>Last Selected Row</value>
   </data>
   <data name="NoExistenRegistros" xml:space="preserve">
     <value>There are no records of the</value>
   </data>
   <data name="ErrorAlCrearEjercicio" xml:space="preserve">
-    <value>Error creating exercise</value>
+    <value>Could not create the accounting year</value>
   </data>
   <data name="ErrorAlBuscarEjercicio" xml:space="preserve">
-    <value>Error searching for exercise</value>
+    <value>Could not find the accounting year</value>
   </data>
   <data name="VersionInstalada" xml:space="preserve">
-    <value>Installed Version:</value>
+    <value>Installed version:</value>
   </data>
   <data name="VersionDisponible" xml:space="preserve">
     <value>Available version:</value>
@@ -212,7 +212,7 @@ They are not removed from the database</value>
     <value>(Unfiltered)</value>
   </data>
   <data name="CON" xml:space="preserve">
-    <value>WITH</value>
+    <value>CON</value>
   </data>
   <data name="Tipo" xml:space="preserve">
     <value>Type</value>
@@ -242,13 +242,13 @@ They are not removed from the database</value>
     <value>All Fields</value>
   </data>
   <data name="ToolTipAceptar" xml:space="preserve">
-    <value>Accept and Exit</value>
+    <value>Save and close</value>
   </data>
   <data name="ToolTipCancelar" xml:space="preserve">
     <value>Cancel</value>
   </data>
   <data name="ErrorModificarRegistro" xml:space="preserve">
-    <value>Error Modifying the Registry</value>
+    <value>Could not edit the record</value>
   </data>
   <data name="Nombre" xml:space="preserve">
     <value>Name</value>
@@ -260,10 +260,10 @@ They are not removed from the database</value>
     <value>Balance</value>
   </data>
   <data name="ErrorAlEjecutar" xml:space="preserve">
-    <value>Error Running</value>
+    <value>Error on execution</value>
   </data>
   <data name="EFECTIVO" xml:space="preserve">
-    <value>CASH BOX</value>
+    <value>CASH</value>
   </data>
   <data name="BBVA" xml:space="preserve">
     <value>BBVA</value>
@@ -275,7 +275,7 @@ They are not removed from the database</value>
     <value>PENSION PLAN</value>
   </data>
   <data name="FinalTabla" xml:space="preserve">
-    <value>Has reached the bottom of the table</value>
+    <value>It has reached the end of the table</value>
   </data>
   <data name="Existe" xml:space="preserve">
     <value>already exists in</value>
@@ -284,121 +284,121 @@ They are not removed from the database</value>
     <value>There is NO Data in</value>
   </data>
   <data name="RegistroBorrado" xml:space="preserve">
-    <value>The record has been successfully erased</value>
+    <value>The record has been successfully deleted</value>
   </data>
   <data name="RegistroNoBorradoVerificar" xml:space="preserve">
     <value>The record could not be deleted. Verify</value>
   </data>
   <data name="ErrorEliminarRegistro" xml:space="preserve">
-    <value>Failed to delete the registry</value>
+    <value>Error trying to delete the record</value>
   </data>
   <data name="Error" xml:space="preserve">
     <value>Error</value>
   </data>
   <data name="AccionCancelada" xml:space="preserve">
-    <value>Action Cancelled</value>
+    <value>Action Canceled</value>
   </data>
   <data name="ErrorVerificarIntegridad" xml:space="preserve">
-    <value>Failure to Verify Integrity</value>
+    <value>Error Verifying Integrity</value>
   </data>
   <data name="AGUA" xml:space="preserve">
-    <value>WATER</value>
+    <value>AGUA</value>
   </data>
   <data name="ALIMENTACION" xml:space="preserve">
-    <value>FOOD</value>
+    <value>ALIMENTACION</value>
   </data>
   <data name="CANAL+" xml:space="preserve">
     <value>CANAL+</value>
   </data>
   <data name="CASA" xml:space="preserve">
-    <value>HOUSE</value>
+    <value>CASA</value>
   </data>
   <data name="CLIENTE00" xml:space="preserve">
-    <value>CLIENT</value>
+    <value>CLIENTE</value>
   </data>
   <data name="COMUNIDAD" xml:space="preserve">
-    <value>COMMUNITY</value>
+    <value>COMUNIDAD</value>
   </data>
   <data name="DECESOS" xml:space="preserve">
-    <value>DEATHS</value>
+    <value>DECESOS</value>
   </data>
   <data name="ESTETICA" xml:space="preserve">
-    <value>AESTHETICS</value>
+    <value>ESTETICA</value>
   </data>
   <data name="FARMACIA" xml:space="preserve">
-    <value>PHARMACY</value>
+    <value>FARMACIA</value>
   </data>
   <data name="GAS_NATURAL" xml:space="preserve">
     <value>GAS NATURAL</value>
   </data>
   <data name="GASOLINA" xml:space="preserve">
-    <value>GASOLINE</value>
+    <value>GASOLINA</value>
   </data>
   <data name="GASTOS_BANCARIOS" xml:space="preserve">
-    <value>BANK CHARGES</value>
+    <value>GASTOS BANCARIOS</value>
   </data>
   <data name="HACIENDA" xml:space="preserve">
-    <value>TREASURY</value>
+    <value>HACIENDA</value>
   </data>
   <data name="IMPUESTO_1" xml:space="preserve">
-    <value>TAX 1</value>
+    <value>IMPUESTO 1</value>
   </data>
   <data name="IMPUESTO_2" xml:space="preserve">
-    <value>TAX 2</value>
+    <value>IMPUESTO 2</value>
   </data>
   <data name="IMPUESTO_3" xml:space="preserve">
-    <value>TAX 3</value>
+    <value>IMPUESTO 3</value>
   </data>
   <data name="IMPUESTO_4" xml:space="preserve">
-    <value>TAX 4</value>
+    <value>IMPUESTO 4</value>
   </data>
   <data name="IMPUESTO_5" xml:space="preserve">
-    <value>TAX 5</value>
+    <value>IMPUESTO 5</value>
   </data>
   <data name="INTERESES" xml:space="preserve">
-    <value>INTERESTS</value>
+    <value>INTERESES</value>
   </data>
   <data name="JARDIN" xml:space="preserve">
-    <value>GARDEN</value>
+    <value>JARDIN</value>
   </data>
   <data name="LUZ" xml:space="preserve">
-    <value>LIGHT</value>
+    <value>LUZ</value>
   </data>
   <data name="OCIO" xml:space="preserve">
-    <value>LEISURE</value>
+    <value>OCIO</value>
   </data>
   <data name="PENSION" xml:space="preserve">
-    <value>SALARY</value>
+    <value>PENSION</value>
   </data>
   <data name="REGULARIZACION_1" xml:space="preserve">
-    <value>REGULARIZATION 1</value>
+    <value>REGULARIZACION 1</value>
   </data>
   <data name="REGULARIZACION_2" xml:space="preserve">
-    <value>REGULARIZATION 2</value>
+    <value>REGULARIZACION 2</value>
   </data>
   <data name="ROPA" xml:space="preserve">
-    <value>CLOTHING</value>
+    <value>ROPA</value>
   </data>
   <data name="SEGURO_CASA" xml:space="preserve">
-    <value>HOME INSURANCE</value>
+    <value>SEGURO CASA</value>
   </data>
   <data name="SEGURO_COCHE" xml:space="preserve">
-    <value>CAR INSURANCE</value>
+    <value>SEGURO COCHE</value>
   </data>
   <data name="SEGURO_MOTO" xml:space="preserve">
-    <value>MOTORCYCLE INSURANCE</value>
+    <value>SEGURO MOTO</value>
   </data>
   <data name="TELEFONO" xml:space="preserve">
-    <value>PHONE</value>
+    <value>TELEFONO</value>
   </data>
   <data name="TRASPASO" xml:space="preserve">
-    <value>TRANSFER</value>
+    <value>TRASPASO</value>
   </data>
   <data name="VARIOS" xml:space="preserve">
-    <value>MISCELLANEOUS</value>
+    <value>VARIOS</value>
   </data>
   <data name="VEHICULOS" xml:space="preserve">
-    <value>VEHICLES</value>
+    <value>VEHICULOS</value>
   </data>
   <data name="Desc_AGUA" xml:space="preserve">
     <value>Water</value>
@@ -410,16 +410,16 @@ They are not removed from the database</value>
     <value>Canal Plus Digital</value>
   </data>
   <data name="Desc_CASA" xml:space="preserve">
-    <value>Home Utilities</value>
+    <value>Household supplies</value>
   </data>
   <data name="Desc_CLIENTE00" xml:space="preserve">
-    <value>Client</value>
+    <value>Customer</value>
   </data>
   <data name="Desc_COMUNIDAD" xml:space="preserve">
-    <value>Community Parking</value>
+    <value>Shared parking charges</value>
   </data>
   <data name="Desc_DECESOS" xml:space="preserve">
-    <value>Deaths</value>
+    <value>Funeral insurance</value>
   </data>
   <data name="Desc_ESTETICA" xml:space="preserve">
     <value>Aesthetics and Hairdressing</value>
@@ -434,16 +434,16 @@ They are not removed from the database</value>
     <value>Gasoline or Gas-Oil</value>
   </data>
   <data name="Desc_GASTOS_BANCARIOS" xml:space="preserve">
-    <value>Bank Charges</value>
+    <value>Bank Fees</value>
   </data>
   <data name="Desc_HACIENDA" xml:space="preserve">
-    <value>Public Finance</value>
+    <value>Tax authority</value>
   </data>
   <data name="Desc_IMPUESTO_1" xml:space="preserve">
-    <value>Garbage Tax</value>
+    <value>Waste collection tax</value>
   </data>
   <data name="Desc_IMPUESTO_2" xml:space="preserve">
-    <value>Ibi Tax</value>
+    <value>Property tax (IBI)</value>
   </data>
   <data name="Desc_IMPUESTO_3" xml:space="preserve">
     <value>Vehicle Tax</value>
@@ -461,22 +461,22 @@ They are not removed from the database</value>
     <value>Plants</value>
   </data>
   <data name="Desc_LUZ" xml:space="preserve">
-    <value>Light Company</value>
+    <value>Electricity provider</value>
   </data>
   <data name="Desc_OCIO" xml:space="preserve">
-    <value>Fun &amp; Entertainment</value>
+    <value>Fun and Entertainment</value>
   </data>
   <data name="Desc_PENSION" xml:space="preserve">
     <value>Pension or Salary</value>
   </data>
   <data name="Desc_REGULARIZACION_1" xml:space="preserve">
-    <value>Regularization of Income</value>
+    <value>Income adjustment</value>
   </data>
   <data name="Desc_REGULARIZACION_2" xml:space="preserve">
-    <value>Regularization of Expenses</value>
+    <value>Expense adjustment</value>
   </data>
   <data name="Desc_ROPA" xml:space="preserve">
-    <value>Clothing &amp; Shoes</value>
+    <value>Clothing and Shoes</value>
   </data>
   <data name="Desc_SEGURO_CASA" xml:space="preserve">
     <value>Home Insurance</value>
@@ -494,19 +494,19 @@ They are not removed from the database</value>
     <value>Transfer between accounts</value>
   </data>
   <data name="Desc_VARIOS" xml:space="preserve">
-    <value>Several Unjustified</value>
+    <value>Other unexplained expenses</value>
   </data>
   <data name="Desc_VEHICULOS" xml:space="preserve">
-    <value>Car &amp; Motorbike</value>
+    <value>Car and Motorcycle</value>
   </data>
   <data name="NoHayDatosHistoricos" xml:space="preserve">
-    <value>There is no historical data in previous years to generate initial balances</value>
+    <value>There is no historical data from previous years to generate opening balances</value>
   </data>
   <data name="Aviso" xml:space="preserve">
     <value>Notice</value>
   </data>
   <data name="TituloReporteConceptos" xml:space="preserve">
-    <value>List of Accounting Concepts</value>
+    <value>Accounting category list</value>
   </data>
   <data name="Desc_BBVA" xml:space="preserve">
     <value>BBVA</value>
@@ -515,28 +515,28 @@ They are not removed from the database</value>
     <value>OPENBANK</value>
   </data>
   <data name="SaldosGeneradosExito" xml:space="preserve">
-    <value>Correctly generated and inserted beginning balances</value>
+    <value>Opening balances generated and entered correctly</value>
   </data>
   <data name="Exito" xml:space="preserve">
     <value>Success</value>
   </data>
   <data name="ErrorLeerHistoricos" xml:space="preserve">
-    <value>Error when reading historical</value>
+    <value>Error reading histories</value>
   </data>
   <data name="ErrorInsertarSaldos" xml:space="preserve">
-    <value>Error inserting beginning balances</value>
+    <value>Error inserting opening balances</value>
   </data>
   <data name="Pagina" xml:space="preserve">
     <value>Page</value>
   </data>
   <data name="CerrarApp" xml:space="preserve">
-    <value>The program will be closed to start with the Current Fiscal Year</value>
+    <value>The program will be closed to start with the Current Accounting year</value>
   </data>
   <data name="Cuenta" xml:space="preserve">
     <value>Account</value>
   </data>
   <data name="Concepto" xml:space="preserve">
-    <value>Concept</value>
+    <value>Category</value>
   </data>
   <data name="Fecha" xml:space="preserve">
     <value>Date</value>
@@ -548,19 +548,19 @@ They are not removed from the database</value>
     <value>Go to Today</value>
   </data>
   <data name="BtnCuenta" xml:space="preserve">
-    <value>Add, Edit, Delete or Consult Bank Accounts</value>
+    <value>Add, Edit, Delete, or View Bank Accounts</value>
   </data>
   <data name="BtnConcepto" xml:space="preserve">
-    <value>Add, Edit, Delete, or Query Concepts</value>
+    <value>Add, edit, delete or view categories</value>
   </data>
   <data name="Desde" xml:space="preserve">
     <value>From</value>
   </data>
   <data name="Hasta" xml:space="preserve">
-    <value>Up to</value>
+    <value>To</value>
   </data>
   <data name="TotalIngresos" xml:space="preserve">
-    <value>Total Revenue</value>
+    <value>Total Income</value>
   </data>
   <data name="TotalGastos" xml:space="preserve">
     <value>Total Expenses</value>
@@ -581,16 +581,16 @@ They are not removed from the database</value>
     <value>Currency</value>
   </data>
   <data name="Conceptos" xml:space="preserve">
-    <value>Concepts</value>
+    <value>Categories</value>
   </data>
   <data name="ErrorLimpiarTemporal" xml:space="preserve">
-    <value>Error cleaning up the Temporary table</value>
+    <value>Error clearing the Temporary table</value>
   </data>
   <data name="Cuentas" xml:space="preserve">
     <value>Accounts</value>
   </data>
   <data name="ErrorGrabarTemporal" xml:space="preserve">
-    <value>Error Saving in Temporary</value>
+    <value>Error Recording in Storm</value>
   </data>
   <data name="PreguntaHorizontal" xml:space="preserve">
     <value>Do you want to print the chart in Landscape orientation?</value>
@@ -599,7 +599,7 @@ They are not removed from the database</value>
     <value>Page orientation</value>
   </data>
   <data name="Realidad" xml:space="preserve">
-    <value>Reality</value>
+    <value>Actual</value>
   </data>
   <data name="Presupuestado" xml:space="preserve">
     <value>Budgeted</value>
@@ -608,7 +608,7 @@ They are not removed from the database</value>
     <value>Show 2D Graphics</value>
   </data>
   <data name="ToolTipGraficos3D" xml:space="preserve">
-    <value>Show 3D graphics</value>
+    <value>Show 3D Graphics</value>
   </data>
   <data name="Fechas" xml:space="preserve">
     <value>Dates</value>
@@ -620,19 +620,19 @@ They are not removed from the database</value>
     <value>Error Running Balance:</value>
   </data>
   <data name="ToolTipF6" xml:space="preserve">
-    <value>Refreshing the Transactions Grid and Removing Filters</value>
+    <value>Refresh entries and clear filters</value>
   </data>
   <data name="AvisoConceptoProtegido" xml:space="preserve">
-    <value>The default system concepts are protected against modifications, if they are not going to be used they can be deleted</value>
+    <value>The system's default categories are protected against modification; if not in use, it can be deleted</value>
   </data>
   <data name="NoConectoPor" xml:space="preserve">
-    <value>Not connected by</value>
+    <value>Did not connect by</value>
   </data>
   <data name="SoloAdmitePunto" xml:space="preserve">
-    <value>It only supports the . Point as decimal separator</value>
+    <value>Only accepts the . Period as decimal separator</value>
   </data>
   <data name="SeparadorDecimal" xml:space="preserve">
-    <value>Decimal Separator</value>
+    <value>Decimal separator</value>
   </data>
   <data name="Informacion" xml:space="preserve">
     <value>Information</value>
@@ -644,16 +644,16 @@ They are not removed from the database</value>
     <value>Do you want to save a Database Backup?</value>
   </data>
   <data name="BackupSatisfactorioBuscarActualizacio" xml:space="preserve">
-    <value>Backup made successfully.
+    <value>Backup successfully completed.
 Now, the update will be downloaded</value>
   </data>
   <data name="Backup" xml:space="preserve">
     <value>Backup</value>
   </data>
   <data name="ErrorBackup" xml:space="preserve">
-    <value>Error while backing up the database,
+    <value>Error performing the Database Backup,
 check that there is no other Copy with the same name or
-the file is not open</value>
+that the file is not open</value>
   </data>
   <data name="AhoraDescargaActualizacion" xml:space="preserve">
     <value>Now, the update will be downloaded</value>
@@ -665,16 +665,16 @@ the file is not open</value>
     <value>The update has been downloaded</value>
   </data>
   <data name="ProcederaInstalar" xml:space="preserve">
-    <value>it will be installed. Tap OK to continue</value>
+    <value>it will be installed. Click OK to continue</value>
   </data>
   <data name="ErrorDescargarActualizacion" xml:space="preserve">
-    <value>Error downloading update</value>
+    <value>Error downloading the update</value>
   </data>
   <data name="ErrorDescargarActualizacion2" xml:space="preserve">
-    <value>check your internet connection or file is not open</value>
+    <value>check your Internet connection or make sure the file is not open</value>
   </data>
   <data name="NoConectadoRed" xml:space="preserve">
-    <value>You are not connected to a network to check for a new version</value>
+    <value>You are not connected to a network to check for a new Version</value>
   </data>
   <data name="Vacio" xml:space="preserve">
     <value>Without programming..</value>
@@ -686,10 +686,10 @@ the file is not open</value>
     <value>No</value>
   </data>
   <data name="BotonAceptar" xml:space="preserve">
-    <value>Accept</value>
+    <value>OK</value>
   </data>
   <data name="EL_CORTE_INGLES" xml:space="preserve">
-    <value>EL CORTE INGLES</value>
+    <value>THE ENGLISH CUT</value>
   </data>
   <data name="Desc_EL_CORTE_INGLES" xml:space="preserve">
     <value>El Corte Inglés</value>
@@ -701,34 +701,34 @@ the file is not open</value>
     <value>Attention</value>
   </data>
   <data name="ConceptoYRegistrosEliminados" xml:space="preserve">
-    <value>The concept and all of its linked records have been successfully deleted</value>
+    <value>Category and all linked records deleted</value>
   </data>
   <data name="ErrorConceptoYRegistrosEliminados" xml:space="preserve">
     <value>Error during cascading deletion</value>
   </data>
   <data name="ErrorRecuperarID" xml:space="preserve">
-    <value>Error retrieving the numeric identifier from the registry</value>
+    <value>Could not retrieve the record’s numeric ID</value>
   </data>
   <data name="NoEncuentraRegistro" xml:space="preserve">
-    <value>Record not found to upgrade</value>
+    <value>The record was not found to update</value>
   </data>
   <data name="Desc_EFECTIVO" xml:space="preserve">
-    <value>Cash</value>
+    <value>cash</value>
   </data>
   <data name="CUENTA_CORRIENTE" xml:space="preserve">
     <value>CURRENT ACCOUNT</value>
   </data>
   <data name="CUENTA_VIVIENDA" xml:space="preserve">
-    <value>HOUSING ACCOUNT</value>
+    <value>HOME SAVINGS ACCOUNT</value>
   </data>
   <data name="Desc_CUENTA_CORRIENTE" xml:space="preserve">
     <value>Bank Current Account</value>
   </data>
   <data name="Desc_CUENTA_VIVIENDA" xml:space="preserve">
-    <value>Primary Residence Account</value>
+    <value>Main Home Account</value>
   </data>
   <data name="Desc_FONDO_DE_INVERSION" xml:space="preserve">
-    <value>Investment Fund Bank</value>
+    <value>Bank Investment Fund</value>
   </data>
   <data name="FONDO_DE_INVERSION" xml:space="preserve">
     <value>INVESTMENT FUND</value>
@@ -743,130 +743,130 @@ the file is not open</value>
     <value>CREDIT CARD</value>
   </data>
   <data name="PLAN_PENSIONES" xml:space="preserve">
-    <value>ACCOUNT PENSION PLAN</value>
+    <value>PENSION PLAN ACCOUNT</value>
   </data>
   <data name="Desc_PLAN_PENSIONES" xml:space="preserve">
     <value>Pension Plan</value>
   </data>
   <data name="CAJA_EFECTIVO" xml:space="preserve">
-    <value>ACCOUNT CASH BOX</value>
+    <value>CASH CASH ACCOUNT</value>
   </data>
   <data name="Desc_CAJA_EFECTIVO" xml:space="preserve">
     <value>Cash at home</value>
   </data>
   <data name="ErrorFiltrar" xml:space="preserve">
-    <value>Error Filtering On-Screen</value>
+    <value>Error filtering on screen</value>
   </data>
   <data name="SeleccionaRegistro" xml:space="preserve">
     <value>Select a Record to Edit or Delete</value>
   </data>
   <data name="ErrorDuplicados" xml:space="preserve">
-    <value>Error checking for duplicates</value>
+    <value>Error checking duplicates</value>
   </data>
   <data name="ErrorGrabarRegistro" xml:space="preserve">
-    <value>Error Saving Log</value>
+    <value>Error Recording Log</value>
   </data>
   <data name="SaldoInicial" xml:space="preserve">
-    <value>Opening Balance</value>
+    <value>Opening balance</value>
   </data>
   <data name="ErrorCargarCONyCUE" xml:space="preserve">
-    <value>Error loading concepts or accounts in introduction</value>
+    <value>Could not load categories or accounts for data entry</value>
   </data>
   <data name="ErrorSincronizarCON" xml:space="preserve">
-    <value>Error synchronizing concept</value>
+    <value>Error synchronizing the category</value>
   </data>
   <data name="ErrorRefrescarCON" xml:space="preserve">
-    <value>Error when refreshing the concept combo</value>
+    <value>Error refreshing the category combo</value>
   </data>
   <data name="ErrorLlenarCmbDescripcion" xml:space="preserve">
-    <value>Error filling up the Combo Description</value>
+    <value>Error filling the Combo Description</value>
   </data>
   <data name="ErrorActualizarApunte" xml:space="preserve">
     <value>Error updating the entry</value>
   </data>
   <data name="AvisoNoHayRegistrosEjercicio" xml:space="preserve">
-    <value>Note: There are no entries posted for the account selected for this exercise</value>
+    <value>Notice: There are no entries recorded for the account selected in this accounting year</value>
   </data>
   <data name="ErrorCrearRuta" xml:space="preserve">
-    <value>Error Creating Route</value>
+    <value>Error creating route</value>
   </data>
   <data name="Origen" xml:space="preserve">
-    <value>Origin</value>
+    <value>Source</value>
   </data>
   <data name="Destino" xml:space="preserve">
     <value>Destination</value>
   </data>
   <data name="ErrorLlenarConceptos" xml:space="preserve">
-    <value>Error filling in Concepts</value>
+    <value>Error filling in Categories</value>
   </data>
   <data name="ErrorLlenarCuentas" xml:space="preserve">
-    <value>Error filling out Accounts</value>
+    <value>Error when filling out Accounts</value>
   </data>
   <data name="MsgConfirmarBorradoSingular" xml:space="preserve">
-    <value>Are you completely sure that you want to PHYSICALLY delete the selected entry from the Database?</value>
+    <value>Are you completely sure you want to PHYSICALLY delete the selected entry from the Database?</value>
   </data>
   <data name="MsgConfirmarBorradoPlural" xml:space="preserve">
-    <value>Are you completely sure that you want to PHYSICALLY delete the selected {0} notes from the Database?</value>
+    <value>Are you sure you want to permanently delete the {0} selected entries from the database?</value>
   </data>
   <data name="ConfirmarBorrado" xml:space="preserve">
-    <value>Confirm Multiple Erase</value>
+    <value>Confirm Multiple Deletion</value>
   </data>
   <data name="ErrorBorrarFilaID" xml:space="preserve">
-    <value>Error deleting row with ID {0}:</value>
+    <value>Could not delete the row with ID {0}:</value>
   </data>
   <data name="MsgLoteEliminadoExito" xml:space="preserve">
-    <value>Operation completed. Physical records have been deleted from {0} Database</value>
+    <value>Done. {0} records were permanently deleted from the database.</value>
   </data>
   <data name="TituloBorradoFinalizado" xml:space="preserve">
     <value>Deletion Completed</value>
   </data>
   <data name="ErrorLeerEjercicio" xml:space="preserve">
-    <value>Error reading the exercise</value>
+    <value>Error reading the accounting year</value>
   </data>
   <data name="Desc_SALDO" xml:space="preserve">
-    <value>Opening Balance</value>
+    <value>Opening balance</value>
   </data>
   <data name="ErrorCargarDescripciones" xml:space="preserve">
     <value>Error loading historical descriptions</value>
   </data>
   <data name="ErrorIniciaDesplegables" xml:space="preserve">
-    <value>Error initializing periodic edition drop-downs</value>
+    <value>Error initializing periodic release dropdowns</value>
   </data>
   <data name="ToolTipEliminarPresupuesto" xml:space="preserve">
-    <value>Delete Monthly Budgets from the Selected Item</value>
+    <value>Delete monthly budgets for the selected category</value>
   </data>
   <data name="NoDescripcionSaldo" xml:space="preserve">
-    <value>You can't create a description with the name</value>
+    <value>Cannot create a description with the name</value>
   </data>
   <data name="ErrorBorradoSaldoInicial" xml:space="preserve">
-    <value>Error running initial wipe with ID</value>
+    <value>Error executing the initial wipe with ID</value>
   </data>
   <data name="ErrorGenerarSaldoIniciales" xml:space="preserve">
-    <value>Error generating beginning balances</value>
+    <value>Error generating opening balances</value>
   </data>
   <data name="ErrorInsertarReal" xml:space="preserve">
-    <value>Error Insert Reality</value>
+    <value>Insert Reality Error</value>
   </data>
   <data name="ErrorInsertarCero" xml:space="preserve">
     <value>Insert Zero Error</value>
   </data>
   <data name="ErrorUpdate1" xml:space="preserve">
-    <value>Burn Error 1 (Internal)</value>
+    <value>Error Save 1 (internal)</value>
   </data>
   <data name="ErrorUpdate2" xml:space="preserve">
-    <value>Burn Error 2 (Internal)</value>
+    <value>Error Save 2 (Internal)</value>
   </data>
   <data name="ErrorGeneral" xml:space="preserve">
     <value>Error General</value>
   </data>
   <data name="ErrorLocalizarTraspaso" xml:space="preserve">
-    <value>Error locating the concept TRANSFER</value>
+    <value>Could not find the TRASPASO category</value>
   </data>
   <data name="ErrorCargarCON" xml:space="preserve">
-    <value>Failed to load concepts</value>
+    <value>Could not load categories</value>
   </data>
   <data name="ErrorCargarCUE" xml:space="preserve">
-    <value>Failed to load accounts</value>
+    <value>Error loading accounts</value>
   </data>
   <data name="EstructuraActualizada" xml:space="preserve">
     <value>The database structure has been comprehensively updated to the new version</value>
@@ -875,10 +875,10 @@ the file is not open</value>
     <value>Update Completed</value>
   </data>
   <data name="ErrorMigracion" xml:space="preserve">
-    <value>Critical Failure During Full Migration</value>
+    <value>Critical error during full migration</value>
   </data>
   <data name="ErrorMigracionInterrumpida" xml:space="preserve">
-    <value>Migration Interrupted</value>
+    <value>Interrupted Migration</value>
   </data>
   <data name="SI" xml:space="preserve">
     <value>Yes</value>
@@ -887,52 +887,52 @@ the file is not open</value>
     <value>No</value>
   </data>
   <data name="ErrorLeerCON" xml:space="preserve">
-    <value>Error Reading Concepts</value>
+    <value>Error Read Categories</value>
   </data>
   <data name="ErrorApuntePeriodico" xml:space="preserve">
-    <value>Error running the auto-entry</value>
+    <value>Error running the automatic seat</value>
   </data>
   <data name="ErrorEscanearPeriodicos" xml:space="preserve">
     <value>Error scanning periodic expirations</value>
   </data>
   <data name="AvisoTipoCuentaProtegido" xml:space="preserve">
-    <value>The system's default account types are protected from modification, if it is not to be used it can be deleted</value>
+    <value>The system's default account types are protected against modifications; if not used, it can be deleted.</value>
   </data>
   <data name="ErrorIniciarConceptos" xml:space="preserve">
-    <value>Failed to initialize budget items</value>
+    <value>Error initializing budget items</value>
   </data>
   <data name="ErrorIniciarComponentes" xml:space="preserve">
-    <value>Failure to initialize independent components</value>
+    <value>Error initializing independent components</value>
   </data>
   <data name="MsgSeleccionarFilasEliminar" xml:space="preserve">
-    <value>Please select the rows you want to delete first using the cells on the left</value>
+    <value>Please first select the rows you want to delete using the cells on the left</value>
   </data>
   <data name="ErrorRellenarListBox" xml:space="preserve">
-    <value>Error populating the Concept ListBox</value>
+    <value>Error filling in the ListBox of categories</value>
   </data>
   <data name="ErrorImportesMensuales" xml:space="preserve">
     <value>Error reading monthly amounts</value>
   </data>
   <data name="ErrorVaciarApuntes" xml:space="preserve">
-    <value>Error Emptying Notes</value>
+    <value>Could not clear the entries</value>
   </data>
   <data name="ErrorVaciarPeriodicos" xml:space="preserve">
     <value>Error Emptying Newspapers</value>
   </data>
   <data name="ErrorVaciarPresupuesto" xml:space="preserve">
-    <value>Error Emptying Quotes</value>
+    <value>Error Emptying Budgets</value>
   </data>
   <data name="ErrorLeerAcumulado" xml:space="preserve">
     <value>Error reading cumulative</value>
   </data>
   <data name="ErrorConsolidarConceptos" xml:space="preserve">
-    <value>Error consolidating native concepts</value>
+    <value>Could not consolidate built-in categories</value>
   </data>
   <data name="ErrorConsolidarCuentas" xml:space="preserve">
-    <value>Native account consolidation error</value>
+    <value>Error consolidating native accounts</value>
   </data>
   <data name="ErrormutacionBDclonada" xml:space="preserve">
-    <value>Cloned DB mutation failure</value>
+    <value>Error in the cloned BD mutation</value>
   </data>
   <data name="ErrorCrearCopiaSeguridad" xml:space="preserve">
     <value>Error generating the backup</value>
@@ -944,25 +944,25 @@ the file is not open</value>
     <value>Amount of Payments</value>
   </data>
   <data name="NumeroCobros" xml:space="preserve">
-    <value>Amount of Collections</value>
+    <value>Number of receipts</value>
   </data>
   <data name="1erPago" xml:space="preserve">
     <value>1st Payment</value>
   </data>
   <data name="1erCobro" xml:space="preserve">
-    <value>1st Charge</value>
+    <value>1st Collection</value>
   </data>
   <data name="TipoGrafico" xml:space="preserve">
     <value>Practical Tip:
-For optimal, crisp viewing
-and detailed of your graphs, we recommend
-narrow down the range using date filters,
-accounts or by selecting specific concepts
-on the list (Pink Funnel).
+For optimal, sharp viewing
+and detailed details of your graphics, we recommend
+narrow the range using date filters,
+accounts or by selecting specific items
+in the list (Pink Funnel).
 Less data offers a much clearer analysis!</value>
   </data>
   <data name="SeleccioneIdiomaAyuda" xml:space="preserve">
-    <value>Please select your preferred language for the help manual</value>
+    <value>Select your preferred language for the help manual</value>
   </data>
   <data name="ErrorArchivoAyudaNoEncontrado" xml:space="preserve">
     <value>The selected help manual file could not be found in your local Documents folder</value>
@@ -974,12 +974,12 @@ Less data offers a much clearer analysis!</value>
     <value>Validation</value>
   </data>
   <data name="NoEditarFueraEjercicio" xml:space="preserve">
-    <value>You cannot edit an entry outside of the current fiscal year</value>
+    <value>A entry cannot be edited outside the current accounting year</value>
   </data>
   <data name="Error_Permisos_Antivirus" xml:space="preserve">
-    <value>Your antivirus or Windows protection is blocking access to My Documents.
+    <value>Windows antivirus or protection is blocking access to My Documents.
 Please add this program to the exclusion list
-or allows controlled access to folders to be able to use HomeBudget 3.0 Premium.</value>
+or allows controlled access to folders to be able to use ContaHogar 3.0 Premium.</value>
   </data>
   <data name="ControlSeguridadWindows" xml:space="preserve">
     <value>Windows Security Control</value>
@@ -989,61 +989,61 @@ or allows controlled access to folders to be able to use HomeBudget 3.0 Premium.
 purchase the full version from the Microsoft Store.</value>
   </data>
   <data name="PeriodoPrueba" xml:space="preserve">
-    <value>Expired Trial Period</value>
+    <value>Trial Period Expired</value>
   </data>
   <data name="VersionEvaluacion" xml:space="preserve">
-    <value>Evaluation version. They remain</value>
+    <value>Evaluation version. Remaining</value>
   </data>
   <data name="dias" xml:space="preserve">
     <value>days</value>
   </data>
   <data name="ErrorArchivoPrivacidadNoEncontrado" xml:space="preserve">
-    <value>Could not find the Privacy Policy file in your local Documents folder</value>
+    <value>The Privacy Policy file could not be found in your local Documents folder</value>
   </data>
   <data name="EnCurso" xml:space="preserve">
-    <value>Ongoing...</value>
+    <value>In progress...</value>
   </data>
   <data name="ArchivoNoContieneRegistros" xml:space="preserve">
-    <value>File Contains No Valid Records to Process</value>
+    <value>The File does not contain Records valid for processing</value>
   </data>
   <data name="ErrorProcesarMatrizBancaria" xml:space="preserve">
     <value>Error Processing Bank Matrix</value>
   </data>
   <data name="AppDisplayName" xml:space="preserve">
-    <value>HomeBudget 3.0 Premium</value>
+    <value>ContaHogar 3.0 Premium</value>
   </data>
   <data name="MsgReinicioIdioma" xml:space="preserve">
     <value>The app will restart to apply the new language</value>
   </data>
   <data name="SeCrearaEjercicio" xml:space="preserve">
-    <value>exercise will be created</value>
+    <value>Accounting year will be created</value>
   </data>
   <data name="CreadoCorrectamente" xml:space="preserve">
-    <value>Created correctly</value>
+    <value>correctly created</value>
   </data>
   <data name="BusquedaFinalizada" xml:space="preserve">
-    <value>Search complete. Type 3 or more letters to search again</value>
+    <value>Search completed. Type 3 or more letters to search again</value>
   </data>
   <data name="GenerarSaldosIniciales" xml:space="preserve">
-    <value>The initial balances for the year will be generated</value>
+    <value>The opening balances of the accounting year will be generated</value>
   </data>
   <data name="EstoPuedeTardarUnosSegundos" xml:space="preserve">
-    <value>This may take a few seconds, depending on how much historical data the company has. Please wait.</value>
+    <value>This may take a few seconds, depending on the amount of historical data the company has. Please wait.</value>
   </data>
   <data name="ErrorDescripcionVacia" xml:space="preserve">
-    <value>Description cannot be Empty</value>
+    <value>Description is required</value>
   </data>
   <data name="InstruccionesRepararCuentas" xml:space="preserve">
-    <value>"REPAIR INSTRUCTIONS: 
-Notice the 'Id' column that is now displayed on the screen. 
-Delete the Account that has the duplicate (repeated) Id. 
+    <value>"REPAIR INSTRUCTIONS:
+Look at the 'Id' column that now appears on the screen.
+Delete the Account that has the duplicate (repeated) Id.
 Recreate your account, if necessary
-make sure that in the rest of the Accounts, the 'Account Type' 
-is the correct one for each of them, by editing the Account. 
+make sure that in the rest of the Accounts, the 'Account Type'
+is the correct one for each of them, editing the Account.
 Once corrected, this message will not appear again."</value>
   </data>
   <data name="AvisoEstructuraCuentas" xml:space="preserve">
-    <value>"A mismatch has been detected in the internal configuration of your bank accounts. To prevent your accounting entries from being duplicated or incorrectly saved, please review, delete, or recreate your accounts in the following screen."</value>
+    <value>"A mismatch has been detected in the internal settings of your bank accounts. To prevent your accounting entries from being duplicated or saved incorrectly, please review, delete, or recreate your accounts on the next screen."</value>
   </data>
   <data name="Mantenimiento" xml:space="preserve">
     <value>Maintenance</value>
@@ -1052,7 +1052,7 @@ Once corrected, this message will not appear again."</value>
     <value>Corrected Account Structure</value>
   </data>
   <data name="NoHayDatosDisponibles" xml:space="preserve">
-    <value>No data is available to print with the selected filter.</value>
+    <value>No data is available to print with the filter selected.</value>
   </data>
   <data name="SeleccioneTipoCuenta" xml:space="preserve">
     <value>Please select a valid Account Type.</value>
@@ -1061,7 +1061,7 @@ Once corrected, this message will not appear again."</value>
     <value>Restore Database</value>
   </data>
   <data name="MensajeReinicio" xml:space="preserve">
-    <value>The app will restart to apply the changes</value>
+    <value>The application will restart to apply the changes</value>
   </data>
   <data name="ReinicioAppVaciar" xml:space="preserve">
     <value>Empty Database</value>
@@ -1070,32 +1070,32 @@ Once corrected, this message will not appear again."</value>
     <value>Select an Account</value>
   </data>
   <data name="TextLabel4Concepto" xml:space="preserve">
-    <value>Select a Concept</value>
+    <value>Select a Category</value>
   </data>
   <data name="AlertaLimiteDemo" xml:space="preserve">
-    <value>You have reached the limit of 25 notes for the free trial. 
-To enjoy unlimited notes, historical progress reports and
-Multi-language support, get ContaHogar 3.0 Premium in the Microsoft Store.</value>
+    <value>You’ve reached the free trial limit of 25 entries.
+For unlimited entries, historical trend reports and
+multilingual support, get ContaHogar 3.0 Premium from the Microsoft Store.</value>
   </data>
   <data name="ErrorLeerEjercicios" xml:space="preserve">
-    <value>Error when reading exercises</value>
+    <value>Could not read the accounting years</value>
   </data>
   <data name="MenuFiltrarPor" xml:space="preserve">
     <value>Filter by {0}...</value>
   </data>
   <data name="MsgFiltrarDescripcion" xml:space="preserve">
-    <value>Modify the text to find matches.</value>
+    <value>Modify the text to look for matches.</value>
   </data>
   <data name="TituloFiltro" xml:space="preserve">
     <value>Filter by Description</value>
   </data>
   <data name="MsgAntivirus" xml:space="preserve">
-    <value>Antivirus or Windows protection is blocking access to 'My Documents'. 
+    <value>Antivirus or Windows protection is blocking access to 'My Documents'.
 Please add this program to the exclusion list or allow controlled access
-folders to use.</value>
+folders to be able to use.</value>
   </data>
   <data name="NoPudoEncontrarManual" xml:space="preserve">
-    <value>Couldn't find the manual</value>
+    <value>The manual could not be found</value>
   </data>
   <data name="EnSistema" xml:space="preserve">
     <value>in the System</value>
@@ -1107,13 +1107,13 @@ folders to use.</value>
     <value>Sum</value>
   </data>
   <data name="CabeceraF2Forzar" xml:space="preserve">
-    <value>F2: Force Typed Text</value>
+    <value>F2: Force typed text</value>
   </data>
   <data name="TxtABuscar" xml:space="preserve">
-    <value>Search text, minimum 3 letters</value>
+    <value>Search text, at least 3 letters</value>
   </data>
   <data name="NoExistenDescripciones" xml:space="preserve">
-    <value>There are no Descriptions with</value>
+    <value>There are no descriptions with</value>
   </data>
   <data name="AñadirDescripcion" xml:space="preserve">
     <value>We add the description</value>
@@ -1128,14 +1128,14 @@ folders to use.</value>
     <value>Company / User</value>
   </data>
   <data name="ErrorListarEmpresas" xml:space="preserve">
-    <value>Error Listing Companies</value>
+    <value>Listing Companies Error</value>
   </data>
   <data name="SelecConcepto" xml:space="preserve">
-    <value>Select the Concept</value>
+    <value>Select the Category</value>
   </data>
   <data name="EstaCuentaPreferida" xml:space="preserve">
-    <value>This Account - {0} - will be set as the Default
-and the first one will appear in all the drop-downs of the program.</value>
+    <value>Account {0} will be set as the default
+and will appear first in all drop-down lists.</value>
   </data>
   <data name="CuentaPredeterminadaF3" xml:space="preserve">
     <value>Default Account (F3)</value>
@@ -1144,68 +1144,68 @@ and the first one will appear in all the drop-downs of the program.</value>
     <value>Error saving Default Account</value>
   </data>
   <data name="CuentaEstablecida" xml:space="preserve">
-    <value>Account - {0} - set correctly
-as Default with the F3 key.</value>
+    <value>Account {0} was successfully set
+as the default with F3.</value>
   </data>
   <data name="ExitoEstablecidaF3" xml:space="preserve">
     <value>Established Account (F3)</value>
   </data>
   <data name="LblAyudaPredeterminada" xml:space="preserve">
-    <value>Press F3 on Selected Account to Set as Default. Currently it is : {0}</value>
+    <value>Select an account and press F3 to make it the default.      Current default: {0}</value>
   </data>
   <data name="NINGUNA" xml:space="preserve">
     <value>NONE</value>
   </data>
   <data name="MsgActualizacionVersionStore" xml:space="preserve">
-    <value>ContaHogar 3.0 Premium has been successfully updated! 
-Welcome to the new version {0}. 
-We've applied improvements and automatic fixes. 
-Remember to Rate with Gold Stars in the Microsoft Store!, Thank you. 
-Want to see what's new now?</value>
+    <value>ContaHogar 3.0 Premium was updated successfully!
+Welcome to version {0}.
+Improvements and fixes were applied automatically.
+Please give us a star rating in the Microsoft Store. Thank you!
+Would you like to see what’s new now?</value>
   </data>
   <data name="MsgActualizacionVersion" xml:space="preserve">
-    <value>ContaHogar 3.0 Premium has been successfully updated! 
-Welcome to the new version {0}. 
-We've applied improvements and automatic fixes. 
+    <value>ContaHogar 3.0 Premium was updated successfully!
+Welcome to version {0}.
+Improvements and fixes were applied automatically.
 
-Remember that there is a Donate button in About.....! Thank you
+You can donate from the About window. Thank you!
 
-Want to see what's new now?</value>
+Would you like to see what’s new now?</value>
   </data>
   <data name="TipoCuentaActualizado" xml:space="preserve">
     <value>Account type successfully updated.</value>
   </data>
   <data name="NombreTipoCuentaVacio" xml:space="preserve">
-    <value>Account Type Name Cannot Be Empty</value>
+    <value>Account type name is required</value>
   </data>
   <data name="NoSePuedeUsarTipoCuentaPredeterminada" xml:space="preserve">
-    <value>You can't use this name because it belongs to a
+    <value>You cannot use this name because it belongs to a
 Default and protected account type of the system.</value>
   </data>
   <data name="AccionDenegada" xml:space="preserve">
     <value>Action Denied</value>
   </data>
   <data name="YaExisteTipoCuenta" xml:space="preserve">
-    <value>There is already another Account Type with the same name. Please enter a different one.</value>
+    <value>Another Account Type with that same name already exists. Enter a different one.</value>
   </data>
   <data name="RegistroDuplicado" xml:space="preserve">
-    <value>Duplicate Registration</value>
+    <value>Duplicate Record</value>
   </data>
   <data name="NombreCuentaVacio" xml:space="preserve">
     <value>The bank account name cannot be empty.</value>
   </data>
   <data name="NoSePuedeUsarCuentaPredeterminada" xml:space="preserve">
-    <value>You can't use this name because it belongs to a
-Default and protected bank account of the system.</value>
+    <value>You cannot use this name because it belongs to a
+Default and protected system bank account.</value>
   </data>
   <data name="YaExisteCuenta" xml:space="preserve">
-    <value>There is already another Bank Account with the same name. 
+    <value>There is already another Bank Account with the same name.
 Enter a different one.</value>
   </data>
   <data name="CuentaActualizada" xml:space="preserve">
-    <value>Account updated successfully.</value>
+    <value>Account successfully updated.</value>
   </data>
   <data name="ConceptoActualizado" xml:space="preserve">
-    <value>Updated Concept</value>
+    <value>Updated Category</value>
   </data>
 </root>

@@ -118,10 +118,10 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="LblNumRegistros.Text" xml:space="preserve">
-    <value>(Non filtré)</value>
+    <value>(Sans filtre)</value>
   </data>
   <data name="Label1.Text" xml:space="preserve">
-    <value>Reg.:</value>
+    <value>Enreg. :</value>
   </data>
   <data name="GroupBox1.Text" xml:space="preserve">
     <value>Enregistrements</value>
@@ -130,60 +130,60 @@
     <value>Édition</value>
   </data>
   <data name="GroupBox3.Text" xml:space="preserve">
-    <value>Information</value>
+    <value>Rapports</value>
   </data>
   <data name="BtnSalir.Text" xml:space="preserve">
-    <value>Sortir</value>
+    <value>Fermer</value>
   </data>
   <data name="Label3.Text" xml:space="preserve">
-    <value>Compte:</value>
+    <value>Compte :</value>
   </data>
   <data name="GroupBox4.Text" xml:space="preserve">
     <value>Comptes</value>
   </data>
   <data name="Label4.Text" xml:space="preserve">
-    <value>Concept:</value>
+    <value>Catégorie :</value>
   </data>
   <data name="GroupBox5.Text" xml:space="preserve">
-    <value>Concepts</value>
+    <value>Catégories</value>
   </data>
   <data name="Label6.Text" xml:space="preserve">
-    <value>Jusqu'à:</value>
+    <value>Au :</value>
   </data>
   <data name="Label5.Text" xml:space="preserve">
-    <value>Depuis:</value>
+    <value>Du :</value>
   </data>
   <data name="GroupBox6.Text" xml:space="preserve">
     <value>Dates</value>
   </data>
   <data name="Label9.Text" xml:space="preserve">
-    <value>Solde:</value>
+    <value>Solde :</value>
   </data>
   <data name="Label8.Text" xml:space="preserve">
-    <value>Dépenses:</value>
+    <value>Dépenses :</value>
   </data>
   <data name="Label7.Text" xml:space="preserve">
-    <value>Revenu:</value>
+    <value>Revenus :</value>
   </data>
   <data name="GroupBox7.Text" xml:space="preserve">
     <value>Totaux</value>
   </data>
   <data name="GroupBox8.Text" xml:space="preserve">
-    <value>Déplacer</value>
+    <value>Navigation</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Notes Régulières</value>
+    <value>Écritures récurrentes</value>
   </data>
   <data name="LblApuntes.Text" xml:space="preserve">
-    <value>NOTES RÉGULIÈRES</value>
+    <value>ÉCRITURES RÉCURRENTES</value>
   </data>
   <data name="EliminarApuntesPeriodicos" xml:space="preserve">
-    <value>Notes périodiques, effacées !!</value>
+    <value>Écritures récurrentes supprimées !</value>
   </data>
   <data name="EliminarApuntesPeriodicosError" xml:space="preserve">
-    <value>Erreur lors de la suppression des entrées périodiques liées à l’élément comptable</value>
+    <value>Impossible de supprimer les écritures récurrentes de cette catégorie</value>
   </data>
   <data name="IntroApuPer" xml:space="preserve">
-    <value>Introduction des notes périodiques</value>
+    <value>Saisir des écritures récurrentes</value>
   </data>
 </root>

@@ -121,34 +121,34 @@
     <value>(Ungefiltert)</value>
   </data>
   <data name="Label1.Text" xml:space="preserve">
-    <value>Eintr.:</value>
+    <value>Sätze:</value>
   </data>
   <data name="GroupBox1.Text" xml:space="preserve">
-    <value>Aufzeichnungen</value>
+    <value>Datensätze</value>
   </data>
   <data name="GroupBox2.Text" xml:space="preserve">
-    <value>Ausgabe</value>
+    <value>Bearbeiten</value>
   </data>
   <data name="GroupBox3.Text" xml:space="preserve">
-    <value>Information</value>
+    <value>Berichte</value>
   </data>
   <data name="BtnSalir.Text" xml:space="preserve">
-    <value>Beenden</value>
+    <value>Schließen</value>
   </data>
   <data name="Label3.Text" xml:space="preserve">
     <value>Typ:</value>
   </data>
   <data name="GroupBox4.Text" xml:space="preserve">
-    <value>Typkonzept</value>
+    <value>Kategorietyp</value>
   </data>
   <data name="GroupBox8.Text" xml:space="preserve">
-    <value>Verdrängen</value>
+    <value>Navigation</value>
   </data>
   <data name="LblConceptos.Text" xml:space="preserve">
-    <value>KONZEPTE</value>
+    <value>KATEGORIEN</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Buchhaltungskonzepte</value>
+    <value>Buchungskategorien</value>
   </data>
   <data name="CmbTipoConcepto.Items" xml:space="preserve">
     <value>AUSGABE</value>
@@ -157,21 +157,21 @@
     <value>EINNAHME</value>
   </data>
   <data name="CmbTipoConcepto.Items2" xml:space="preserve">
-    <value>SPECIAL</value>
+    <value>SONDERTYP</value>
   </data>
   <data name="Concepto_Contable" xml:space="preserve">
-    <value>Buchhaltungskonzept</value>
+    <value>Buchungskategorie</value>
   </data>
   <data name="ListadoConceptosContables" xml:space="preserve">
-    <value>Liste der Buchhaltungskonzepte.</value>
+    <value>Liste der Buchungskategorien.</value>
   </data>
   <data name="ListadoConceptosContablesFiltrado" xml:space="preserve">
-    <value>Liste der Buchhaltungskonzepte. Gefiltert nach:</value>
+    <value>Liste der Buchungskategorien. Filter:</value>
   </data>
   <data name="Desc_TRASPASO" xml:space="preserve">
-    <value>Konzept des Systems für die Überweisung zwischen Bankkonten, verwendet für Geldautomatenabhebungen...</value>
+    <value>Systemkategorie für Umbuchungen zwischen Konten, auch für Abhebungen am Geldautomaten ...</value>
   </data>
   <data name="Desc_SALDO" xml:space="preserve">
-    <value>Systemkonzept für die Eröffnungsbilanz</value>
+    <value>Systemkategorie für den Anfangssaldo</value>
   </data>
 </root>

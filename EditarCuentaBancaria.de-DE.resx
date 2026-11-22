@@ -130,7 +130,7 @@
     <value>Name:</value>
   </data>
   <data name="Label2.Text" xml:space="preserve">
-    <value>Kontotyp:</value>
+    <value>Kontoart:</value>
   </data>
   <data name="GroupBox1.Text" xml:space="preserve">
     <value>Bankkontodaten: </value>
@@ -139,28 +139,28 @@
     <value>Abbrechen</value>
   </data>
   <data name="BtnAceptar.Text" xml:space="preserve">
-    <value>Buchen</value>
+    <value>OK</value>
   </data>
   <data name="BtnEliminar.Text" xml:space="preserve">
-    <value>Beseitigen</value>
+    <value>Löschen</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
     <value>Bankkonto bearbeiten</value>
   </data>
   <data name="LblEliminando" xml:space="preserve">
-    <value>BANKKONTO LÖSCHEN!!</value>
+    <value>BANKKONTO LÖSCHEN!</value>
   </data>
   <data name="EliminarCuenta" xml:space="preserve">
-    <value>Bist du sicher, dass du das Bankkonto löschst</value>
+    <value>Möchten Sie wirklich das Bankkonto</value>
   </data>
   <data name="EliminarCuenta2" xml:space="preserve">
-    <value>und all seine Notizen zu allen Übungen?.</value>
+    <value>und alle zugehörigen Buchungen aus sämtlichen Buchungsjahren löschen?</value>
   </data>
   <data name="EliminarCuenta3" xml:space="preserve">
-    <value>Bankkontoregistrierung, gelöscht!!</value>
+    <value>Bankkonto gelöscht!</value>
   </data>
   <data name="EliminarCuenta4" xml:space="preserve">
-    <value>Fehler Löschung der Bankkontoregistrierung</value>
+    <value>Bankkonto konnte nicht gelöscht werden</value>
   </data>
   <data name="EliminarCuenta5" xml:space="preserve">
     <value>Bankkonten können nicht gelöscht werden</value>

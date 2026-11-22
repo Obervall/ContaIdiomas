@@ -118,7 +118,7 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="Label1.Text" xml:space="preserve">
-    <value>Rec.:</value>
+    <value>Recs:</value>
   </data>
   <data name="GroupBox1.Text" xml:space="preserve">
     <value>Records</value>
@@ -127,13 +127,13 @@
     <value>Edit</value>
   </data>
   <data name="GroupBox3.Text" xml:space="preserve">
-    <value>Information</value>
+    <value>Reports</value>
   </data>
   <data name="BtnSalir.Text" xml:space="preserve">
-    <value>Exit</value>
+    <value>Close</value>
   </data>
   <data name="GroupBox8.Text" xml:space="preserve">
-    <value>Navigation</value>
+    <value>Navigate</value>
   </data>
   <data name="CmbTipoConcepto.Items" xml:space="preserve">
     <value>EXPENSE</value>
@@ -148,31 +148,31 @@
     <value>Type:</value>
   </data>
   <data name="GroupBox4.Text" xml:space="preserve">
-    <value>Type Concept</value>
+    <value>Category type</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
     <value>Bank Account Type</value>
   </data>
   <data name="TituloReporte" xml:space="preserve">
-    <value>List Type of Bank Accounts</value>
+    <value>List of Bank Account Types</value>
   </data>
   <data name="SeleccionarTipo" xml:space="preserve">
     <value>Please select an account type from the list.</value>
   </data>
   <data name="ErrorVerificarIntegridad" xml:space="preserve">
-    <value>Error in verifying Data Integrity</value>
+    <value>Error verifying Data Integrity</value>
   </data>
   <data name="NoSePuedeEliminar" xml:space="preserve">
-    <value>Unable to delete type</value>
+    <value>The type cannot be deleted</value>
   </data>
   <data name="PorqueAsignado" xml:space="preserve">
-    <value>Because it has been assigned</value>
+    <value>Because it has Assigned</value>
   </data>
   <data name="CuentaBancaria" xml:space="preserve">
     <value>in Bank Accounts</value>
   </data>
   <data name="SeguroEliminar" xml:space="preserve">
-    <value>Are you sure to remove the Bank Account Type</value>
+    <value>Are you sure you want to delete the Bank Account Type</value>
   </data>
   <data name="ConfirmarBorrado" xml:space="preserve">
     <value>Confirm Deletion</value>

@@ -124,15 +124,15 @@
     <value>Nome:</value>
   </data>
   <data name="GroupBox1.Text" xml:space="preserve">
-    <value>Dati sul tipo di conto bancario: </value>
+    <value>Dati del tipo di conto: </value>
   </data>
   <data name="BtnCancelar.Text" xml:space="preserve">
-    <value>Cancella</value>
+    <value>Annulla</value>
   </data>
   <data name="BtnAceptar.Text" xml:space="preserve">
-    <value>Accetta</value>
+    <value>OK</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Nuovo tipo di conto bancario</value>
+    <value>Nuovo tipo di conto</value>
   </data>
 </root>

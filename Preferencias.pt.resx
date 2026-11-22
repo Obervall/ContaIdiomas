@@ -118,31 +118,31 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="ChbPantallaCompleta.Text" xml:space="preserve">
-    <value>Tela inteira</value>
+    <value>Ecrã inteiro</value>
   </data>
   <data name="ChbPantallaCierre.Text" xml:space="preserve">
-    <value>Tela conforme último fechamento</value>
+    <value>Restaurar último tamanho da janela</value>
   </data>
   <data name="GBoxPantalla.Text" xml:space="preserve">
-    <value>Tela principal inicial:</value>
+    <value>Janela principal ao iniciar:</value>
   </data>
   <data name="BtnSalir.Text" xml:space="preserve">
-    <value>Salvar e sair</value>
+    <value>Guardar e fechar</value>
   </data>
   <data name="CheckBox3.Text" xml:space="preserve">
-    <value>Direto para impressora padrão</value>
+    <value>Usar a impressora predefinida</value>
   </data>
   <data name="CheckBox2.Text" xml:space="preserve">
-    <value>Escolha a impressora</value>
+    <value>Escolher impressora</value>
   </data>
   <data name="CheckBox1.Text" xml:space="preserve">
-    <value>Visualizar antes de imprimir</value>
+    <value>Pré-visualizar antes de imprimir</value>
   </data>
   <data name="GroupBox1.Text" xml:space="preserve">
     <value>Imprimir relatórios:</value>
   </data>
   <data name="GroupBox2.Text" xml:space="preserve">
-    <value>Localização do banco de dados:</value>
+    <value>Localização da base de dados:</value>
   </data>
   <data name="Label1.Text" xml:space="preserve">
     <value>Moeda:</value>
@@ -160,7 +160,7 @@
     <value>C:\</value>
   </data>
   <data name="GroupBox3.Text" xml:space="preserve">
-    <value>Exportação de Caminhos Excel:</value>
+    <value>Pasta de exportação para Excel:</value>
   </data>
   <data name="CmbElegirIdioma.Items" xml:space="preserve">
     <value>Español</value>
@@ -202,45 +202,45 @@
     <value>Português</value>
   </data>
   <data name="BtnCrearUsuario.Text" xml:space="preserve">
-    <value>Criar Usuário</value>
+    <value>Criar utilizador</value>
   </data>
   <data name="IntroduceNombreUsuario" xml:space="preserve">
-    <value>Insira o nome do novo usuário ou empresa
-(Ex: Maria ou Empresa2)</value>
+    <value>Introduza o nome do novo utilizador ou empresa
+(p. ex., María ou Empresa2)</value>
   </data>
   <data name="NuevoUsuario" xml:space="preserve">
-    <value>Novo Usuário</value>
+    <value>Novo utilizador</value>
   </data>
   <data name="YaExisteArchivoMismoNombre" xml:space="preserve">
-    <value>Um arquivo de banco de dados com esse nome já existe</value>
+    <value>Já existe um ficheiro de base de dados com o nome</value>
   </data>
   <data name="BtnCambiarEmpresa.Text" xml:space="preserve">
-    <value>Alterar Usuário</value>
+    <value>Mudar de utilizador</value>
   </data>
   <data name="PreguntaTraspasoEmpresa" xml:space="preserve">
-    <value>O novo banco de dados será criado Vazio. 
+    <value>A nova base de dados será criada vazia.
  
-Você quer transferir e manter os conceitos e contas bancárias do atual: {0} o novo usuário {1}?</value>
+Pretende copiar as categorias e as contas bancárias de {0} para o novo utilizador {1}?</value>
   </data>
   <data name="TraspasoDatosDinamico" xml:space="preserve">
-    <value>Transferência Dinâmica de Dados</value>
+    <value>Transferência dinâmica de dados</value>
   </data>
   <data name="ExitoRotundo" xml:space="preserve">
-    <value>Usuário {0} criado e registrado com sucesso! 
+    <value>O utilizador {0} foi criado e registado com sucesso!
 
-O app reiniciará imediatamente para carregar o novo perfil.</value>
+A aplicação vai reiniciar agora para carregar o novo perfil.</value>
   </data>
   <data name="ErrorGenerarUsuario" xml:space="preserve">
-    <value>Novo usuário contábil gerador de erros</value>
+    <value>Não foi possível criar o novo utilizador contabilístico</value>
   </data>
   <data name="ErrorCambioUsuario" xml:space="preserve">
-    <value>Erro ao trocar de empresa sob o calor</value>
+    <value>Não foi possível mudar de empresa sem reiniciar</value>
   </data>
   <data name="ExitoCambioUsuario" xml:space="preserve">
-    <value>Conectada com sucesso à empresa: {0}. 
-Os dados foram atualizados na tela.</value>
+    <value>Ligação à empresa {0} estabelecida.
+Os dados no ecrã foram atualizados.</value>
   </data>
   <data name="CambioUsuario" xml:space="preserve">
-    <value>Mudança do usuário</value>
+    <value>Mudança de utilizador</value>
   </data>
 </root>

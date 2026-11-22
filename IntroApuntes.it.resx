@@ -118,10 +118,10 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="BtnAyuda.Text" xml:space="preserve">
-    <value>Aiuto (?)</value>
+    <value>Guida (?)</value>
   </data>
   <data name="LblBuscarLetras.Text" xml:space="preserve">
-    <value>Descrizione della ricerca:</value>
+    <value>Cerca descrizione:</value>
   </data>
   <data name="Label7.Text" xml:space="preserve">
     <value>€</value>
@@ -130,7 +130,7 @@
     <value>Nota:</value>
   </data>
   <data name="Label5.Text" xml:space="preserve">
-    <value>Conteggio:</value>
+    <value>Conto:</value>
   </data>
   <data name="Label4.Text" xml:space="preserve">
     <value>Importo:</value>
@@ -139,66 +139,66 @@
     <value>Descrizione 1:</value>
   </data>
   <data name="Label2.Text" xml:space="preserve">
-    <value>Concetto:</value>
+    <value>Categoria:</value>
   </data>
   <data name="Label1.Text" xml:space="preserve">
     <value>Data:</value>
   </data>
   <data name="GroupBox1.Text" xml:space="preserve">
-    <value>Note Dati: </value>
+    <value>Dati del movimento: </value>
   </data>
   <data name="BtnCancelar.Text" xml:space="preserve">
-    <value>Cancella</value>
+    <value>Annulla</value>
   </data>
   <data name="BtnAceptarSalir.Text" xml:space="preserve">
-    <value>Accettazione ed uscita</value>
+    <value>Salva e chiudi</value>
   </data>
   <data name="BtnAceptarOtro.Text" xml:space="preserve">
-    <value>Accetta e altro</value>
+    <value>Salva e continua</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Introduzione delle Note</value>
+    <value>Inserisci movimenti</value>
   </data>
   <data name="BtnAyuda" xml:space="preserve">
-    <value>Consulta l'aiuto per inserire appunti</value>
+    <value>Apri la guida alla registrazione dei movimenti</value>
   </data>
   <data name="EjercicioActual" xml:space="preserve">
-    <value>L'anno dell'Anno Fiscale non coincide con l'Anno Corrente,
-la data del 31 dicembre dell'anno dell'Anno Fiscale è stabilita</value>
+    <value>L’esercizio non coincide con l’anno corrente.
+La data viene impostata al 31 dicembre dell’esercizio.</value>
   </data>
   <data name="ErrorBuscarLetrasDescripcion" xml:space="preserve">
-    <value>Errore nella ricerca di lettere nella descrizione</value>
+    <value>Errore nella ricerca nella descrizione</value>
   </data>
   <data name="ErrorGrabarRegistro" xml:space="preserve">
-    <value>Errore nel salvare il record, verificare che la data sia corretta e che l'importo non abbia lettere...
+    <value>Impossibile salvare il record. Verifica che la data sia valida e che l’importo non contenga lettere…
 Errore</value>
   </data>
   <data name="ErrorLlenarDesplegable" xml:space="preserve">
-    <value>Errore nel compilare il menu a tendina.
+    <value>Impossibile popolare l’elenco a discesa.
 Errore</value>
   </data>
   <data name="Fecha31Diciembre" xml:space="preserve">
-    <value>Data fissata per il 31 dicembre</value>
+    <value>Data impostata al 31 dicembre</value>
   </data>
   <data name="ImporteAsiento" xml:space="preserve">
-    <value>Quantità dell'iscrizione</value>
+    <value>Importo della registrazione</value>
   </data>
   <data name="NoCantidadImporte" xml:space="preserve">
-    <value>Nessuna somma</value>
+    <value>Nessun importo inserito</value>
   </data>
   <data name="SelecCuenta" xml:space="preserve">
-    <value>Seleziona il Conto a cui si riferisce la Voce</value>
+    <value>Seleziona il conto della registrazione</value>
   </data>
   <data name="SelecDescripcion" xml:space="preserve">
-    <value>Seleziona Descrizione o Tipo da Ricercare (almeno 3)</value>
+    <value>Seleziona una descrizione o digita almeno 3 lettere per cercare</value>
   </data>
   <data name="ConceptoSeleccionado" xml:space="preserve">
-    <value>Concetto selezionato</value>
+    <value>Categoria selezionata</value>
   </data>
   <data name="Label9.Text" xml:space="preserve">
-    <value>Inserisci la descrizione 2</value>
+    <value>Compila Descrizione 2</value>
   </data>
   <data name="LblAyudaBuscar.Text" xml:space="preserve">
-    <value>Digita 3 lettere per filtrare o elimina il testo e premi Invio per vedere tutto.</value>
+    <value>Digita 3 lettere per filtrare oppure cancella il testo e premi Invio per mostrare tutto.</value>
   </data>
 </root>

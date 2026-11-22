@@ -121,10 +121,10 @@
     <value>Seleziona gli elementi desiderati:</value>
   </data>
   <data name="Label2.Text" xml:space="preserve">
-    <value>(Control+Click, per selezione multipla)</value>
+    <value>(Control+Click, per selezioni multiple)</value>
   </data>
   <data name="BtnTodos.Text" xml:space="preserve">
-    <value>Seleziona Tutti</value>
+    <value>Seleziona tutto</value>
   </data>
   <data name="BtnContinuar.Text" xml:space="preserve">
     <value>Continua 2D</value>
@@ -133,9 +133,9 @@
     <value>Continua 3D</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Solo ricavi per la selezione dei dati</value>
+    <value>Selezione dei dati solo per ricavi</value>
   </data>
   <data name="MsgDeseleccionar" xml:space="preserve">
-    <value>Deseleziona Tutti</value>
+    <value>Deseleziona tutto</value>
   </data>
 </root>

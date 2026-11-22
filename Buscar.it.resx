@@ -118,30 +118,30 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="Label2.Text" xml:space="preserve">
-    <value>Testo per ricerca:</value>
+    <value>Testo da cercare:</value>
   </data>
   <data name="Label1.Text" xml:space="preserve">
-    <value>Campo da cercare:</value>
+    <value>Campo di ricerca:</value>
   </data>
   <data name="GroupBox1.Text" xml:space="preserve">
-    <value>Informazioni di ricerca: </value>
+    <value>Dati di ricerca: </value>
   </data>
   <data name="BtnAceptar.Text" xml:space="preserve">
-    <value>Accetta</value>
+    <value>OK</value>
   </data>
   <data name="BtnCancelar.Text" xml:space="preserve">
-    <value>Cancella</value>
+    <value>Annulla</value>
   </data>
   <data name="ChkPrimerRegistro.Text" xml:space="preserve">
-    <value>Inizia dalla Prima Registrazione</value>
+    <value>Inizia dal primo record</value>
   </data>
   <data name="ChkExacta.Text" xml:space="preserve">
-    <value>Trova la corrispondenza esatta</value>
+    <value>Corrispondenza esatta</value>
   </data>
   <data name="GroupBox2.Text" xml:space="preserve">
     <value>Opzioni di ricerca:</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Ricerca</value>
+    <value>Cerca</value>
   </data>
 </root>

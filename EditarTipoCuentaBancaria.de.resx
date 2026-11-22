@@ -118,7 +118,7 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="LblEditando.Text" xml:space="preserve">
-    <value>Bankkontotyp bearbeiten</value>
+    <value>KONTOART BEARBEITEN</value>
   </data>
   <data name="Label4.Text" xml:space="preserve">
     <value>Beschreibung:</value>
@@ -127,21 +127,21 @@
     <value>Name:</value>
   </data>
   <data name="GroupBox1.Text" xml:space="preserve">
-    <value>Daten zum Bankkontotyp: </value>
+    <value>Daten der Kontoart: </value>
   </data>
   <data name="BtnCancelar.Text" xml:space="preserve">
     <value>Abbrechen</value>
   </data>
   <data name="BtnAceptar.Text" xml:space="preserve">
-    <value>Buchen</value>
+    <value>OK</value>
   </data>
   <data name="BtnEliminar.Text" xml:space="preserve">
-    <value>Beseitigen</value>
+    <value>Löschen</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Bankkontotyp bearbeiten</value>
+    <value>Kontoart bearbeiten</value>
   </data>
   <data name="LblEliminando" xml:space="preserve">
-    <value>KONTOTYP LÖSCHEN!!</value>
+    <value>KONTOART LÖSCHEN!</value>
   </data>
 </root>

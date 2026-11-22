@@ -118,20 +118,20 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="Label1.Text" xml:space="preserve">
-    <value>FinançasDomésticas 3.0 Premium
+    <value>ContaHogar 3.0 Premium
 
-Fiz este aplicativo tendo como referência,
-o do ContaHogar, criado por Eugenio Glez.
+Desenvolvi esta aplicação com base no
+ContaHogar, criado por Eugenio Glez.
 
 
-Você pode enviar impressões e sugestões para:
+Pode enviar comentários e sugestões para:
 </value>
   </data>
   <data name="BtnAceptar.Text" xml:space="preserve">
-    <value>Aceitar</value>
+    <value>OK</value>
   </data>
   <data name="Label2.Text" xml:space="preserve">
-    <value>Aplicação renovada por Antonio Oberholzer</value>
+    <value>Aplicação reformulada por Antonio Oberholzer</value>
   </data>
   <data name="LblVersion.Text" xml:space="preserve">
     <value>Versão</value>
@@ -140,18 +140,18 @@ Você pode enviar impressões e sugestões para:
     <value>contahogar2@gmail.com</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Sobre FinançasDomésticas 3.0 Premium</value>
+    <value>Sobre o ContaHogar 3.0 Premium</value>
   </data>
   <data name="VersionInstalada" xml:space="preserve">
-    <value>Versão Instalada</value>
+    <value>Versão instalada</value>
   </data>
   <data name="VersionDisponible" xml:space="preserve">
     <value>Versão disponível</value>
   </data>
   <data name="BtnPrivacidad.Text" xml:space="preserve">
-    <value>Política de Privacidade</value>
+    <value>Política de privacidade</value>
   </data>
   <data name="BtnPayPal.Text" xml:space="preserve">
-    <value>Doação</value>
+    <value>Fazer um donativo</value>
   </data>
 </root>

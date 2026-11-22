@@ -127,16 +127,16 @@
     <value>Edição</value>
   </data>
   <data name="GroupBox3.Text" xml:space="preserve">
-    <value>Informação</value>
+    <value>Relatórios</value>
   </data>
   <data name="BtnSalir.Text" xml:space="preserve">
-    <value>Sair</value>
+    <value>Fechar</value>
   </data>
   <data name="CmbTipoConcepto.Items" xml:space="preserve">
     <value>DESPESA</value>
   </data>
   <data name="CmbTipoConcepto.Items1" xml:space="preserve">
-    <value>RENDA</value>
+    <value>RECEITA</value>
   </data>
   <data name="CmbTipoConcepto.Items2" xml:space="preserve">
     <value>ESPECIAL</value>
@@ -145,36 +145,36 @@
     <value>Tipo:</value>
   </data>
   <data name="GroupBox4.Text" xml:space="preserve">
-    <value>Conceito de tipo</value>
+    <value>Tipo de categoria</value>
   </data>
   <data name="GroupBox8.Text" xml:space="preserve">
-    <value>Deslocar</value>
+    <value>Navegação</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Tipo de conta bancária</value>
+    <value>Tipo de Conta Bancária</value>
   </data>
   <data name="TituloReporte" xml:space="preserve">
-    <value>Tipo de Lista de Contas Bancárias</value>
+    <value>Lista de Tipos de Contas Bancárias</value>
   </data>
   <data name="SeleccionarTipo" xml:space="preserve">
-    <value>Por favor, selecione um tipo de conta da lista.</value>
+    <value>Por favor, selecione um tipo de conta na lista.</value>
   </data>
   <data name="ErrorVerificarIntegridad" xml:space="preserve">
-    <value>Erro na verificação da integridade dos dados</value>
+    <value>Erro ao verificar a integridade dos dados</value>
   </data>
   <data name="NoSePuedeEliminar" xml:space="preserve">
-    <value>Não é possível excluir o tipo</value>
+    <value>O tipo não pode ser excluído</value>
   </data>
   <data name="PorqueAsignado" xml:space="preserve">
-    <value>Porque foi atribuído</value>
+    <value>Porque ele tem Assigned</value>
   </data>
   <data name="CuentaBancaria" xml:space="preserve">
-    <value>em Contas Bancárias</value>
+    <value>em contas bancárias</value>
   </data>
   <data name="SeguroEliminar" xml:space="preserve">
-    <value>Você tem certeza de remover o Tipo de Conta Bancária</value>
+    <value>Tem certeza de que deseja excluir o Tipo de Conta Bancária</value>
   </data>
   <data name="ConfirmarBorrado" xml:space="preserve">
-    <value>Confirmar Exclusão</value>
+    <value>Confirmar exclusão</value>
   </data>
 </root>

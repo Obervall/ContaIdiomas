@@ -118,87 +118,87 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="CmbPeriocidad.Items" xml:space="preserve">
-    <value>Tous les jours</value>
+    <value>Quotidienne</value>
   </data>
   <data name="CmbPeriocidad.Items1" xml:space="preserve">
     <value>Hebdomadaire</value>
   </data>
   <data name="CmbPeriocidad.Items2" xml:space="preserve">
-    <value>Bimensuel</value>
+    <value>Tous les 15 jours</value>
   </data>
   <data name="CmbPeriocidad.Items3" xml:space="preserve">
-    <value>Mensuel</value>
+    <value>Mensuelle</value>
   </data>
   <data name="CmbPeriocidad.Items4" xml:space="preserve">
-    <value>Bimensuel</value>
+    <value>Tous les deux mois</value>
   </data>
   <data name="CmbPeriocidad.Items5" xml:space="preserve">
-    <value>Trimestriel</value>
+    <value>Trimestrielle</value>
   </data>
   <data name="CmbPeriocidad.Items6" xml:space="preserve">
-    <value>Semestriel</value>
+    <value>Semestrielle</value>
   </data>
   <data name="CmbPeriocidad.Items7" xml:space="preserve">
-    <value>Annuel</value>
+    <value>Annuelle</value>
   </data>
   <data name="Label9.Text" xml:space="preserve">
-    <value>Périodicité:</value>
+    <value>Périodicité :</value>
   </data>
   <data name="LblNumeroPagosCobros.Text" xml:space="preserve">
-    <value>Nombre de paiements :</value>
+    <value>Nb de paiements :</value>
   </data>
   <data name="Label7.Text" xml:space="preserve">
     <value>€</value>
   </data>
   <data name="Label6.Text" xml:space="preserve">
-    <value>Note:</value>
+    <value>Note :</value>
   </data>
   <data name="Label5.Text" xml:space="preserve">
-    <value>Compte:</value>
+    <value>Compte :</value>
   </data>
   <data name="Label4.Text" xml:space="preserve">
-    <value>Montant:</value>
+    <value>Montant :</value>
   </data>
   <data name="Label3.Text" xml:space="preserve">
-    <value>Description:</value>
+    <value>Description :</value>
   </data>
   <data name="Label2.Text" xml:space="preserve">
-    <value>Concept:</value>
+    <value>Catégorie :</value>
   </data>
   <data name="LblFechaPagoCobro.Text" xml:space="preserve">
-    <value>1er paiement :</value>
+    <value>1er paiement :</value>
   </data>
   <data name="GroupBox1.Text" xml:space="preserve">
-    <value>Données de la note périodique: </value>
+    <value>Détails de l’écriture récurrente : </value>
   </data>
   <data name="BtnCancelar.Text" xml:space="preserve">
     <value>Annuler</value>
   </data>
   <data name="BtnAceptarSalir.Text" xml:space="preserve">
-    <value>Accepter</value>
+    <value>OK</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Introduction des notes périodiques</value>
+    <value>Saisir des écritures récurrentes</value>
   </data>
   <data name="ErrorGrabarApuntePeriodico" xml:space="preserve">
-    <value>Erreur de sauvegarde de l’entrée périodique</value>
+    <value>Impossible d’enregistrer l’écriture récurrente</value>
   </data>
   <data name="IntroNumeroPagos" xml:space="preserve">
-    <value>Saisissez le nombre de paiements/recouvrements à effectuer dans cette entrée périodique</value>
+    <value>Saisissez le nombre de paiements ou d’encaissements de cette écriture</value>
   </data>
   <data name="MoHayPagosCobros" xml:space="preserve">
-    <value>Il n’y a AUCUN nombre de paiements/collections</value>
+    <value>Nombre de paiements ou d’encaissements manquant</value>
   </data>
   <data name="NoDescripcionVacia" xml:space="preserve">
-    <value>La Description ne peut PAS être vide</value>
+    <value>La description est obligatoire</value>
   </data>
   <data name="SelecFechaPrimer" xml:space="preserve">
-    <value>Sélectionnez la date du premier paiement/recouvrement</value>
+    <value>Sélectionnez la date du premier paiement ou encaissement</value>
   </data>
   <data name="SelecPeriodo" xml:space="preserve">
-    <value>Sélectionnez la période entre chaque paiement/recouvrement</value>
+    <value>Sélectionnez l’intervalle entre les paiements ou encaissements</value>
   </data>
   <data name="LblAyudaBuscar.Text" xml:space="preserve">
-    <value>Tapez 3 lettres pour filtrer ou supprimez le texte et appuyez sur Entrée pour tout voir.</value>
+    <value>Saisissez 3 lettres pour filtrer ou effacez le texte et appuyez sur Entrée pour tout afficher.</value>
   </data>
 </root>

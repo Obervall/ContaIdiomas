@@ -124,21 +124,21 @@
     <value>Grouped by Accounts</value>
   </data>
   <data name="RadioButton2.Text" xml:space="preserve">
-    <value>Grouped by Concepts</value>
+    <value>Group by category</value>
   </data>
   <data name="RadioButton1.Text" xml:space="preserve">
-    <value>Detailing all the movements</value>
+    <value>Detailing All moves</value>
   </data>
   <data name="GroupBox1.Text" xml:space="preserve">
-    <value>Select Report Type</value>
+    <value>Select the Report Type</value>
   </data>
   <data name="BtnAceptar.Text" xml:space="preserve">
-    <value>Accept</value>
+    <value>OK</value>
   </data>
   <data name="BtnCancelar.Text" xml:space="preserve">
     <value>Cancel</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Report Type Periodic Transactions</value>
+    <value>Recurring entry report type</value>
   </data>
 </root>

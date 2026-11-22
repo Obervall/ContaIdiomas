@@ -118,27 +118,27 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="RadioButton4.Text" xml:space="preserve">
-    <value>Agrupados por datas</value>
+    <value>Agrupado por Datas</value>
   </data>
   <data name="RadioButton3.Text" xml:space="preserve">
-    <value>Agrupados por contas</value>
+    <value>Agrupado por Contas</value>
   </data>
   <data name="RadioButton2.Text" xml:space="preserve">
-    <value>Agrupados por conceitos</value>
+    <value>Agrupar por categoria</value>
   </data>
   <data name="RadioButton1.Text" xml:space="preserve">
     <value>Detalhando todos os movimentos</value>
   </data>
   <data name="GroupBox1.Text" xml:space="preserve">
-    <value>Selecione o tipo de relatório</value>
+    <value>Selecione o Tipo de Relatório</value>
   </data>
   <data name="BtnAceptar.Text" xml:space="preserve">
-    <value>Aceitar</value>
+    <value>OK</value>
   </data>
   <data name="BtnCancelar.Text" xml:space="preserve">
     <value>Cancelar</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Notas periódicas do tipo de relatório</value>
+    <value>Tipo de relatório de movimentos recorrentes</value>
   </data>
 </root>

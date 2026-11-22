@@ -130,22 +130,22 @@
     <value>Monthly</value>
   </data>
   <data name="CmbPeriocidad.Items4" xml:space="preserve">
-    <value>Bimonthly</value>
+    <value>Every two months</value>
   </data>
   <data name="CmbPeriocidad.Items5" xml:space="preserve">
     <value>Quarterly</value>
   </data>
   <data name="CmbPeriocidad.Items6" xml:space="preserve">
-    <value>Biannual</value>
+    <value>Half-yearly</value>
   </data>
   <data name="CmbPeriocidad.Items7" xml:space="preserve">
-    <value>Annual</value>
+    <value>Yearly</value>
   </data>
   <data name="Label9.Text" xml:space="preserve">
-    <value>Periodicity:</value>
+    <value>Frequency:</value>
   </data>
   <data name="LblNumeroPagosCobros.Text" xml:space="preserve">
-    <value>Number of Payments:</value>
+    <value>Payment count:</value>
   </data>
   <data name="Label7.Text" xml:space="preserve">
     <value>€</value>
@@ -163,42 +163,42 @@
     <value>Description:</value>
   </data>
   <data name="Label2.Text" xml:space="preserve">
-    <value>Concept:</value>
+    <value>Category:</value>
   </data>
   <data name="LblFechaPagoCobro.Text" xml:space="preserve">
-    <value>1st Payment:</value>
+    <value>First payment:</value>
   </data>
   <data name="GroupBox1.Text" xml:space="preserve">
-    <value>Data from the Periodic Note: </value>
+    <value>Recurring entry details: </value>
   </data>
   <data name="BtnCancelar.Text" xml:space="preserve">
     <value>Cancel</value>
   </data>
   <data name="BtnAceptarSalir.Text" xml:space="preserve">
-    <value>Accept</value>
+    <value>OK</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Introduction of Periodic Transactions</value>
+    <value>Enter recurring entries</value>
   </data>
   <data name="ErrorGrabarApuntePeriodico" xml:space="preserve">
-    <value>Error Saving the Periodic Entry</value>
+    <value>Could not save the recurring entry</value>
   </data>
   <data name="IntroNumeroPagos" xml:space="preserve">
-    <value>Enter the Number of Payments/Collections to be made in this Periodic Entry</value>
+    <value>Enter the number of payments or receipts for this recurring entry</value>
   </data>
   <data name="MoHayPagosCobros" xml:space="preserve">
-    <value>There is NO Number of Payments/Collections</value>
+    <value>No payment or receipt count entered</value>
   </data>
   <data name="NoDescripcionVacia" xml:space="preserve">
-    <value>The Description can NOT be empty</value>
+    <value>Description is required</value>
   </data>
   <data name="SelecFechaPrimer" xml:space="preserve">
-    <value>Select First Payment/Collection Date</value>
+    <value>Select the date of the first payment or receipt</value>
   </data>
   <data name="SelecPeriodo" xml:space="preserve">
-    <value>Select the Period Between Each Payment/Collection</value>
+    <value>Select the interval between payments or receipts</value>
   </data>
   <data name="LblAyudaBuscar.Text" xml:space="preserve">
-    <value>Type 3 letters to filter or Delete the text and press Enter to see all.</value>
+    <value>Type 3 letters to filter, or clear the text and press Enter to show all.</value>
   </data>
 </root>

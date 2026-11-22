@@ -121,34 +121,34 @@
     <value>Descrizione:</value>
   </data>
   <data name="Label2.Text" xml:space="preserve">
-    <value>Concetto:</value>
+    <value>Categoria:</value>
   </data>
   <data name="GroupBox1.Text" xml:space="preserve">
-    <value>Concetti contabili: </value>
+    <value>Categorie contabili: </value>
   </data>
   <data name="BtnCancelar.Text" xml:space="preserve">
-    <value>Cancella</value>
+    <value>Annulla</value>
   </data>
   <data name="BtnAceptar.Text" xml:space="preserve">
-    <value>Salva ed esci</value>
+    <value>Salva e chiudi</value>
   </data>
   <data name="GBoxDistribucion.Text" xml:space="preserve">
-    <value>Distribuzione del Budget: </value>
+    <value>Ripartizione del budget: </value>
   </data>
   <data name="RdbMensual.Text" xml:space="preserve">
-    <value>Distribuisci importi diversi in ogni mese.</value>
+    <value>Imposta un importo diverso per ogni mese.</value>
   </data>
   <data name="RdbAnual.Text" xml:space="preserve">
-    <value>Distribuire l'importo annuale in parti uguali in ogni mese.</value>
+    <value>Ripartisci l’importo annuo in parti uguali tra tutti i mesi.</value>
   </data>
   <data name="GBoxAnual.Text" xml:space="preserve">
-    <value>Distribuzione annuale:</value>
+    <value>Ripartizione annuale:</value>
   </data>
   <data name="Label16.Text" xml:space="preserve">
     <value>€</value>
   </data>
   <data name="Label15.Text" xml:space="preserve">
-    <value>Totale annuale:</value>
+    <value>Totale annuo:</value>
   </data>
   <data name="TxtAnual.Text" xml:space="preserve">
     <value>0,00</value>
@@ -166,10 +166,10 @@
     <value>Aprile:</value>
   </data>
   <data name="Label7.Text" xml:space="preserve">
-    <value>maggio:</value>
+    <value>Maggio:</value>
   </data>
   <data name="Label8.Text" xml:space="preserve">
-    <value>giugno:</value>
+    <value>Giugno:</value>
   </data>
   <data name="Label9.Text" xml:space="preserve">
     <value>Luglio:</value>
@@ -226,7 +226,7 @@
     <value>0,00</value>
   </data>
   <data name="GBoxMensual.Text" xml:space="preserve">
-    <value>Distribuzione mensile:</value>
+    <value>Ripartizione mensile:</value>
   </data>
   <data name="Label28.Text" xml:space="preserve">
     <value>€</value>
@@ -265,31 +265,31 @@
     <value>€</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Introduzione del Budget tramite concetti contabili</value>
+    <value>Imposta budget per categoria</value>
   </data>
   <data name="AñadeEditaBorraCC" xml:space="preserve">
-    <value>Aggiungere, modificare, eliminare o consultare concetti contabili</value>
+    <value>Aggiungi, modifica, elimina o consulta le categorie contabili</value>
   </data>
   <data name="RadioAnual" xml:space="preserve">
-    <value>Con questa selezione inserisci una quantità 
-nella casella del Totale Annuale e sarà distribuito equamente tra tutti i mesi</value>
+    <value>Inserisci un importo in Totale annuo.
+Verrà ripartito in parti uguali tra tutti i mesi.</value>
   </data>
   <data name="RadioMensual" xml:space="preserve">
-    <value>Con questa selezione inserisci un importo nelle caselle per ogni mese</value>
+    <value>Inserisci un importo nel campo di ciascun mese</value>
   </data>
   <data name="SeleccionarConcepto" xml:space="preserve">
-    <value>Seleziona la voce contabile per definire il budget</value>
+    <value>Seleziona la categoria del budget</value>
   </data>
   <data name="TotalAnual" xml:space="preserve">
-    <value>Entra in scena il Totale Annuale Bilanciato, che sarà distribuito mensilmente</value>
+    <value>Inserisci il budget annuo da ripartire tra i mesi</value>
   </data>
   <data name="SelecionarCC" xml:space="preserve">
-    <value>Per favore, seleziona un elemento contabile</value>
+    <value>Seleziona una categoria contabile</value>
   </data>
   <data name="TxtMensual" xml:space="preserve">
-    <value>Inserisci l'importo di bilancio per questo mese</value>
+    <value>Inserisci il budget per questo mese</value>
   </data>
   <data name="PresupuestoGuardado" xml:space="preserve">
-    <value>Risparmia correttamente il budget</value>
+    <value>Budget salvato</value>
   </data>
 </root>

@@ -118,37 +118,37 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="RadioButton5.Text" xml:space="preserve">
-    <value>Raggruppati per Articoli Controllati</value>
+    <value>Raggruppa per categorie selezionate</value>
   </data>
   <data name="RadioButton4.Text" xml:space="preserve">
     <value>Raggruppato per date</value>
   </data>
   <data name="RadioButton3.Text" xml:space="preserve">
-    <value>Raggruppato per account</value>
+    <value>Raggruppato per Conti</value>
   </data>
   <data name="RadioButton2.Text" xml:space="preserve">
-    <value>Raggruppato per concetti</value>
+    <value>Raggruppa per categoria</value>
   </data>
   <data name="RadioButton1.Text" xml:space="preserve">
-    <value>Dettagli di tutte le mosse</value>
+    <value>Dettaglio di tutte le mosse</value>
   </data>
   <data name="GroupBox1.Text" xml:space="preserve">
-    <value>Seleziona il tipo di Report</value>
+    <value>Seleziona il tipo di report</value>
   </data>
   <data name="BtnAceptar.Text" xml:space="preserve">
-    <value>Accetta</value>
+    <value>OK</value>
   </data>
   <data name="BtnCancelar.Text" xml:space="preserve">
-    <value>Cancella</value>
+    <value>Annulla</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Tipo di Rapporto Voci Contabili</value>
+    <value>Tipo di report per movimenti</value>
   </data>
   <data name="ListadoCompleto" xml:space="preserve">
     <value>Elenco completo.</value>
   </data>
   <data name="ListadoConceptos" xml:space="preserve">
-    <value>Elenco per concetti.</value>
+    <value>Report per categoria.</value>
   </data>
   <data name="ListadoCuentas" xml:space="preserve">
     <value>Elenco per account.</value>
@@ -157,12 +157,12 @@
     <value>Elenco per date.</value>
   </data>
   <data name="ListadoConceptosChequeados" xml:space="preserve">
-    <value>Elenco con concetti vari controllati.</value>
+    <value>Report delle categorie selezionate.</value>
   </data>
   <data name="ListadoFechasConceptosChequeados" xml:space="preserve">
-    <value>Elenca per date di concetti controllati in modo vario.</value>
+    <value>Report per data delle categorie selezionate.</value>
   </data>
   <data name="ListadoCuentasConceptosChequeados" xml:space="preserve">
-    <value>Elenco per account concettuali controllati in modo vario.</value>
+    <value>Report per conto delle categorie selezionate.</value>
   </data>
 </root>

@@ -118,7 +118,7 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="Label1.Text" xml:space="preserve">
-    <value>Rec.:</value>
+    <value>Recs:</value>
   </data>
   <data name="GroupBox1.Text" xml:space="preserve">
     <value>Records</value>
@@ -127,10 +127,10 @@
     <value>Edit</value>
   </data>
   <data name="GroupBox3.Text" xml:space="preserve">
-    <value>Information</value>
+    <value>Reports</value>
   </data>
   <data name="BtnSalir.Text" xml:space="preserve">
-    <value>Exit</value>
+    <value>Close</value>
   </data>
   <data name="Label3.Text" xml:space="preserve">
     <value>Account:</value>
@@ -139,13 +139,13 @@
     <value>Accounts</value>
   </data>
   <data name="Label4.Text" xml:space="preserve">
-    <value>Concept:</value>
+    <value>Category:</value>
   </data>
   <data name="GroupBox5.Text" xml:space="preserve">
-    <value>Concepts</value>
+    <value>Categories</value>
   </data>
   <data name="Label6.Text" xml:space="preserve">
-    <value>Until:</value>
+    <value>To:</value>
   </data>
   <data name="Label5.Text" xml:space="preserve">
     <value>From:</value>
@@ -166,128 +166,128 @@
     <value>Totals</value>
   </data>
   <data name="GroupBox8.Text" xml:space="preserve">
-    <value>Navigation</value>
+    <value>Navigate</value>
   </data>
   <data name="LblApuntes.Text" xml:space="preserve">
-    <value>TRANSACTIONS</value>
+    <value>ENTRIES</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Accounting Entries</value>
+    <value>Account entries</value>
   </data>
   <data name="EliminarApuntes" xml:space="preserve">
-    <value>Transactions, Deletions !!</value>
+    <value>Entries deleted!</value>
   </data>
   <data name="EliminarApuntesError" xml:space="preserve">
-    <value>Error in Deleting Entries Related to the Accounting Concept</value>
+    <value>Could not delete the entries in this category</value>
   </data>
   <data name="ToolTipLabelApuntes" xml:space="preserve">
-    <value>With Delete Key: Delete selected rows
-With F5: Filter by Description
-With F6: Refresh the Data Grid and Remove Filters</value>
+    <value>Delete: Delete selected rows
+F5: Filter by description
+F6: Refresh entries and clear filters</value>
   </data>
   <data name="ToolTipListBox" xml:space="preserve">
-    <value>With Esc key: Close list</value>
+    <value>Esc: Close the list</value>
   </data>
   <data name="ToolTipChekedList" xml:space="preserve">
-    <value>Open Concept List for multiple selection</value>
+    <value>Open the list to select multiple categories</value>
   </data>
   <data name="ToolTipFechas" xml:space="preserve">
-    <value>Enable or Disable Access to Data Prior to the Current Fiscal Year</value>
+    <value>Allow or block access to earlier accounting years</value>
   </data>
   <data name="ToolTipExcel" xml:space="preserve">
-    <value>Export Transactions to Excel</value>
+    <value>Export entries to Excel</value>
   </data>
   <data name="ToolTipAumentar" xml:space="preserve">
-    <value>Increase Font Size</value>
+    <value>Increase font size</value>
   </data>
   <data name="ToolTipNormal" xml:space="preserve">
-    <value>Restore Fomt Measurement</value>
+    <value>Reset font size</value>
   </data>
   <data name="ToolTipF5" xml:space="preserve">
-    <value>Filter by Description</value>
+    <value>Filter by description</value>
   </data>
   <data name="ToolTipTraspasar" xml:space="preserve">
-    <value>Transferring from one Account to another</value>
+    <value>Transfer between accounts</value>
   </data>
   <data name="MsgText3" xml:space="preserve">
-    <value>Miscellaneous selected concepts</value>
+    <value>Multiple categories selected</value>
   </data>
   <data name="MsgText4" xml:space="preserve">
-    <value>MISCELLANEOUS CONCEPTS</value>
+    <value>MULTIPLE CATEGORIES</value>
   </data>
   <data name="MsgText2" xml:space="preserve">
-    <value>Introduction of Transactions</value>
+    <value>Enter transactions</value>
   </data>
   <data name="MsgText1" xml:space="preserve">
-    <value>Filter Notice</value>
+    <value>Filter notice</value>
   </data>
   <data name="RutaExcelExiste" xml:space="preserve">
-    <value>Path C already exists:\HomeAccount3.0\Excel</value>
+    <value>Folder already exists: C:\ContaHogar3.0\Excel</value>
   </data>
   <data name="RutaExcelCreada" xml:space="preserve">
-    <value>Path C:\HomeAccount3.0\Excel, Created</value>
+    <value>Folder created: C:\ContaHogar3.0\Excel</value>
   </data>
   <data name="MsgAviso1" xml:space="preserve">
-    <value>There are several selected concepts.
-Filter First by Accounts and Dates,
-then by Miscellaneous Concepts</value>
+    <value>Multiple categories are selected.
+Filter by accounts and dates first,
+then by categories.</value>
   </data>
   <data name="MsgSaldos1" xml:space="preserve">
-    <value>Opening balances CANNOT be deleted</value>
+    <value>Opening balances cannot be deleted</value>
   </data>
   <data name="MsgSaldos2" xml:space="preserve">
-    <value>Opening balances CANNOT be edited</value>
+    <value>Opening balances cannot be edited</value>
   </data>
   <data name="ArchivosDeExcel" xml:space="preserve">
-    <value>Excel Files</value>
+    <value>Excel files</value>
   </data>
   <data name="TodosLosArchivos" xml:space="preserve">
-    <value>All Files</value>
+    <value>All files</value>
   </data>
   <data name="ExportacionCompletada" xml:space="preserve">
-    <value>Export completed successfully</value>
+    <value>Export complete</value>
   </data>
   <data name="ErrorExportacion" xml:space="preserve">
-    <value>Error Exporting</value>
+    <value>Export failed</value>
   </data>
   <data name="ErrorAbrirArchivo" xml:space="preserve">
-    <value>Could not open Excel automatically</value>
+    <value>Could not open the Excel file automatically</value>
   </data>
   <data name="AbrirArchivo" xml:space="preserve">
-    <value>Do you want to open the generated Excel file right now?</value>
+    <value>Open the generated Excel file now?</value>
   </data>
   <data name="ToolTipImportarBanco" xml:space="preserve">
-    <value>Import Bank Statement</value>
+    <value>Import bank statement</value>
   </data>
   <data name="SeleccionaExtracto" xml:space="preserve">
-    <value>Select your bank's Excel statement</value>
+    <value>Select your bank statement in Excel format</value>
   </data>
   <data name="ProcederaAnalizarArchivo" xml:space="preserve">
-    <value>The Archive will be analysed</value>
+    <value>The file will now be analysed</value>
   </data>
   <data name="ImportacionBancaria" xml:space="preserve">
-    <value>Bank Import</value>
+    <value>Bank import</value>
   </data>
   <data name="ErrorAbrirExcelBanco" xml:space="preserve">
-    <value>Error opening bank file</value>
+    <value>Could not open the bank file</value>
   </data>
   <data name="ErrorDesmenuzarCuenta" xml:space="preserve">
-    <value>Error searching or breaking down Account Notes</value>
+    <value>Could not find or parse the account notes</value>
   </data>
   <data name="NoSeEncuentraManualPdf" xml:space="preserve">
-    <value>The PDF Manual file was not found in the application folder</value>
+    <value>The PDF manual was not found in the application folder</value>
   </data>
   <data name="ErrorAbrirManual" xml:space="preserve">
-    <value>Error opening the PDF Manual</value>
+    <value>Could not open the PDF manual</value>
   </data>
   <data name="ToolTipManualBancarioPdf" xml:space="preserve">
-    <value>Download Help Manual</value>
+    <value>Download help guide</value>
   </data>
   <data name="NoTieneCoordenadasProcesarExcel" xml:space="preserve">
-    <value>This Account does NOT have coordinates or the correct Format (1,1,1,1,1).
-If you need help, tap the adjacent PDF button.</value>
+    <value>This account has no coordinates or they are not in the correct format (1,1,1,1,1).
+For help, click the adjacent PDF button.</value>
   </data>
   <data name="Label2.Text" xml:space="preserve">
-    <value>* Right-click on a description to filter - F6 to remove filters.</value>
+    <value>* Right-click a description to filter - F6 to clear filters.</value>
   </data>
 </root>

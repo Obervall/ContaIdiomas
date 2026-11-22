@@ -121,19 +121,19 @@
     <value>(Ungefiltert)</value>
   </data>
   <data name="Label1.Text" xml:space="preserve">
-    <value>Eintr.:</value>
+    <value>Sätze:</value>
   </data>
   <data name="GroupBox1.Text" xml:space="preserve">
-    <value>Aufzeichnungen</value>
+    <value>Datensätze</value>
   </data>
   <data name="GroupBox2.Text" xml:space="preserve">
-    <value>Ausgabe</value>
+    <value>Bearbeiten</value>
   </data>
   <data name="GroupBox3.Text" xml:space="preserve">
-    <value>Information</value>
+    <value>Berichte</value>
   </data>
   <data name="BtnSalir.Text" xml:space="preserve">
-    <value>Beenden</value>
+    <value>Schließen</value>
   </data>
   <data name="Label3.Text" xml:space="preserve">
     <value>Konto:</value>
@@ -142,48 +142,48 @@
     <value>Konten</value>
   </data>
   <data name="Label4.Text" xml:space="preserve">
-    <value>Konzept:</value>
+    <value>Kategorie:</value>
   </data>
   <data name="GroupBox5.Text" xml:space="preserve">
-    <value>Konzepte</value>
+    <value>Kategorien</value>
   </data>
   <data name="Label6.Text" xml:space="preserve">
     <value>Bis:</value>
   </data>
   <data name="Label5.Text" xml:space="preserve">
-    <value>Aus:</value>
+    <value>Von:</value>
   </data>
   <data name="GroupBox6.Text" xml:space="preserve">
-    <value>Termine</value>
+    <value>Daten</value>
   </data>
   <data name="Label9.Text" xml:space="preserve">
     <value>Saldo:</value>
   </data>
   <data name="Label8.Text" xml:space="preserve">
-    <value>Rechnungen:</value>
+    <value>Ausgaben:</value>
   </data>
   <data name="Label7.Text" xml:space="preserve">
-    <value>Einkommen:</value>
+    <value>Einnahmen:</value>
   </data>
   <data name="GroupBox7.Text" xml:space="preserve">
     <value>Summen</value>
   </data>
   <data name="GroupBox8.Text" xml:space="preserve">
-    <value>Verdrängen</value>
+    <value>Navigation</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Regelmässige Anmerkungen</value>
+    <value>Wiederkehrende Buchungen</value>
   </data>
   <data name="LblApuntes.Text" xml:space="preserve">
-    <value>REGELMÄSSIGE ANMERKUNGEN</value>
+    <value>WIEDERKEHRENDE BUCHUNGEN</value>
   </data>
   <data name="EliminarApuntesPeriodicos" xml:space="preserve">
-    <value>Periodische Notizen, gelöscht!!</value>
+    <value>Wiederkehrende Buchungen gelöscht!</value>
   </data>
   <data name="EliminarApuntesPeriodicosError" xml:space="preserve">
-    <value>Fehler beim Löschen periodischer Einträge im Zusammenhang mit dem Buchhaltungsposten</value>
+    <value>Wiederkehrende Buchungen dieser Kategorie konnten nicht gelöscht werden</value>
   </data>
   <data name="IntroApuPer" xml:space="preserve">
-    <value>Einführung von periodischen Notizen</value>
+    <value>Wiederkehrende Buchungen erfassen</value>
   </data>
 </root>

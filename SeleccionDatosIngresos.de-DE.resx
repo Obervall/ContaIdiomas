@@ -121,21 +121,21 @@
     <value>Wählen Sie die gewünschten Elemente aus:</value>
   </data>
   <data name="Label2.Text" xml:space="preserve">
-    <value>(Strg+Klick, für Mehrfachauswahl)</value>
+    <value>(Control+Klick, für mehrfache Auswahl)</value>
   </data>
   <data name="BtnTodos.Text" xml:space="preserve">
     <value>Alle auswählen</value>
   </data>
   <data name="BtnContinuar.Text" xml:space="preserve">
-    <value>Weiter 2D</value>
+    <value>2D fortsetzen</value>
   </data>
   <data name="BtnContinuar3D.Text" xml:space="preserve">
-    <value>Weiter 3D</value>
+    <value>3D fortsetzen</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Datenauswahl Nur Einnahmen</value>
+    <value>Nur Einnahmen-Datenauswahl</value>
   </data>
   <data name="MsgDeseleccionar" xml:space="preserve">
-    <value>Alle dewählen</value>
+    <value>Alle deaktivieren</value>
   </data>
 </root>

@@ -118,46 +118,46 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="LblNumRegistros.Text" xml:space="preserve">
-    <value>(Não filtrado)</value>
+    <value>(Sem filtro)</value>
   </data>
   <data name="GroupBox1.Text" xml:space="preserve">
     <value>Registos</value>
   </data>
   <data name="GroupBox3.Text" xml:space="preserve">
-    <value>Informação</value>
+    <value>Relatórios</value>
   </data>
   <data name="BtnSalir.Text" xml:space="preserve">
-    <value>Sair</value>
+    <value>Fechar</value>
   </data>
   <data name="Label3.Text" xml:space="preserve">
-    <value>Conceito:</value>
+    <value>Categoria:</value>
   </data>
   <data name="GroupBox4.Text" xml:space="preserve">
-    <value>Conceitos</value>
+    <value>Categorias</value>
   </data>
   <data name="LblDesviacion.Text" xml:space="preserve">
-    <value>Desvio Anual:</value>
+    <value>Desvio anual:</value>
   </data>
   <data name="LblObjetivo.Text" xml:space="preserve">
-    <value>Objetivo alcançado!</value>
+    <value>Objetivo atingido!</value>
   </data>
   <data name="GroupBox8.Text" xml:space="preserve">
-    <value>Deslocar</value>
+    <value>Navegação</value>
   </data>
   <data name="GroupBox2.Text" xml:space="preserve">
     <value>Edição</value>
   </data>
   <data name="EliminarPresupuestos" xml:space="preserve">
-    <value>Orçamentos, Exclusões!!</value>
+    <value>Orçamentos eliminados!</value>
   </data>
   <data name="EliminarPresupuestosError" xml:space="preserve">
-    <value>Erro na exclusão de orçamentos relacionados ao item contábil</value>
+    <value>Não foi possível eliminar os orçamentos desta categoria</value>
   </data>
   <data name="Label1.Text" xml:space="preserve">
     <value>Reg.:</value>
   </data>
   <data name="Concepto" xml:space="preserve">
-    <value>Conceito</value>
+    <value>Categoria</value>
   </data>
   <data name="Mes" xml:space="preserve">
     <value>Mês</value>
@@ -166,67 +166,67 @@
     <value>Orçamento</value>
   </data>
   <data name="NoLogrado" xml:space="preserve">
-    <value>Meta NÃO alcançada!</value>
+    <value>Objetivo não atingido!</value>
   </data>
   <data name="DesviacionAhorro" xml:space="preserve">
-    <value>Desvio (Poupança)</value>
+    <value>Desvio (poupança)</value>
   </data>
   <data name="EstrucGastos" xml:space="preserve">
-    <value>2. ESTRUTURA DE DESPESAS</value>
+    <value>2. REPARTIÇÃO DAS DESPESAS</value>
   </data>
   <data name="InformeFiltrado" xml:space="preserve">
-    <value>STATUS DE DESEMPENHO ORÇAMENTÁRIO FILTRADO</value>
+    <value>DESEMPENHO ORÇAMENTAL (FILTRADO)</value>
   </data>
   <data name="InformeSinFiltrar" xml:space="preserve">
-    <value>DECLARAÇÃO DE DESEMPENHO ORÇAMENTÁRIO</value>
+    <value>DESEMPENHO ORÇAMENTAL</value>
   </data>
   <data name="EstrucIngresos" xml:space="preserve">
-    <value>1. ESTRUTURA DE RENDA</value>
+    <value>1. REPARTIÇÃO DAS RECEITAS</value>
   </data>
   <data name="Desviacion" xml:space="preserve">
     <value>Desvio</value>
   </data>
   <data name="NoHayIngresos" xml:space="preserve">
-    <value>Não foram registrados movimentos de receita</value>
+    <value>Nenhuma receita registada</value>
   </data>
   <data name="TotalIngresos" xml:space="preserve">
-    <value>RECEITA TOTAL</value>
+    <value>TOTAL DE RECEITAS</value>
   </data>
   <data name="NoHayGastos" xml:space="preserve">
-    <value>Nenhum movimento de despesas foi registrado</value>
+    <value>Nenhuma despesa registada</value>
   </data>
   <data name="TotalGastos" xml:space="preserve">
-    <value>DESPESAS TOTAIS</value>
+    <value>TOTAL DE DESPESAS</value>
   </data>
   <data name="ResultadoNeto" xml:space="preserve">
-    <value>LUCRO LÍQUIDO DO PERÍODO (Renda - Despesas)</value>
+    <value>RESULTADO LÍQUIDO DO PERÍODO (Receitas - Despesas)</value>
   </data>
   <data name="ResultadoRealNeto" xml:space="preserve">
-    <value>Lucro Líquido Efetivo</value>
+    <value>Resultado líquido real</value>
   </data>
   <data name="ResultadoPresupuestadoNeto" xml:space="preserve">
-    <value>Lucro Líquido Orçamentado</value>
+    <value>Resultado líquido orçamentado</value>
   </data>
   <data name="DesviacionGlobal" xml:space="preserve">
-    <value>DESVIO GLOBAL COMPLETO</value>
+    <value>DESVIO GLOBAL</value>
   </data>
   <data name="PreguntaEliminarPresupuesto" xml:space="preserve">
-    <value>Você tem certeza de que vai remover o orçamento do item selecionado para este exercício?</value>
+    <value>Eliminar o orçamento da categoria selecionada para este exercício?</value>
   </data>
   <data name="TituloEliminarPresupuesto" xml:space="preserve">
-    <value>Excluir Orçamento</value>
+    <value>Eliminar orçamento</value>
   </data>
   <data name="PresupuestosBorradosExito" xml:space="preserve">
-    <value>Registros em Orçamentos eliminados com sucesso</value>
+    <value>Registos de orçamento eliminados</value>
   </data>
   <data name="ErrorEliminarPresupuestos" xml:space="preserve">
-    <value>Não foi possível excluir registros nos Orçamentos</value>
+    <value>Não foi possível eliminar os registos de orçamento</value>
   </data>
   <data name="DesviacionParcial" xml:space="preserve">
-    <value>Desvio parcial até</value>
+    <value>Desvio até</value>
   </data>
   <data name="LblMontoDesviacion.Text" xml:space="preserve">
-    <value>DesvioQuantidadeBl</value>
+    <value>LblMontoDesviacion</value>
   </data>
   <data name="Label2.Text" xml:space="preserve">
     <value>=</value>
@@ -268,9 +268,9 @@
     <value>Dezembro</value>
   </data>
   <data name="HastaElMes" xml:space="preserve">
-    <value>Até o mês de</value>
+    <value>Até ao mês de</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Desvio orçamentário</value>
+    <value>Desvio orçamental</value>
   </data>
 </root>

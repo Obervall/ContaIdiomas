@@ -127,16 +127,16 @@
     <value>Aree</value>
   </data>
   <data name="TsBtnAreas.ToolTipText" xml:space="preserve">
-    <value>Carte di tipo di area</value>
+    <value>Grafici ad area</value>
   </data>
   <data name="TsBtnLineas.Text" xml:space="preserve">
     <value>Linee</value>
   </data>
   <data name="TsBtnLineas.ToolTipText" xml:space="preserve">
-    <value>Grafici dei tipi di linea</value>
+    <value>Grafici a linee</value>
   </data>
   <data name="TSBtnImprimir.Text" xml:space="preserve">
-    <value>BottoneStriscia Strumento1</value>
+    <value>ToolStripButton1</value>
   </data>
   <data name="TSBtnImprimir.ToolTipText" xml:space="preserve">
     <value>Stampa</value>
@@ -145,12 +145,12 @@
     <value>ToolStrip1</value>
   </data>
   <data name="Chart1.Text" xml:space="preserve">
-    <value>Grafico 1</value>
+    <value>Chart1</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Grafica</value>
+    <value>Grafici</value>
   </data>
   <data name="TituloGrafico" xml:space="preserve">
-    <value>Tabella delle variazioni di budget</value>
+    <value>Grafico scostamenti di budget</value>
   </data>
 </root>

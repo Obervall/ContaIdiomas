@@ -118,10 +118,10 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="CmbTipoConcepto.Items" xml:space="preserve">
-    <value>SPESE</value>
+    <value>USCITA</value>
   </data>
   <data name="CmbTipoConcepto.Items1" xml:space="preserve">
-    <value>REDDITO</value>
+    <value>ENTRATA</value>
   </data>
   <data name="Label6.Text" xml:space="preserve">
     <value>Nota:</value>
@@ -136,35 +136,35 @@
     <value>Tipo:</value>
   </data>
   <data name="GroupBox1.Text" xml:space="preserve">
-    <value>Dati concettuali contabili: </value>
+    <value>Dati della categoria: </value>
   </data>
   <data name="BtnCancelar.Text" xml:space="preserve">
-    <value>Cancella</value>
+    <value>Annulla</value>
   </data>
   <data name="BtnAceptar.Text" xml:space="preserve">
-    <value>Accetta</value>
+    <value>OK</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Nuovo concetto contabile</value>
+    <value>Nuova categoria contabile</value>
   </data>
   <data name="SeleccionarTipo" xml:space="preserve">
-    <value>Seleziona il tipo di concetto contabile</value>
+    <value>Seleziona il tipo di categoria</value>
   </data>
   <data name="IntroducirDescripcion" xml:space="preserve">
-    <value>Inserisci una descrizione per il concetto di contabilità</value>
+    <value>Inserisci una descrizione per la categoria</value>
   </data>
   <data name="MsgNombre" xml:space="preserve">
-    <value>Inserisci un Codice per identificare il concetto contabile.
-Possono essere Numeri (1,2,3,4..) o Lettere
-(Più consigliato... Tempo libero, auto, affitto, stipendio,...)</value>
+    <value>Inserisci un codice per identificare la categoria.
+Puoi usare numeri (1,2,3,4...) o lettere.
+(Consigliato: Svago, Auto, Affitto, Stipendio,...)</value>
   </data>
   <data name="NoNombreSaldo" xml:space="preserve">
-    <value>Non puoi creare un concetto con il NOME BALANCE</value>
+    <value>Non puoi creare una categoria chiamata SALDO</value>
   </data>
   <data name="YaExisteConcepto" xml:space="preserve">
-    <value>esiste già in Accounting Concepts</value>
+    <value>esiste già nelle categorie contabili</value>
   </data>
   <data name="MsgDatosNombre" xml:space="preserve">
-    <value>Non ci sono DATI su Name...</value>
+    <value>Il nome è obbligatorio</value>
   </data>
 </root>

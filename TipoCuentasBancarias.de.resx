@@ -118,43 +118,43 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="Label1.Text" xml:space="preserve">
-    <value>Eintr.:</value>
+    <value>Sätze:</value>
   </data>
   <data name="GroupBox1.Text" xml:space="preserve">
-    <value>Register</value>
+    <value>Datensätze</value>
   </data>
   <data name="GroupBox2.Text" xml:space="preserve">
-    <value>Ausgabe</value>
+    <value>Bearbeiten</value>
   </data>
   <data name="GroupBox3.Text" xml:space="preserve">
     <value>Berichte</value>
   </data>
   <data name="BtnSalir.Text" xml:space="preserve">
-    <value>Beenden</value>
+    <value>Schließen</value>
   </data>
   <data name="CmbTipoConcepto.Items" xml:space="preserve">
-    <value>Ausgabe</value>
+    <value>AUSGABE</value>
   </data>
   <data name="CmbTipoConcepto.Items1" xml:space="preserve">
     <value>EINNAHME</value>
   </data>
   <data name="CmbTipoConcepto.Items2" xml:space="preserve">
-    <value>Spezial</value>
+    <value>SONDERTYP</value>
   </data>
   <data name="Label3.Text" xml:space="preserve">
-    <value>Art:</value>
+    <value>Typ:</value>
   </data>
   <data name="GroupBox4.Text" xml:space="preserve">
-    <value>Art des Konzepts</value>
+    <value>Kategorietyp</value>
   </data>
   <data name="GroupBox8.Text" xml:space="preserve">
-    <value>Verschieben</value>
+    <value>Navigation</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>KONTOVERBINDUNG</value>
+    <value>Kontotyp</value>
   </data>
   <data name="TituloReporte" xml:space="preserve">
-    <value>Liste der Art von Bankkonten</value>
+    <value>Liste der Kontotypen</value>
   </data>
   <data name="SeleccionarTipo" xml:space="preserve">
     <value>Bitte wählen Sie einen Kontotyp aus der Liste aus.</value>
@@ -163,16 +163,16 @@
     <value>Fehler bei der Überprüfung der Datenintegrität</value>
   </data>
   <data name="NoSePuedeEliminar" xml:space="preserve">
-    <value>Typ kann nicht gelöscht werden</value>
+    <value>Der Typ kann nicht gelöscht werden</value>
   </data>
   <data name="PorqueAsignado" xml:space="preserve">
-    <value>Weil es zugewiesen wurde</value>
+    <value>Weil es zugewiesen ist</value>
   </data>
   <data name="CuentaBancaria" xml:space="preserve">
     <value>in Bankkonten</value>
   </data>
   <data name="SeguroEliminar" xml:space="preserve">
-    <value>Bist du sicher, dass du den Kontotyp entfernen willst</value>
+    <value>Sind Sie sicher, dass Sie den Kontotyp löschen möchten?</value>
   </data>
   <data name="ConfirmarBorrado" xml:space="preserve">
     <value>Löschung bestätigen</value>

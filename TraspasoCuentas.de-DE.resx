@@ -121,7 +121,7 @@
     <value>€</value>
   </data>
   <data name="Label6.Text" xml:space="preserve">
-    <value>Hinweis:</value>
+    <value>Notiz:</value>
   </data>
   <data name="Label5.Text" xml:space="preserve">
     <value>Konto:</value>
@@ -133,19 +133,19 @@
     <value>Beschreibung:</value>
   </data>
   <data name="Label2.Text" xml:space="preserve">
-    <value>Bezeichnung:</value>
+    <value>Kategorie:</value>
   </data>
   <data name="Label1.Text" xml:space="preserve">
     <value>Datum:</value>
   </data>
   <data name="GroupBox1.Text" xml:space="preserve">
-    <value>Ursprungsdaten der Übertragung: </value>
+    <value>Ausgangskonto: </value>
   </data>
   <data name="BtnCancelar.Text" xml:space="preserve">
     <value>Abbrechen</value>
   </data>
   <data name="BtnAceptar.Text" xml:space="preserve">
-    <value>Buchen</value>
+    <value>OK</value>
   </data>
   <data name="Label10.Text" xml:space="preserve">
     <value>Konto:</value>
@@ -154,39 +154,39 @@
     <value>Datum:</value>
   </data>
   <data name="GroupBox2.Text" xml:space="preserve">
-    <value>Daten des Übertragungsziels: </value>
+    <value>Zielkonto: </value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Überweisung zwischen Konten</value>
+    <value>Umbuchung zwischen Konten</value>
   </data>
   <data name="SeleccionarCuentaOrigen" xml:space="preserve">
-    <value>Wählen Sie das Quellkonto aus</value>
+    <value>Ausgangskonto auswählen</value>
   </data>
   <data name="SeleccionarCuentaDestino" xml:space="preserve">
-    <value>Wählen Sie das Zielkonto aus</value>
+    <value>Zielkonto auswählen</value>
   </data>
   <data name="ImporteApunte" xml:space="preserve">
-    <value>Höhe des Eintrags</value>
+    <value>Buchungsbetrag</value>
   </data>
   <data name="IntroDescripcion" xml:space="preserve">
-    <value>Geben Sie eine Beschreibung für den Eintrag ein</value>
+    <value>Beschreibung für diese Buchung eingeben</value>
   </data>
   <data name="ToolTipSeleccionarConcepto" xml:space="preserve">
-    <value>Wählen Sie das Konzept aus, auf das sich die Notiz bezieht</value>
+    <value>Kategorie für diese Buchung auswählen</value>
   </data>
   <data name="RegistroOrigenGrabadoCorrectamente" xml:space="preserve">
-    <value>Quellenregistrierung, korrekt aufgezeichnet</value>
+    <value>Buchung auf dem Ausgangskonto gespeichert</value>
   </data>
   <data name="RegistroDestinoGrabadoCorrectamente" xml:space="preserve">
-    <value>Zielregistrierung, korrekt erfasst</value>
+    <value>Buchung auf dem Zielkonto gespeichert</value>
   </data>
   <data name="NoHayImporte" xml:space="preserve">
-    <value>Es gibt KEINEN Betrag im Betrag</value>
+    <value>Kein Betrag eingegeben</value>
   </data>
   <data name="DescripcionVacia" xml:space="preserve">
-    <value>Beschreibung DARF NICHT leer sein</value>
+    <value>Beschreibung ist erforderlich</value>
   </data>
   <data name="CuentasDiferentes" xml:space="preserve">
-    <value>Quell- und Zielkonten müssen unterschiedlich sein</value>
+    <value>Ausgangs- und Zielkonto müssen unterschiedlich sein</value>
   </data>
 </root>

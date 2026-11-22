@@ -118,7 +118,7 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="LblEditando.Text" xml:space="preserve">
-    <value>MODIFICA DELLA VOCE CONTABILE</value>
+    <value>MODIFICA MOVIMENTO</value>
   </data>
   <data name="Label7.Text" xml:space="preserve">
     <value>€</value>
@@ -127,7 +127,7 @@
     <value>Nota:</value>
   </data>
   <data name="Label5.Text" xml:space="preserve">
-    <value>Conteggio:</value>
+    <value>Conto:</value>
   </data>
   <data name="Label4.Text" xml:space="preserve">
     <value>Importo:</value>
@@ -136,57 +136,57 @@
     <value>Descrizione:</value>
   </data>
   <data name="Label2.Text" xml:space="preserve">
-    <value>Concetto:</value>
+    <value>Categoria:</value>
   </data>
   <data name="Label1.Text" xml:space="preserve">
     <value>Data:</value>
   </data>
   <data name="GroupBox1.Text" xml:space="preserve">
-    <value>Note Dati: </value>
+    <value>Dati del movimento: </value>
   </data>
   <data name="BtnCancelar.Text" xml:space="preserve">
-    <value>Cancella</value>
+    <value>Annulla</value>
   </data>
   <data name="BtnEliminar.Text" xml:space="preserve">
     <value>Elimina</value>
   </data>
   <data name="BtnAceptar.Text" xml:space="preserve">
-    <value>Accetta</value>
+    <value>OK</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Note di modifica</value>
+    <value>Modifica movimenti</value>
   </data>
   <data name="LblEliminando" xml:space="preserve">
-    <value>CANCELLA LA VOCE CONTABILE!!</value>
+    <value>ELIMINA MOVIMENTO!</value>
   </data>
   <data name="MsgBoxRegistroBorrado" xml:space="preserve">
-    <value>Registrazione contabile, cancellazione!!</value>
+    <value>Movimento eliminato!</value>
   </data>
   <data name="MsgBoxErrorEliminarRegistro" xml:space="preserve">
-    <value>Errore nella cancellazione del registro di registrazione contabile</value>
+    <value>Impossibile eliminare il movimento</value>
   </data>
   <data name="MsgBoxNoHayImporte" xml:space="preserve">
-    <value>Non c'è NESSUNA quantità di importo</value>
+    <value>Nessun importo inserito</value>
   </data>
   <data name="MsgBoxErrorInsertar" xml:space="preserve">
-    <value>Elaborazione errore della voce</value>
+    <value>Impossibile elaborare il movimento</value>
   </data>
   <data name="ToolTipSeleccionarCuenta" xml:space="preserve">
-    <value>Seleziona il Conto a cui si riferisce la Voce</value>
+    <value>Seleziona il conto della registrazione</value>
   </data>
   <data name="ToolTipSeleccionarDescripcion" xml:space="preserve">
-    <value>Inserisci una descrizione per l'Entry</value>
+    <value>Inserisci una descrizione per il movimento</value>
   </data>
   <data name="ToolTipIngresarImporte" xml:space="preserve">
-    <value>Quantità dell'iscrizione</value>
+    <value>Importo della registrazione</value>
   </data>
   <data name="ToolTipSeleccionarConcepto" xml:space="preserve">
-    <value>Quantità dell'iscrizione</value>
+    <value>Seleziona la categoria del movimento</value>
   </data>
   <data name="MsgBoxEliminarApunte" xml:space="preserve">
-    <value>Sei sicuro di eliminare la voce contabile selezionata?</value>
+    <value>Eliminare il movimento selezionato?</value>
   </data>
   <data name="ToolTipModificaImporte" xml:space="preserve">
-    <value>Modifica la Quantità, se è -, digita + il Tipo è responsabile di Cambia il segno</value>
+    <value>Inserisci un importo positivo (+) anche se è negativo (-). Il tipo determina il segno.</value>
   </data>
 </root>

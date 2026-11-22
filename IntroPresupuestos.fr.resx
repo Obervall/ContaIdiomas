@@ -118,76 +118,76 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="Label3.Text" xml:space="preserve">
-    <value>Description:</value>
+    <value>Description :</value>
   </data>
   <data name="Label2.Text" xml:space="preserve">
-    <value>Concept:</value>
+    <value>Catégorie :</value>
   </data>
   <data name="GroupBox1.Text" xml:space="preserve">
-    <value>Notions comptables: </value>
+    <value>Catégories comptables : </value>
   </data>
   <data name="BtnCancelar.Text" xml:space="preserve">
     <value>Annuler</value>
   </data>
   <data name="BtnAceptar.Text" xml:space="preserve">
-    <value>Enregistrer et quitter</value>
+    <value>Enregistrer et fermer</value>
   </data>
   <data name="RdbMensual.Text" xml:space="preserve">
-    <value>Distribuez des montants différents chaque mois.</value>
+    <value>Définir un montant différent chaque mois.</value>
   </data>
   <data name="RdbAnual.Text" xml:space="preserve">
-    <value>Répartissez le montant annuel à parts égales chaque mois.</value>
+    <value>Répartir le montant annuel à parts égales sur tous les mois.</value>
   </data>
   <data name="GBoxDistribucion.Text" xml:space="preserve">
-    <value>Répartition budgétaire: </value>
+    <value>Répartition du budget : </value>
   </data>
   <data name="Label16.Text" xml:space="preserve">
     <value>€</value>
   </data>
   <data name="Label15.Text" xml:space="preserve">
-    <value>Total annuel :</value>
+    <value>Total annuel :</value>
   </data>
   <data name="TxtAnual.Text" xml:space="preserve">
     <value>0,00</value>
   </data>
   <data name="GBoxAnual.Text" xml:space="preserve">
-    <value>Répartition annuelle :</value>
+    <value>Répartition annuelle :</value>
   </data>
   <data name="Label1.Text" xml:space="preserve">
-    <value>Janvier:</value>
+    <value>Janvier :</value>
   </data>
   <data name="Label4.Text" xml:space="preserve">
-    <value>Février:</value>
+    <value>Février :</value>
   </data>
   <data name="Label5.Text" xml:space="preserve">
-    <value>Mars:</value>
+    <value>Mars :</value>
   </data>
   <data name="Label6.Text" xml:space="preserve">
-    <value>Avril:</value>
+    <value>Avril :</value>
   </data>
   <data name="Label7.Text" xml:space="preserve">
     <value>Mai :</value>
   </data>
   <data name="Label8.Text" xml:space="preserve">
-    <value>Juin:</value>
+    <value>Juin :</value>
   </data>
   <data name="Label9.Text" xml:space="preserve">
-    <value>Juillet:</value>
+    <value>Juillet :</value>
   </data>
   <data name="Label10.Text" xml:space="preserve">
-    <value>Août:</value>
+    <value>Août :</value>
   </data>
   <data name="Label11.Text" xml:space="preserve">
-    <value>Septembre:</value>
+    <value>Septembre :</value>
   </data>
   <data name="Label12.Text" xml:space="preserve">
-    <value>Octobre:</value>
+    <value>Octobre :</value>
   </data>
   <data name="Label13.Text" xml:space="preserve">
-    <value>Novembre:</value>
+    <value>Novembre :</value>
   </data>
   <data name="Label14.Text" xml:space="preserve">
-    <value>Décembre:</value>
+    <value>Décembre :</value>
   </data>
   <data name="TxtEnero.Text" xml:space="preserve">
     <value>0,00</value>
@@ -262,34 +262,34 @@
     <value>€</value>
   </data>
   <data name="GBoxMensual.Text" xml:space="preserve">
-    <value>Répartition mensuelle :</value>
+    <value>Répartition mensuelle :</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Introduction du budget par concepts comptables</value>
+    <value>Saisir les budgets par catégorie</value>
   </data>
   <data name="AñadeEditaBorraCC" xml:space="preserve">
-    <value>Ajouter, modifier, supprimer ou consulter des concepts comptables</value>
+    <value>Ajouter, modifier, supprimer ou consulter les catégories comptables</value>
   </data>
   <data name="SeleccionarConcepto" xml:space="preserve">
-    <value>Sélectionnez l’élément comptable pour définir le budget</value>
+    <value>Sélectionnez la catégorie de ce budget</value>
   </data>
   <data name="TotalAnual" xml:space="preserve">
-    <value>Voici le total annuel budgété, qui sera distribué mensuellement</value>
+    <value>Saisissez le budget annuel à répartir sur les mois</value>
   </data>
   <data name="TxtMensual" xml:space="preserve">
-    <value>Voici le montant budgété pour ce mois-ci</value>
+    <value>Saisissez le budget de ce mois</value>
   </data>
   <data name="RadioAnual" xml:space="preserve">
-    <value>Avec cette sélection, on saisisse une quantité 
-dans la boîte Total Annuel et sera réparti également entre tous les mois</value>
+    <value>Saisissez un montant dans Total annuel.
+Il sera réparti à parts égales sur tous les mois.</value>
   </data>
   <data name="RadioMensual" xml:space="preserve">
-    <value>Avec cette sélection, entrez un montant dans les cases pour chaque mois</value>
+    <value>Saisissez un montant dans le champ de chaque mois</value>
   </data>
   <data name="SelecionarCC" xml:space="preserve">
-    <value>Veuillez sélectionner un élément comptable</value>
+    <value>Sélectionnez une catégorie comptable</value>
   </data>
   <data name="PresupuestoGuardado" xml:space="preserve">
-    <value>Budget économisé correctement</value>
+    <value>Budget enregistré</value>
   </data>
 </root>

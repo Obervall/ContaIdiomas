@@ -118,51 +118,51 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="RadioButton5.Text" xml:space="preserve">
-    <value>Agrupados por Itens Verificados</value>
+    <value>Agrupar por categorias selecionadas</value>
   </data>
   <data name="RadioButton4.Text" xml:space="preserve">
-    <value>Agrupados por datas</value>
+    <value>Agrupado por Datas</value>
   </data>
   <data name="RadioButton3.Text" xml:space="preserve">
-    <value>Agrupados por contas</value>
+    <value>Agrupado por Contas</value>
   </data>
   <data name="RadioButton2.Text" xml:space="preserve">
-    <value>Agrupados por conceitos</value>
+    <value>Agrupar por categoria</value>
   </data>
   <data name="RadioButton1.Text" xml:space="preserve">
     <value>Detalhando todos os movimentos</value>
   </data>
   <data name="GroupBox1.Text" xml:space="preserve">
-    <value>Selecione o tipo de relatório</value>
+    <value>Selecione o Tipo de Relatório</value>
   </data>
   <data name="BtnAceptar.Text" xml:space="preserve">
-    <value>Aceitar</value>
+    <value>OK</value>
   </data>
   <data name="BtnCancelar.Text" xml:space="preserve">
     <value>Cancelar</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Notas contábeis do tipo de relatório</value>
+    <value>Tipo de relatório de movimentos</value>
   </data>
   <data name="ListadoCompleto" xml:space="preserve">
     <value>Lista completa.</value>
   </data>
   <data name="ListadoConceptos" xml:space="preserve">
-    <value>Lista por conceitos.</value>
+    <value>Relatório por categoria.</value>
   </data>
   <data name="ListadoCuentas" xml:space="preserve">
-    <value>Listagem por contas.</value>
+    <value>Lista por contas.</value>
   </data>
   <data name="ListadoFechas" xml:space="preserve">
     <value>Lista por datas.</value>
   </data>
   <data name="ListadoConceptosChequeados" xml:space="preserve">
-    <value>Lista com conceitos diversos verificados.</value>
+    <value>Relatório das categorias selecionadas.</value>
   </data>
   <data name="ListadoFechasConceptosChequeados" xml:space="preserve">
-    <value>Liste por datas de conceitos verificados diversamente.</value>
+    <value>Relatório por data das categorias selecionadas.</value>
   </data>
   <data name="ListadoCuentasConceptosChequeados" xml:space="preserve">
-    <value>Lista por Contas de Conceitos Verificados Diversamente.</value>
+    <value>Relatório por conta das categorias selecionadas.</value>
   </data>
 </root>

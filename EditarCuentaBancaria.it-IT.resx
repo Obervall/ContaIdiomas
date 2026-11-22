@@ -118,7 +118,7 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="LblEditando.Text" xml:space="preserve">
-    <value>MODIFICA DEL CONTO BANCARIO</value>
+    <value>MODIFICA CONTO BANCARIO</value>
   </data>
   <data name="Label6.Text" xml:space="preserve">
     <value>Nota:</value>
@@ -130,39 +130,39 @@
     <value>Nome:</value>
   </data>
   <data name="Label2.Text" xml:space="preserve">
-    <value>Tipo di account:</value>
+    <value>Tipo di conto:</value>
   </data>
   <data name="GroupBox1.Text" xml:space="preserve">
-    <value>Dettagli del conto bancario: </value>
+    <value>Dati del conto bancario: </value>
   </data>
   <data name="BtnCancelar.Text" xml:space="preserve">
-    <value>Cancella</value>
+    <value>Annulla</value>
   </data>
   <data name="BtnAceptar.Text" xml:space="preserve">
-    <value>Accetta</value>
+    <value>OK</value>
   </data>
   <data name="BtnEliminar.Text" xml:space="preserve">
     <value>Elimina</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Modifica il conto bancario</value>
+    <value>Modifica conto bancario</value>
   </data>
   <data name="LblEliminando" xml:space="preserve">
-    <value>ELIMINA IL CONTO BANCARIO!!</value>
+    <value>ELIMINA CONTO BANCARIO!</value>
   </data>
   <data name="EliminarCuenta" xml:space="preserve">
-    <value>Sei sicuro di eliminare il conto bancario</value>
+    <value>Vuoi davvero eliminare il conto bancario</value>
   </data>
   <data name="EliminarCuenta2" xml:space="preserve">
-    <value>e tutte le sue Note di Tutti gli Esercizi?.</value>
+    <value>e tutti i suoi movimenti di ogni esercizio?</value>
   </data>
   <data name="EliminarCuenta3" xml:space="preserve">
-    <value>Registrazione del conto bancario, cancellata!!</value>
+    <value>Conto bancario eliminato!</value>
   </data>
   <data name="EliminarCuenta4" xml:space="preserve">
-    <value>Errore nella cancellazione della registrazione del conto bancario</value>
+    <value>Impossibile eliminare il conto bancario</value>
   </data>
   <data name="EliminarCuenta5" xml:space="preserve">
-    <value>Impossibile cancellare i conti bancari</value>
+    <value>Non puoi eliminare i conti bancari</value>
   </data>
 </root>

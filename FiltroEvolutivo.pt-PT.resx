@@ -124,46 +124,46 @@
     <value>Mês</value>
   </data>
   <data name="BtnAceptar.Text" xml:space="preserve">
-    <value>Aceitar</value>
+    <value>OK</value>
   </data>
   <data name="Label4.Text" xml:space="preserve">
-    <value>Selecionar Conta ou Conceito</value>
+    <value>Selecionar conta ou categoria</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Filtro Evolutivo</value>
+    <value>Filtro de evolução</value>
   </data>
   <data name="TextLabel4Cuenta" xml:space="preserve">
-    <value>Selecionar Conta</value>
+    <value>Selecionar conta</value>
   </data>
   <data name="TextLabel4Concepto" xml:space="preserve">
-    <value>Conceito Selecionado</value>
+    <value>Selecionar categoria</value>
   </data>
   <data name="TituloEvolucionSaldos" xml:space="preserve">
-    <value>EVOLUÇÃO DOS BALANÇOS ATÉ À DATA</value>
+    <value>EVOLUÇÃO DOS SALDOS EM</value>
   </data>
   <data name="NoHayMovimientosEjercicoActual" xml:space="preserve">
-    <value>Atenção: O elemento selecionado não registou quaisquer movimentos no atual ano fiscal</value>
+    <value>Atenção: o elemento selecionado não tem movimentos no exercício atual</value>
   </data>
   <data name="DatosMostradosCero" xml:space="preserve">
-    <value>antes da data de corte. Os dados serão exibidos a zero, altera a data para avaliar.</value>
+    <value>antes da data de corte. Os valores serão apresentados a zero. Escolha outra data.</value>
   </data>
   <data name="EvolucionSaldosPorCuenta" xml:space="preserve">
-    <value>Evolução dos Saldos por Conta</value>
+    <value>Evolução dos saldos por conta</value>
   </data>
   <data name="EvolucionSaldosPorConcepto" xml:space="preserve">
-    <value>Evolução dos Equilíbrios por Conceito</value>
+    <value>Evolução dos saldos por categoria</value>
   </data>
   <data name="SeleccionarElemento" xml:space="preserve">
-    <value>Por favor, selecione um item da lista.</value>
+    <value>Selecione um elemento da lista.</value>
   </data>
   <data name="EvolucionSaldosPorCuentaMay" xml:space="preserve">
     <value>EVOLUÇÃO DOS SALDOS POR CONTA</value>
   </data>
   <data name="EvolucionSaldosPorConceptoMay" xml:space="preserve">
-    <value>EVOLUÇÃO DAS DESPESAS/RENDIMENTO POR CONCEITO</value>
+    <value>EVOLUÇÃO DAS DESPESAS / RECEITAS POR CATEGORIA</value>
   </data>
   <data name="FechaCorte" xml:space="preserve">
-    <value>Data Limite</value>
+    <value>Data de corte</value>
   </data>
   <data name="Año" xml:space="preserve">
     <value>Ano</value>
@@ -172,12 +172,12 @@
     <value>Conta</value>
   </data>
   <data name="Concepto" xml:space="preserve">
-    <value>Conceito</value>
+    <value>Categoria</value>
   </data>
   <data name="BtnCancelar.Text" xml:space="preserve">
     <value>Cancelar</value>
   </data>
   <data name="Label1.Text" xml:space="preserve">
-    <value>Entra o mês e o dia da evolução anual</value>
+    <value>Introduza o mês e o dia para a comparação anual</value>
   </data>
 </root>

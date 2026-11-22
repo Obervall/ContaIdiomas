@@ -118,31 +118,31 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="GroupBox1.Text" xml:space="preserve">
-    <value>Aufzeichnungen</value>
+    <value>Datensätze</value>
   </data>
   <data name="LblNumRegistros.Text" xml:space="preserve">
     <value>(Ungefiltert)</value>
   </data>
   <data name="Label1.Text" xml:space="preserve">
-    <value>Eintr.:</value>
+    <value>Sätze:</value>
   </data>
   <data name="GroupBox2.Text" xml:space="preserve">
-    <value>Ausgabe</value>
+    <value>Bearbeiten</value>
   </data>
   <data name="GroupBox3.Text" xml:space="preserve">
-    <value>Information</value>
+    <value>Berichte</value>
   </data>
   <data name="GroupBox4.Text" xml:space="preserve">
-    <value>Kontotyp</value>
+    <value>Kontoart</value>
   </data>
   <data name="Label3.Text" xml:space="preserve">
     <value>Typ:</value>
   </data>
   <data name="BtnSalir.Text" xml:space="preserve">
-    <value>Beenden</value>
+    <value>Schließen</value>
   </data>
   <data name="GroupBox8.Text" xml:space="preserve">
-    <value>Verdrängen</value>
+    <value>Navigation</value>
   </data>
   <data name="LblCuentas.Text" xml:space="preserve">
     <value>KONTEN</value>
@@ -154,33 +154,33 @@
     <value>Saldo:</value>
   </data>
   <data name="Label8.Text" xml:space="preserve">
-    <value>Rechnungen:</value>
+    <value>Ausgaben:</value>
   </data>
   <data name="Label7.Text" xml:space="preserve">
-    <value>Einkommen:</value>
+    <value>Einnahmen:</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
     <value>Bankkonten</value>
   </data>
   <data name="ToolTipIBAN" xml:space="preserve">
-    <value>Geben Sie Kontonummer oder IBAN ein</value>
+    <value>Kontonummer oder IBAN eingeben</value>
   </data>
   <data name="ErrorAlLlenarComboTipoCuenta" xml:space="preserve">
-    <value>Fehler beim Ausfüllen der Kontotyp-Kombination</value>
+    <value>Liste der Kontoarten konnte nicht geladen werden</value>
   </data>
   <data name="Cuenta Vivienda" xml:space="preserve">
-    <value>Wohnungskonto</value>
+    <value>Wohnspar­konto</value>
   </data>
   <data name="ListadoCuentasBancariasFiltrado" xml:space="preserve">
-    <value>Liste der Bankkonten. Gefiltert nach:</value>
+    <value>Liste der Bankkonten. Filter:</value>
   </data>
   <data name="ListadoCuentasBancarias" xml:space="preserve">
     <value>Liste der Bankkonten</value>
   </data>
   <data name="ToolTipTipoCuenta" xml:space="preserve">
-    <value>Kontotyp auswählen</value>
+    <value>Kontoart auswählen</value>
   </data>
   <data name="ToolTipNombre" xml:space="preserve">
-    <value>Kontoname eingeben</value>
+    <value>Kontonamen eingeben</value>
   </data>
 </root>

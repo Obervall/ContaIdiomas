@@ -124,7 +124,7 @@
     <value>(Control+Clique, para seleção múltipla)</value>
   </data>
   <data name="BtnTodos.Text" xml:space="preserve">
-    <value>Selecionar tudo</value>
+    <value>Selecionar Todos</value>
   </data>
   <data name="BtnContinuar.Text" xml:space="preserve">
     <value>Continuar 2D</value>
@@ -133,9 +133,9 @@
     <value>Continuar 3D</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Seleção de dados somente de despesas</value>
+    <value>Apenas despesas de seleção de dados</value>
   </data>
   <data name="MsgDeseleccionar" xml:space="preserve">
-    <value>Desselecionar tudo</value>
+    <value>Desmarcar tudo</value>
   </data>
 </root>

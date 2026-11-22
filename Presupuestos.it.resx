@@ -121,25 +121,25 @@
     <value>Record</value>
   </data>
   <data name="LblNumRegistros.Text" xml:space="preserve">
-    <value>(Non filtrato)</value>
+    <value>(Senza filtri)</value>
   </data>
   <data name="Label1.Text" xml:space="preserve">
-    <value>Reg.:</value>
+    <value>Rec.:</value>
   </data>
   <data name="GroupBox3.Text" xml:space="preserve">
-    <value>Rapporti</value>
+    <value>Report</value>
   </data>
   <data name="BtnSalir.Text" xml:space="preserve">
-    <value>Esci</value>
+    <value>Chiudi</value>
   </data>
   <data name="GroupBox4.Text" xml:space="preserve">
-    <value>Concetti</value>
+    <value>Categorie</value>
   </data>
   <data name="Label3.Text" xml:space="preserve">
-    <value>Concetto:</value>
+    <value>Categoria:</value>
   </data>
   <data name="LblDesviacion.Text" xml:space="preserve">
-    <value>Deviazione annuale:</value>
+    <value>Scostamento annuo:</value>
   </data>
   <data name="LblObjetivo.Text" xml:space="preserve">
     <value>Obiettivo raggiunto!</value>
@@ -148,88 +148,88 @@
     <value>Navigazione</value>
   </data>
   <data name="GroupBox2.Text" xml:space="preserve">
-    <value>Edizione</value>
+    <value>Modifica</value>
   </data>
   <data name="LblMontoDesviacion.Text" xml:space="preserve">
-    <value>DeviazioneQuantità di Bl</value>
+    <value>LblMontoDesviacion</value>
   </data>
   <data name="Label2.Text" xml:space="preserve">
     <value>=</value>
   </data>
   <data name="Desviacion" xml:space="preserve">
-    <value>Deviazione</value>
+    <value>Scostamento</value>
   </data>
   <data name="DesviacionAhorro" xml:space="preserve">
-    <value>Deviazione (risparmi)</value>
+    <value>Scostamento (risparmio)</value>
   </data>
   <data name="DesviacionGlobal" xml:space="preserve">
-    <value>DEVIAZIONE GLOBALE COMPLETA</value>
+    <value>SCOSTAMENTO COMPLESSIVO</value>
   </data>
   <data name="DesviacionParcial" xml:space="preserve">
-    <value>Deviazione parziale fino a</value>
+    <value>Scostamento fino a</value>
   </data>
   <data name="Concepto" xml:space="preserve">
-    <value>Concetto</value>
+    <value>Categoria</value>
   </data>
   <data name="EliminarPresupuestos" xml:space="preserve">
-    <value>Budget, cancellazioni!!</value>
+    <value>Budget eliminati!</value>
   </data>
   <data name="EliminarPresupuestosError" xml:space="preserve">
-    <value>Errore nell'eliminazione dei budget relativi alla voce contabile</value>
+    <value>Impossibile eliminare i budget della categoria</value>
   </data>
   <data name="ErrorEliminarPresupuestos" xml:space="preserve">
-    <value>Non è stata eliminata la cancellazione dei record nei Budget</value>
+    <value>Impossibile eliminare i dati di budget</value>
   </data>
   <data name="EstrucGastos" xml:space="preserve">
-    <value>2. STRUTTURA DELLE SPESE</value>
+    <value>2. RIPARTIZIONE DELLE USCITE</value>
   </data>
   <data name="EstrucIngresos" xml:space="preserve">
-    <value>1. STRUTTURA DEL REDDITO</value>
+    <value>1. RIPARTIZIONE DELLE ENTRATE</value>
   </data>
   <data name="InformeFiltrado" xml:space="preserve">
-    <value>STATO DELLE PRESTAZIONI DEL BUDGET FILTRATO</value>
+    <value>ANDAMENTO DEL BUDGET (FILTRATO)</value>
   </data>
   <data name="InformeSinFiltrar" xml:space="preserve">
-    <value>DICHIARAZIONE DELLE PERFORMANCE DI BILANCIO</value>
+    <value>ANDAMENTO DEL BUDGET</value>
   </data>
   <data name="Mes" xml:space="preserve">
     <value>Mese</value>
   </data>
   <data name="NoHayGastos" xml:space="preserve">
-    <value>Non sono stati registrati movimenti di spese</value>
+    <value>Nessuna uscita registrata</value>
   </data>
   <data name="NoHayIngresos" xml:space="preserve">
-    <value>Non sono stati registrati movimenti di entrate</value>
+    <value>Nessuna entrata registrata</value>
   </data>
   <data name="NoLogrado" xml:space="preserve">
-    <value>Obiettivo NON raggiunto!</value>
+    <value>Obiettivo non raggiunto!</value>
   </data>
   <data name="PreguntaEliminarPresupuesto" xml:space="preserve">
-    <value>Sei sicuro di eliminare il budget dalla voce selezionata per questo esercizio?</value>
+    <value>Eliminare il budget della categoria selezionata per questo esercizio?</value>
   </data>
   <data name="Presupuesto" xml:space="preserve">
     <value>Budget</value>
   </data>
   <data name="PresupuestosBorradosExito" xml:space="preserve">
-    <value>Registri nei Bilanci eliminati con successo</value>
+    <value>Dati di budget eliminati</value>
   </data>
   <data name="ResultadoNeto" xml:space="preserve">
-    <value>UTILE NETTO PER IL PERIODO (Reddito - Spese)</value>
+    <value>RISULTATO NETTO DEL PERIODO (Entrate - Uscite)</value>
   </data>
   <data name="ResultadoPresupuestadoNeto" xml:space="preserve">
-    <value>Profitto Netto Bilanciato</value>
+    <value>Risultato netto previsto</value>
   </data>
   <data name="ResultadoRealNeto" xml:space="preserve">
-    <value>Profitto Netto Effettivo</value>
+    <value>Risultato netto effettivo</value>
   </data>
   <data name="TituloEliminarPresupuesto" xml:space="preserve">
-    <value>Elimina il budget</value>
+    <value>Elimina budget</value>
   </data>
   <data name="TotalGastos" xml:space="preserve">
-    <value>SPESE TOTALI</value>
+    <value>TOTALE USCITE</value>
   </data>
   <data name="TotalIngresos" xml:space="preserve">
-    <value>ENTRATE TOTALE</value>
+    <value>TOTALE ENTRATE</value>
   </data>
   <data name="HastaElMes" xml:space="preserve">
     <value>Fino al mese di</value>
@@ -271,6 +271,6 @@
     <value>Dicembre</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Deviazione di bilancio</value>
+    <value>Scostamento di budget</value>
   </data>
 </root>

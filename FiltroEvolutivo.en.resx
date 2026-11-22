@@ -124,46 +124,46 @@
     <value>Month</value>
   </data>
   <data name="BtnAceptar.Text" xml:space="preserve">
-    <value>Accept</value>
+    <value>OK</value>
   </data>
   <data name="Label4.Text" xml:space="preserve">
-    <value>Select Account or Concept</value>
+    <value>Select account or category</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Evolutionary Filter</value>
+    <value>Trend filter</value>
   </data>
   <data name="TextLabel4Cuenta" xml:space="preserve">
-    <value>Select Account</value>
+    <value>Select account</value>
   </data>
   <data name="TextLabel4Concepto" xml:space="preserve">
-    <value>Select Concept</value>
+    <value>Select category</value>
   </data>
   <data name="TituloEvolucionSaldos" xml:space="preserve">
-    <value>EVOLUTION OF BALANCES TO DATE</value>
+    <value>BALANCE TRENDS AS OF</value>
   </data>
   <data name="NoHayMovimientosEjercicoActual" xml:space="preserve">
-    <value>Attention: The selected element has no movements recorded in the current fiscal year</value>
+    <value>Note: The selected item has no entries in the current accounting year</value>
   </data>
   <data name="DatosMostradosCero" xml:space="preserve">
-    <value>before the cut-off date. The data will be displayed to zero, change the date to evaluate.</value>
+    <value>before the cutoff date. Values will show as zero. Choose another date.</value>
   </data>
   <data name="EvolucionSaldosPorCuenta" xml:space="preserve">
-    <value>Evolution of Balances by Account</value>
+    <value>Balance trends by account</value>
   </data>
   <data name="EvolucionSaldosPorConcepto" xml:space="preserve">
-    <value>Evolution of Balances by Concept</value>
+    <value>Balance trends by category</value>
   </data>
   <data name="SeleccionarElemento" xml:space="preserve">
-    <value>Please select an item from the list.</value>
+    <value>Select an item from the list.</value>
   </data>
   <data name="EvolucionSaldosPorCuentaMay" xml:space="preserve">
-    <value>EVOLUTION OF BALANCES BY ACCOUNT</value>
+    <value>BALANCE TRENDS BY ACCOUNT</value>
   </data>
   <data name="EvolucionSaldosPorConceptoMay" xml:space="preserve">
-    <value>EVOLUTION OF EXPENSES/INCOME BY CONCEPT</value>
+    <value>EXPENSE / INCOME TRENDS BY CATEGORY</value>
   </data>
   <data name="FechaCorte" xml:space="preserve">
-    <value>Cutoff Date</value>
+    <value>Cutoff date</value>
   </data>
   <data name="Año" xml:space="preserve">
     <value>Year</value>
@@ -172,12 +172,12 @@
     <value>Account</value>
   </data>
   <data name="Concepto" xml:space="preserve">
-    <value>Concept</value>
+    <value>Category</value>
   </data>
   <data name="BtnCancelar.Text" xml:space="preserve">
     <value>Cancel</value>
   </data>
   <data name="Label1.Text" xml:space="preserve">
-    <value>Enter Month and Day for Annual Evolution</value>
+    <value>Enter a month and day to compare years</value>
   </data>
 </root>

@@ -118,10 +118,10 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="LblEditando.Text" xml:space="preserve">
-    <value>EDIÇÃO DO CONCEITO CONTÁBIL</value>
+    <value>EDIÇÃO DE CATEGORIA</value>
   </data>
   <data name="Label6.Text" xml:space="preserve">
-    <value>Observação:</value>
+    <value>Nota:</value>
   </data>
   <data name="Label4.Text" xml:space="preserve">
     <value>Descrição:</value>
@@ -133,45 +133,45 @@
     <value>Tipo:</value>
   </data>
   <data name="GroupBox1.Text" xml:space="preserve">
-    <value>Dados conceituais de contabilidade: </value>
+    <value>Dados da categoria: </value>
   </data>
   <data name="BtnCancelar.Text" xml:space="preserve">
     <value>Cancelar</value>
   </data>
   <data name="BtnAceptar.Text" xml:space="preserve">
-    <value>Aceitar</value>
+    <value>OK</value>
   </data>
   <data name="BtnEliminar.Text" xml:space="preserve">
     <value>Eliminar</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Editar conceito de contabilidade</value>
+    <value>Editar categoria</value>
   </data>
   <data name="Concepto_No_Editable" xml:space="preserve">
-    <value>Esse conceito não é editável, ele pertence ao sistema</value>
+    <value>Não é possível editar esta categoria de sistema</value>
   </data>
   <data name="EliminarConcepto" xml:space="preserve">
-    <value>Você tem certeza de que vai eliminar o conceito contábil</value>
+    <value>Tem a certeza de que pretende eliminar a categoria</value>
   </data>
   <data name="EliminarConcepto2" xml:space="preserve">
-    <value>e todas as suas Notas de Todos os Exercícios?.</value>
+    <value>e todos os seus movimentos de todos os exercícios?</value>
   </data>
   <data name="EliminarConcepto4" xml:space="preserve">
-    <value>Erro na exclusão do registro do item contábil</value>
+    <value>Não foi possível eliminar a categoria</value>
   </data>
   <data name="EliminarConcepto3" xml:space="preserve">
-    <value>Registro e Exclusão do Conceito de Contabilidade!!</value>
+    <value>Categoria eliminada!</value>
   </data>
   <data name="ConceptoSistemaNoBorrar" xml:space="preserve">
-    <value>Conceito do Sistema Não Pode Ser Eliminado</value>
+    <value>Não é possível eliminar categorias de sistema</value>
   </data>
   <data name="LblEliminando" xml:space="preserve">
-    <value>ELIMINE O CONCEITO DE CONTABILIDADE!!</value>
+    <value>ELIMINAR CATEGORIA!</value>
   </data>
   <data name="ToolTipDescripcion" xml:space="preserve">
-    <value>Descrição do Conceito</value>
+    <value>Descrição da categoria</value>
   </data>
   <data name="AdvertenciaBorradoCascada" xml:space="preserve">
-    <value>⚠️ AVISO: Esta ação eliminará irreversivelmente todas as notas históricas, notas periódicas e orçamentos associados a esse conceito</value>
+    <value>⚠️ AVISO: esta ação elimina definitivamente todos os movimentos históricos e recorrentes e os orçamentos associados à categoria</value>
   </data>
 </root>

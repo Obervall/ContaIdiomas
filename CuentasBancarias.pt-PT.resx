@@ -121,7 +121,7 @@
     <value>Registos</value>
   </data>
   <data name="LblNumRegistros.Text" xml:space="preserve">
-    <value>(Não filtrado)</value>
+    <value>(Sem filtro)</value>
   </data>
   <data name="Label1.Text" xml:space="preserve">
     <value>Reg.:</value>
@@ -130,7 +130,7 @@
     <value>Edição</value>
   </data>
   <data name="GroupBox3.Text" xml:space="preserve">
-    <value>Informação</value>
+    <value>Relatórios</value>
   </data>
   <data name="GroupBox4.Text" xml:space="preserve">
     <value>Tipo de conta</value>
@@ -139,10 +139,10 @@
     <value>Tipo:</value>
   </data>
   <data name="BtnSalir.Text" xml:space="preserve">
-    <value>Sair</value>
+    <value>Fechar</value>
   </data>
   <data name="GroupBox8.Text" xml:space="preserve">
-    <value>Deslocar</value>
+    <value>Navegação</value>
   </data>
   <data name="LblCuentas.Text" xml:space="preserve">
     <value>CONTAS</value>
@@ -163,24 +163,24 @@
     <value>Contas bancárias</value>
   </data>
   <data name="ToolTipIBAN" xml:space="preserve">
-    <value>Insira Número da Conta ou IBAN</value>
+    <value>Introduza o número de conta ou IBAN</value>
   </data>
   <data name="ErrorAlLlenarComboTipoCuenta" xml:space="preserve">
-    <value>Erro ao preencher o Combo de Tipo de Conta</value>
+    <value>Não foi possível carregar a lista de tipos de conta</value>
   </data>
   <data name="Cuenta Vivienda" xml:space="preserve">
-    <value>Conta de Moradia</value>
+    <value>Conta poupança-habitação</value>
   </data>
   <data name="ListadoCuentasBancariasFiltrado" xml:space="preserve">
-    <value>Lista de contas bancárias. Filtrado por:</value>
+    <value>Lista de contas bancárias. Filtro:</value>
   </data>
   <data name="ListadoCuentasBancarias" xml:space="preserve">
     <value>Lista de contas bancárias</value>
   </data>
   <data name="ToolTipTipoCuenta" xml:space="preserve">
-    <value>Selecionar Tipo de Conta</value>
+    <value>Selecione o tipo de conta</value>
   </data>
   <data name="ToolTipNombre" xml:space="preserve">
-    <value>Insira o Nome da Conta</value>
+    <value>Introduza o nome da conta</value>
   </data>
 </root>

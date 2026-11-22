@@ -118,27 +118,27 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="$this.Text" xml:space="preserve">
-    <value>Guida Introduttiva Rapida</value>
+    <value>Guida rapida</value>
   </data>
   <data name="TextoManualCompleto" xml:space="preserve">
-    <value>Passo 1: Selezionare una Voce (Concetto)
-• a) Se la voce è già filtrata nelle scritture contabili, apparirà selezionata per impostazione predefinita.
-• b) Espandere l'elenco con la freccia e selezionare quella desiderata con il mouse.
-• c) Fare clic sul campo e digitare la prima lettera: ogni pressione scorrerà le voci che iniziano con quella lettera. Premere Invio quando viene selezionata quella desiderata.
-Passo 2: Inserire una Descrizione
-• a) Lasciare la descrizione predefinita della voce selezionata e premere Invio per passare direttamente all'Importo.
-• b) Aggiungere testo alla descrizione generica: se il testo esiste nella cronologia, si aprirà il motore di ricerca con le corrispondenze. Premere Freccia Giù per scorrere l'elenco, selezionare quella desiderata e premere Invio.
-• c) Selezionare tutto il testo, premere Canc e digitare almeno 3 lettere per aprire il motore di ricerca. Navigare con la Freccia Giù, selezionare l'opzione desiderata e premere Invio.
-• d) Per una nuova descrizione, digitare il testo desiderato e premere Invio. Il sistema richiederà una conferma per aggiungerla; confermare premendo Sì.
-Passo 3: Inserire l'Importo
-• Inserire l'importo e premere Invio.
-Passo 4: Selezionare il Conto Bancario
-• a) Se il conto bancario è già filtrato nelle scritture contabili, apparirà selezionato per impostazione predefinita.
-• b) Espandere l'elenco con la freccia e selezionare quello desiderato con il mouse.
-• c) Fare clic sul campo e digitare la prima lettera: ogni pressione scorrerà i conti che iniziano con quella lettera. Premere Invio quando viene selezionato quello desiderato.
-Passo 5: Finalizzare la Scrittura
-• a) Inserire una Nota, se necessario.
-• b) Premere Accetta e Nuovo per continuare a inserire scritture, oppure Accetta e Esci per terminare.</value>
+    <value>Passaggio 1: Seleziona una categoria
+• a) Se i movimenti sono già filtrati per categoria, quella categoria è preselezionata.
+• b) Apri l’elenco con la freccia e seleziona una categoria con il mouse.
+• c) Fai clic nel campo e digita la prima lettera. A ogni pressione passi alla categoria successiva che inizia con quella lettera. Premi Invio per confermare.
+Passaggio 2: Inserisci una descrizione
+• a) Lascia la descrizione predefinita della categoria e premi Invio per passare direttamente all’importo.
+• b) Aggiungi testo alla descrizione predefinita. Se il testo è nella cronologia, si apre l’elenco dei risultati. Usa Freccia giù per selezionare un risultato e premi Invio.
+• c) Seleziona tutto il testo, premi Canc e digita almeno 3 lettere. Usa Freccia giù per selezionare la descrizione nell’elenco e premi Invio.
+• d) Per aggiungere una descrizione, digitala e premi Invio. Seleziona Sì per confermare.
+Passaggio 3: Inserisci l’importo
+• Inserisci l’importo e premi Invio.
+Passaggio 4: Seleziona il conto bancario
+• a) Se i movimenti sono già filtrati per conto bancario, quel conto è preselezionato.
+• b) Apri l’elenco con la freccia e seleziona un conto con il mouse.
+• c) Fai clic nel campo e digita la prima lettera. A ogni pressione passi al conto successivo che inizia con quella lettera. Premi Invio per confermare.
+Passaggio 5: Completa il movimento
+• a) Inserisci una nota, se necessario.
+• b) Fai clic su Salva e continua per inserire un altro movimento oppure su Salva e chiudi per terminare.</value>
   </data>
   <data name="MiCuadroTextoAyuda.Text" xml:space="preserve">
     <value>Casella di testo</value>

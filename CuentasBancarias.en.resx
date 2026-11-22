@@ -121,7 +121,7 @@
     <value>(Unfiltered)</value>
   </data>
   <data name="Label1.Text" xml:space="preserve">
-    <value>Rec.:</value>
+    <value>Recs:</value>
   </data>
   <data name="GroupBox1.Text" xml:space="preserve">
     <value>Records</value>
@@ -130,13 +130,13 @@
     <value>Edit</value>
   </data>
   <data name="GroupBox3.Text" xml:space="preserve">
-    <value>Information</value>
+    <value>Reports</value>
   </data>
   <data name="BtnSalir.Text" xml:space="preserve">
-    <value>Exit</value>
+    <value>Close</value>
   </data>
   <data name="GroupBox8.Text" xml:space="preserve">
-    <value>Navigation</value>
+    <value>Navigate</value>
   </data>
   <data name="Label9.Text" xml:space="preserve">
     <value>Balance:</value>
@@ -154,33 +154,33 @@
     <value>Type:</value>
   </data>
   <data name="GroupBox4.Text" xml:space="preserve">
-    <value>Account Type</value>
+    <value>Account type</value>
   </data>
   <data name="LblCuentas.Text" xml:space="preserve">
     <value>ACCOUNTS</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Bank Accounts</value>
+    <value>Bank accounts</value>
   </data>
   <data name="ErrorAlLlenarComboTipoCuenta" xml:space="preserve">
-    <value>Error filling out the Account Type Combo</value>
+    <value>Could not load the account type list</value>
   </data>
   <data name="Cuenta Vivienda" xml:space="preserve">
-    <value>Housing Account</value>
+    <value>Home savings account</value>
   </data>
   <data name="ListadoCuentasBancariasFiltrado" xml:space="preserve">
-    <value>List of Bank Accounts. Filtered by:</value>
+    <value>Bank account list. Filtered by:</value>
   </data>
   <data name="ListadoCuentasBancarias" xml:space="preserve">
-    <value>List of Bank Accounts</value>
+    <value>Bank account list</value>
   </data>
   <data name="ToolTipTipoCuenta" xml:space="preserve">
-    <value>Select Account Type</value>
+    <value>Select the account type</value>
   </data>
   <data name="ToolTipIBAN" xml:space="preserve">
-    <value>Enter Account Number or IBAN</value>
+    <value>Enter the account number or IBAN</value>
   </data>
   <data name="ToolTipNombre" xml:space="preserve">
-    <value>Enter Account Name</value>
+    <value>Enter the account name</value>
   </data>
 </root>

@@ -118,7 +118,7 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="RadioButton5.Text" xml:space="preserve">
-    <value>Regroupé par articles cochés</value>
+    <value>Grouper par catégories sélectionnées</value>
   </data>
   <data name="RadioButton4.Text" xml:space="preserve">
     <value>Regroupé par dates</value>
@@ -127,42 +127,42 @@
     <value>Regroupé par comptes</value>
   </data>
   <data name="RadioButton2.Text" xml:space="preserve">
-    <value>Regroupés par concepts</value>
+    <value>Grouper par catégorie</value>
   </data>
   <data name="RadioButton1.Text" xml:space="preserve">
-    <value>Détaillant tous les mouvements</value>
+    <value>Détaillement de tous les mouvements</value>
   </data>
   <data name="GroupBox1.Text" xml:space="preserve">
     <value>Sélectionnez le type de rapport</value>
   </data>
   <data name="BtnAceptar.Text" xml:space="preserve">
-    <value>Accepter</value>
+    <value>OK</value>
   </data>
   <data name="BtnCancelar.Text" xml:space="preserve">
     <value>Annuler</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Type de rapport Notes comptables</value>
+    <value>Type de rapport des écritures</value>
   </data>
   <data name="ListadoCompleto" xml:space="preserve">
     <value>Liste complète.</value>
   </data>
   <data name="ListadoConceptos" xml:space="preserve">
-    <value>Liste par concepts.</value>
+    <value>Rapport par catégorie.</value>
   </data>
   <data name="ListadoCuentas" xml:space="preserve">
-    <value>Annonce par compte.</value>
+    <value>Liste par comptes.</value>
   </data>
   <data name="ListadoFechas" xml:space="preserve">
     <value>Liste par dates.</value>
   </data>
   <data name="ListadoConceptosChequeados" xml:space="preserve">
-    <value>Liste avec concepts divers vérifiés.</value>
+    <value>Rapport des catégories sélectionnées.</value>
   </data>
   <data name="ListadoFechasConceptosChequeados" xml:space="preserve">
-    <value>Listez par dates des concepts vérifiés de manière diverse.</value>
+    <value>Rapport par date pour les catégories sélectionnées.</value>
   </data>
   <data name="ListadoCuentasConceptosChequeados" xml:space="preserve">
-    <value>Liste par comptes conceptuels vérifiés diversement.</value>
+    <value>Rapport par compte pour les catégories sélectionnées.</value>
   </data>
 </root>

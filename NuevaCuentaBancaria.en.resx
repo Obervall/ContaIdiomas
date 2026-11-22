@@ -127,18 +127,18 @@
     <value>Name:</value>
   </data>
   <data name="Label2.Text" xml:space="preserve">
-    <value>Account Type:</value>
+    <value>Account type:</value>
   </data>
   <data name="GroupBox1.Text" xml:space="preserve">
-    <value>Bank Account Data: </value>
+    <value>Bank account details: </value>
   </data>
   <data name="BtnCancelar.Text" xml:space="preserve">
     <value>Cancel</value>
   </data>
   <data name="BtnAceptar.Text" xml:space="preserve">
-    <value>Accept</value>
+    <value>OK</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>New Bank Account</value>
+    <value>New bank account</value>
   </data>
 </root>

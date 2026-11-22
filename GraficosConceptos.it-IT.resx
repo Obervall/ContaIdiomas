@@ -127,13 +127,13 @@
     <value>Aree</value>
   </data>
   <data name="TsBtnAreas.ToolTipText" xml:space="preserve">
-    <value>Carte di tipo di area</value>
+    <value>Grafici ad area</value>
   </data>
   <data name="TsBtnLineas.Text" xml:space="preserve">
     <value>Linee</value>
   </data>
   <data name="TsBtnLineas.ToolTipText" xml:space="preserve">
-    <value>Grafici dei tipi di linea</value>
+    <value>Grafici a linee</value>
   </data>
   <data name="TsBtnPastel.Text" xml:space="preserve">
     <value>Torta</value>
@@ -142,19 +142,19 @@
     <value>Grafici a torta</value>
   </data>
   <data name="TSBtnImprimir.ToolTipText" xml:space="preserve">
-    <value>Stampa Gáfico</value>
+    <value>Stampa grafico</value>
   </data>
   <data name="ToolStrip1.Text" xml:space="preserve">
-    <value>Barra degli strumenti di graficazione</value>
+    <value>Barra dei grafici</value>
   </data>
   <data name="Chart1.Text" xml:space="preserve">
-    <value>Grafico 1</value>
+    <value>Chart1</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Grafica</value>
+    <value>Grafici</value>
   </data>
   <data name="TituloGrafico" xml:space="preserve">
-    <value>Grafico per Elementi Contabili</value>
+    <value>Grafico per categoria contabile</value>
   </data>
   <data name="TSBtnImprimir" xml:space="preserve">
     <value>Stampa</value>

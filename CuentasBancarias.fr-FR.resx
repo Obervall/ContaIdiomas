@@ -121,16 +121,16 @@
     <value>Enregistrements</value>
   </data>
   <data name="LblNumRegistros.Text" xml:space="preserve">
-    <value>(Non filtré)</value>
+    <value>(Sans filtre)</value>
   </data>
   <data name="Label1.Text" xml:space="preserve">
-    <value>Reg.:</value>
+    <value>Enreg. :</value>
   </data>
   <data name="GroupBox2.Text" xml:space="preserve">
     <value>Édition</value>
   </data>
   <data name="GroupBox3.Text" xml:space="preserve">
-    <value>Information</value>
+    <value>Rapports</value>
   </data>
   <data name="GroupBox4.Text" xml:space="preserve">
     <value>Type de compte</value>
@@ -139,10 +139,10 @@
     <value>Type :</value>
   </data>
   <data name="BtnSalir.Text" xml:space="preserve">
-    <value>Sortir</value>
+    <value>Fermer</value>
   </data>
   <data name="GroupBox8.Text" xml:space="preserve">
-    <value>Déplacer</value>
+    <value>Navigation</value>
   </data>
   <data name="LblCuentas.Text" xml:space="preserve">
     <value>COMPTES</value>
@@ -151,34 +151,34 @@
     <value>Totaux</value>
   </data>
   <data name="Label9.Text" xml:space="preserve">
-    <value>Solde:</value>
+    <value>Solde :</value>
   </data>
   <data name="Label8.Text" xml:space="preserve">
-    <value>Dépenses:</value>
+    <value>Dépenses :</value>
   </data>
   <data name="Label7.Text" xml:space="preserve">
-    <value>Revenu:</value>
+    <value>Revenus :</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
     <value>Comptes bancaires</value>
   </data>
   <data name="ToolTipIBAN" xml:space="preserve">
-    <value>Saisir le numéro de compte ou IBAN</value>
+    <value>Saisissez le numéro de compte ou l’IBAN</value>
   </data>
   <data name="ErrorAlLlenarComboTipoCuenta" xml:space="preserve">
-    <value>Erreur lors du remplissage de la combinaison de types de compte</value>
+    <value>Impossible de charger la liste des types de compte</value>
   </data>
   <data name="Cuenta Vivienda" xml:space="preserve">
-    <value>Compte Logement</value>
+    <value>Compte épargne logement</value>
   </data>
   <data name="ListadoCuentasBancariasFiltrado" xml:space="preserve">
-    <value>Liste des comptes bancaires. Filtré par :</value>
+    <value>Liste des comptes bancaires. Filtre :</value>
   </data>
   <data name="ListadoCuentasBancarias" xml:space="preserve">
     <value>Liste des comptes bancaires</value>
   </data>
   <data name="ToolTipTipoCuenta" xml:space="preserve">
-    <value>Sélectionner le type de compte</value>
+    <value>Sélectionnez le type de compte</value>
   </data>
   <data name="ToolTipNombre" xml:space="preserve">
     <value>Saisissez le nom du compte</value>

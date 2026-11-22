@@ -118,29 +118,29 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="$this.Text" xml:space="preserve">
-    <value>Guia Rápido de Introdução</value>
+    <value>Guia de iniciação rápida</value>
   </data>
   <data name="TextoManualCompleto" xml:space="preserve">
-    <value>Passo 1: Selecionar um Conceito
-• a) Se o conceito já estiver filtrado nos lançamentos contabilísticos, aparecerá selecionado por predefinição.
-• b) Desdobrar a lista com a seta e selecionar o desejado com o rato.
-• c) Clicar no campo e digitar a primeira letra: cada pressão irá navegar pelos conceitos que começam com essa letra. Premir Enter quando o desejado estiver selecionado.
-Passo 2: Inserir uma Descrição
-• a) Deixar a descrição por predefinição do conceito selecionado e premir Enter para passar diretamente para o Valor.
-• b) Adicionar texto à descrição genérica: se o texto existir no histórico, o campo de pesquisa abrirá com as correspondências. Premir a Seta Para Baixo para navegar na lista, selecionar a desejada e premir Enter.
-• c) Selecionar todo o texto, premir Delete e digitar no mínimo 3 letras para abrir o campo de pesquisa. Navegar com a Seta Para Baixo, selecionar a opção desejada e premir Enter.
-• d) Para uma descrição nova, digitar o texto desejado e premir Enter. O sistema solicitará confirmação para adicioná-la; confirmar premindo Sim.
-Passo 3: Inserir o Valor
-• Introduzir o valor e premir Enter.
-Passo 4: Selecionar a Conta Bancária
-• a) Se a conta bancária já estiver filtrada nos lançamentos contabilísticos, aparecerá selecionada por predefinição.
-• b) Desdobrar a lista com a seta e selecionar a desejada com o rato.
-• c) Clicar no campo e digitar a primeira letra: cada pressão irá navegar pelas contas que começam com essa letra. Premir Enter quando a desejada estiver selecionada.
-Passo 5: Finalizar o Lançamento
-• a) Digitar uma Nota, se necessário.
-• b) Premir Aceitar e Outro para continuar a inserir lançamentos, ou Aceitar e Sair para terminar.</value>
+    <value>Passo 1: Selecionar uma categoria
+• a) Se os movimentos já estiverem filtrados por categoria, essa categoria fica pré-selecionada.
+• b) Abra a lista com a seta e selecione uma categoria com o rato.
+• c) Clique no campo e escreva a primeira letra. Cada pressão passa para a categoria seguinte que começa por essa letra. Prima Enter para confirmar.
+Passo 2: Introduzir uma descrição
+• a) Mantenha a descrição predefinida da categoria e prima Enter para passar diretamente ao montante.
+• b) Acrescente texto à descrição predefinida. Se o texto constar do histórico, abre-se a lista de resultados. Use a seta para baixo para selecionar um resultado e prima Enter.
+• c) Selecione todo o texto, prima Delete e escreva pelo menos 3 letras. Use a seta para baixo para selecionar a descrição na lista e prima Enter.
+• d) Para adicionar uma descrição, escreva-a e prima Enter. Quando lhe for pedida confirmação, clique em Sim.
+Passo 3: Introduzir o montante
+• Introduza o montante e prima Enter.
+Passo 4: Selecionar a conta bancária
+• a) Se os movimentos já estiverem filtrados por conta bancária, essa conta fica pré-selecionada.
+• b) Abra a lista com a seta e selecione uma conta com o rato.
+• c) Clique no campo e escreva a primeira letra. Cada pressão passa para a conta seguinte que começa por essa letra. Prima Enter para confirmar.
+Passo 5: Concluir o movimento
+• a) Escreva uma nota, se necessário.
+• b) Clique em Guardar e avançar para introduzir outro movimento ou em Guardar e fechar para terminar.</value>
   </data>
   <data name="MiCuadroTextoAyuda.Text" xml:space="preserve">
-    <value>Caixa de Texto</value>
+    <value>Caixa de texto</value>
   </data>
 </root>

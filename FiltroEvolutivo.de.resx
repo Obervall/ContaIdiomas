@@ -118,7 +118,7 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="Label1.Text" xml:space="preserve">
-    <value>Hier kommen Monat und Tag für die jährliche Entwicklung ins Spiel</value>
+    <value>Monat und Tag für den Jahresvergleich eingeben</value>
   </data>
   <data name="Label2.Text" xml:space="preserve">
     <value>Tag</value>
@@ -127,46 +127,46 @@
     <value>Monat</value>
   </data>
   <data name="BtnAceptar.Text" xml:space="preserve">
-    <value>Akzeptieren</value>
+    <value>OK</value>
   </data>
   <data name="Label4.Text" xml:space="preserve">
-    <value>Auswählen Sie Konto oder Konzept</value>
+    <value>Konto oder Kategorie auswählen</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Evolutionärer Filter</value>
+    <value>Verlaufsfilter</value>
   </data>
   <data name="TextLabel4Cuenta" xml:space="preserve">
     <value>Konto auswählen</value>
   </data>
   <data name="TextLabel4Concepto" xml:space="preserve">
-    <value>Auswählen von Konzept</value>
+    <value>Kategorie auswählen</value>
   </data>
   <data name="TituloEvolucionSaldos" xml:space="preserve">
-    <value>ENTWICKLUNG DER BILANZEN BIS HEUTE</value>
+    <value>SALDENVERLAUF ZUM</value>
   </data>
   <data name="NoHayMovimientosEjercicoActual" xml:space="preserve">
-    <value>Achtung: Das ausgewählte Element weist im laufenden Haushaltsjahr keine Bewegungen auf</value>
+    <value>Hinweis: Für die Auswahl gibt es im aktuellen Buchungsjahr keine Buchungen</value>
   </data>
   <data name="DatosMostradosCero" xml:space="preserve">
-    <value>vor dem Stichtag. Die Daten werden auf null angezeigt, das Datum wird zur Bewertung geändert.</value>
+    <value>vor dem Stichtag. Es werden Nullwerte angezeigt. Wählen Sie ein anderes Datum.</value>
   </data>
   <data name="EvolucionSaldosPorCuenta" xml:space="preserve">
-    <value>Entwicklung der Salden nach Konten</value>
+    <value>Saldenverlauf nach Konto</value>
   </data>
   <data name="EvolucionSaldosPorConcepto" xml:space="preserve">
-    <value>Entwicklung von Bilanzen nach Konzept</value>
+    <value>Saldenverlauf nach Kategorie</value>
   </data>
   <data name="SeleccionarElemento" xml:space="preserve">
-    <value>Bitte wählen Sie einen Gegenstand aus der Liste aus.</value>
+    <value>Wählen Sie einen Eintrag aus der Liste aus.</value>
   </data>
   <data name="EvolucionSaldosPorCuentaMay" xml:space="preserve">
-    <value>ENTWICKLUNG DER SALDEN NACH KONTEN</value>
+    <value>SALDENVERLAUF NACH KONTO</value>
   </data>
   <data name="EvolucionSaldosPorConceptoMay" xml:space="preserve">
-    <value>ENTWICKLUNG VON AUSGABEN/EINNAHMEN NACH KONZEPT</value>
+    <value>AUSGABEN- / EINNAHMENVERLAUF NACH KATEGORIE</value>
   </data>
   <data name="FechaCorte" xml:space="preserve">
-    <value>Stichtagsdatum</value>
+    <value>Stichtag</value>
   </data>
   <data name="Año" xml:space="preserve">
     <value>Jahr</value>
@@ -175,7 +175,7 @@
     <value>Konto</value>
   </data>
   <data name="Concepto" xml:space="preserve">
-    <value>Konzept</value>
+    <value>Kategorie</value>
   </data>
   <data name="BtnCancelar.Text" xml:space="preserve">
     <value>Abbrechen</value>

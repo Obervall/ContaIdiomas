@@ -124,40 +124,40 @@
     <value>Records</value>
   </data>
   <data name="GroupBox3.Text" xml:space="preserve">
-    <value>Information</value>
+    <value>Reports</value>
   </data>
   <data name="BtnSalir.Text" xml:space="preserve">
-    <value>Exit</value>
+    <value>Close</value>
   </data>
   <data name="Label3.Text" xml:space="preserve">
-    <value>Concept:</value>
+    <value>Category:</value>
   </data>
   <data name="GroupBox4.Text" xml:space="preserve">
-    <value>Concepts</value>
+    <value>Categories</value>
   </data>
   <data name="GroupBox8.Text" xml:space="preserve">
-    <value>Navigation</value>
+    <value>Navigate</value>
   </data>
   <data name="GroupBox2.Text" xml:space="preserve">
     <value>Edit</value>
   </data>
   <data name="LblDesviacion.Text" xml:space="preserve">
-    <value>Annual Deviation:</value>
+    <value>Annual variance:</value>
   </data>
   <data name="LblObjetivo.Text" xml:space="preserve">
-    <value>Objective achieved!</value>
+    <value>Target met!</value>
   </data>
   <data name="EliminarPresupuestos" xml:space="preserve">
-    <value>Budgets, Deletions !!</value>
+    <value>Budgets deleted!</value>
   </data>
   <data name="EliminarPresupuestosError" xml:space="preserve">
-    <value>Error in Deleting Budgets Related to the Accounting Item</value>
+    <value>Could not delete the budgets for this category</value>
   </data>
   <data name="Label1.Text" xml:space="preserve">
-    <value>Rec.:</value>
+    <value>Recs:</value>
   </data>
   <data name="Concepto" xml:space="preserve">
-    <value>Concept</value>
+    <value>Category</value>
   </data>
   <data name="Mes" xml:space="preserve">
     <value>Month</value>
@@ -166,67 +166,67 @@
     <value>Budget</value>
   </data>
   <data name="NoLogrado" xml:space="preserve">
-    <value>Goal NOT achieved!</value>
+    <value>Target not met!</value>
   </data>
   <data name="DesviacionAhorro" xml:space="preserve">
-    <value>Deviation (Savings)</value>
+    <value>Variance (savings)</value>
   </data>
   <data name="EstrucGastos" xml:space="preserve">
-    <value>2. EXPENSE STRUCTURE</value>
+    <value>2. EXPENSE BREAKDOWN</value>
   </data>
   <data name="InformeFiltrado" xml:space="preserve">
-    <value>FILTERED BUDGET PERFORMANCE STATUS</value>
+    <value>BUDGET PERFORMANCE (FILTERED)</value>
   </data>
   <data name="InformeSinFiltrar" xml:space="preserve">
-    <value>BUDGET PERFORMANCE STATEMENT</value>
+    <value>BUDGET PERFORMANCE</value>
   </data>
   <data name="EstrucIngresos" xml:space="preserve">
-    <value>1. INCOME STRUCTURE</value>
+    <value>1. INCOME BREAKDOWN</value>
   </data>
   <data name="Desviacion" xml:space="preserve">
-    <value>Deviation</value>
+    <value>Variance</value>
   </data>
   <data name="NoHayIngresos" xml:space="preserve">
-    <value>No revenue movements were recorded</value>
+    <value>No income recorded</value>
   </data>
   <data name="TotalIngresos" xml:space="preserve">
-    <value>TOTAL REVENUE</value>
+    <value>TOTAL INCOME</value>
   </data>
   <data name="NoHayGastos" xml:space="preserve">
-    <value>No movements of expenses were recorded</value>
+    <value>No expenses recorded</value>
   </data>
   <data name="TotalGastos" xml:space="preserve">
     <value>TOTAL EXPENSES</value>
   </data>
   <data name="ResultadoNeto" xml:space="preserve">
-    <value>NET PROFIT FOR THE PERIOD (Income - Expenses)</value>
+    <value>NET RESULT FOR THE PERIOD (Income - Expenses)</value>
   </data>
   <data name="ResultadoRealNeto" xml:space="preserve">
-    <value>Net Actual Profit</value>
+    <value>Actual net result</value>
   </data>
   <data name="ResultadoPresupuestadoNeto" xml:space="preserve">
-    <value>Net Budgeted Profit</value>
+    <value>Budgeted net result</value>
   </data>
   <data name="DesviacionGlobal" xml:space="preserve">
-    <value>COMPLETE GLOBAL DEVIATION</value>
+    <value>TOTAL VARIANCE</value>
   </data>
   <data name="PreguntaEliminarPresupuesto" xml:space="preserve">
-    <value>Are you sure to remove the budget from the selected item for this exercise?</value>
+    <value>Delete the selected category’s budget for this accounting year?</value>
   </data>
   <data name="TituloEliminarPresupuesto" xml:space="preserve">
-    <value>Delete Budget</value>
+    <value>Delete budget</value>
   </data>
   <data name="PresupuestosBorradosExito" xml:space="preserve">
-    <value>Records in Budgets successfully deleted</value>
+    <value>Budget records deleted</value>
   </data>
   <data name="ErrorEliminarPresupuestos" xml:space="preserve">
-    <value>Failed to delete records in Budgets</value>
+    <value>Could not delete the budget records</value>
   </data>
   <data name="DesviacionParcial" xml:space="preserve">
-    <value>Partial Deviation up to</value>
+    <value>Variance through</value>
   </data>
   <data name="LblMontoDesviacion.Text" xml:space="preserve">
-    <value>LblAmountDeviation</value>
+    <value>LblMontoDesviacion</value>
   </data>
   <data name="Label2.Text" xml:space="preserve">
     <value>=</value>
@@ -268,9 +268,9 @@
     <value>December</value>
   </data>
   <data name="HastaElMes" xml:space="preserve">
-    <value>Until the month of</value>
+    <value>Through</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Budget Deviation</value>
+    <value>Budget variance</value>
   </data>
 </root>

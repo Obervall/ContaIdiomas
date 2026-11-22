@@ -118,16 +118,16 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="BarraDeMenu.Text" xml:space="preserve">
-    <value>Barre de menus</value>
+    <value>BarraDeMenu</value>
   </data>
   <data name="ArchivoToolStripMenuItem.Text" xml:space="preserve">
     <value>&amp;Accueil</value>
   </data>
   <data name="SalirMenu.Text" xml:space="preserve">
-    <value>Sortir</value>
+    <value>Fermer</value>
   </data>
   <data name="SalirMenu.ToolTipText" xml:space="preserve">
-    <value>Quitter l'application</value>
+    <value>Demande de sortie</value>
   </data>
   <data name="PreferenciasToolStripMenuItem.Text" xml:space="preserve">
     <value>Préférences</value>
@@ -136,49 +136,49 @@
     <value>Préférences</value>
   </data>
   <data name="CambiarEjercicioActivoToolStripMenuItem.Text" xml:space="preserve">
-    <value>Changer d'exercice actif</value>
+    <value>Changer d’exercice actif</value>
   </data>
   <data name="CambiarEjercicioActivoToolStripMenuItem.ToolTipText" xml:space="preserve">
-    <value>Changer d'exercice actif</value>
+    <value>Changer d’exercice actif</value>
   </data>
   <data name="VerToolStripMenuItem.Text" xml:space="preserve">
     <value>&amp;Affichage</value>
   </data>
   <data name="BarraDeHerramientasMenu.Text" xml:space="preserve">
-    <value>Barre d'outils</value>
+    <value>Barre d’outils</value>
   </data>
   <data name="BarraDeHerramientasMenu.ToolTipText" xml:space="preserve">
-    <value>Masquer/Voir la barre d'outils</value>
+    <value>Masquer/Afficher la barre d’outils</value>
   </data>
   <data name="BarraDeEstadoMenu.Text" xml:space="preserve">
-    <value>Barre d'état</value>
+    <value>Barre de statut</value>
   </data>
   <data name="BarraDeEstadoMenu.ToolTipText" xml:space="preserve">
-    <value>Masquer/Afficher la barre d'état</value>
+    <value>Masquer/Afficher la barre d’état</value>
   </data>
   <data name="BarraYMenuConColores.Text" xml:space="preserve">
-    <value>Bar et menu avec des couleurs</value>
+    <value>Barre et menu avec couleurs</value>
   </data>
   <data name="BarraYMenuConColores.ToolTipText" xml:space="preserve">
-    <value>Masquer/Voir les couleurs dans la barre et le menu</value>
+    <value>Masquer/Afficher les couleurs dans la barre et le menu</value>
   </data>
   <data name="LogoBuhoVisibleToolStripMenuItem.Text" xml:space="preserve">
-    <value>Logo de la chouette visible</value>
+    <value>Logo de hibou visible</value>
   </data>
   <data name="MantenimientosToolStripMenuItem.Text" xml:space="preserve">
-    <value>&amp;Maintenance</value>
+    <value>Gestion</value>
   </data>
   <data name="ConceptosContablesToolStripMenuItem.Text" xml:space="preserve">
-    <value>Notions comptables</value>
+    <value>Catégories comptables</value>
   </data>
   <data name="ConceptosContablesToolStripMenuItem.ToolTipText" xml:space="preserve">
-    <value>Ajouter, modifier, supprimer ou consulter des concepts comptables</value>
+    <value>Ajouter, modifier, supprimer ou consulter les catégories comptables</value>
   </data>
   <data name="CuentasToolStripMenuItem.Text" xml:space="preserve">
     <value>Comptes bancaires</value>
   </data>
   <data name="CuentasToolStripMenuItem.ToolTipText" xml:space="preserve">
-    <value>Ajouter, modifier, supprimer ou des comptes bancaires</value>
+    <value>Ajouter, modifier, supprimer ou consulter les comptes bancaires</value>
   </data>
   <data name="TiposDeCuentasToolStripMenuItem.Text" xml:space="preserve">
     <value>Types de comptes</value>
@@ -187,106 +187,106 @@
     <value>Écritures</value>
   </data>
   <data name="VerApuntesToolStripMenuItem.Text" xml:space="preserve">
-    <value>Voir les Éscritures</value>
+    <value>Afficher les écritures</value>
   </data>
   <data name="VerApuntesToolStripMenuItem.ToolTipText" xml:space="preserve">
-    <value>Ajouter, modifier, supprimer ou consulter des notes</value>
+    <value>Ajouter, modifier, supprimer ou consulter les écritures</value>
   </data>
   <data name="ApuntesPeriodicosToolStripMenuItem.Text" xml:space="preserve">
-    <value>Notes Habituelles</value>
+    <value>Écritures récurrentes</value>
   </data>
   <data name="ApuntesPeriodicosToolStripMenuItem.ToolTipText" xml:space="preserve">
-    <value>Ajouter, modifier, supprimer ou consulter les notes fréquemment utilisées</value>
+    <value>Ajouter, modifier, supprimer ou consulter les écritures récurrentes</value>
   </data>
   <data name="PresupuestosToolStripMenuItem.Text" xml:space="preserve">
     <value>Budgets</value>
   </data>
   <data name="IntroducirDaToolStripMenuItem.Text" xml:space="preserve">
-    <value>Saisir les données budgétaires</value>
+    <value>Saisir les budgets</value>
   </data>
   <data name="IntroducirDaToolStripMenuItem.ToolTipText" xml:space="preserve">
-    <value>Saisir les montants des budgets</value>
+    <value>Saisir les montants du budget</value>
   </data>
   <data name="VerDesviaciónPresupuestosToolStripMenuItem.Text" xml:space="preserve">
-    <value>Voir l'écart budgétaire</value>
+    <value>Afficher les écarts budgétaires</value>
   </data>
   <data name="VerDesviaciónPresupuestosToolStripMenuItem.ToolTipText" xml:space="preserve">
-    <value>Afficher le graphique budgétaire et l'écart</value>
+    <value>Afficher le graphique et les écarts budgétaires</value>
   </data>
   <data name="InformesToolStripMenuItem.Text" xml:space="preserve">
     <value>&amp;Rapports</value>
   </data>
   <data name="ListadosDeApuntesToolStripMenuItem.Text" xml:space="preserve">
-    <value>Listes de notes</value>
+    <value>Rapports d’écritures</value>
   </data>
   <data name="OrdenadoPorFechasToolStripMenuItem.Text" xml:space="preserve">
-    <value>Trié par dates</value>
+    <value>Par date</value>
   </data>
   <data name="OrdenadoPorConceptosToolStripMenuItem.Text" xml:space="preserve">
-    <value>Trié par concepts</value>
+    <value>Par catégorie</value>
   </data>
   <data name="OrdenadoporImportesToolStripMenuItem.Text" xml:space="preserve">
-    <value>Trié par montants</value>
+    <value>Par montant</value>
   </data>
   <data name="SoloIngresosOrdenadoPorFechasToolStripMenuItem.Text" xml:space="preserve">
-    <value>Revenus uniquement triés par dates</value>
+    <value>Revenus seuls – par date</value>
   </data>
   <data name="SoloIngresosOrdenadoPorConceptosToolStripMenuItem.Text" xml:space="preserve">
-    <value>Revenu uniquement trié par concepts</value>
+    <value>Revenus seuls – par catégorie</value>
   </data>
   <data name="SoloIngresosOrdenadoPorImportesToolStripMenuItem.Text" xml:space="preserve">
-    <value>Revenus uniquement triés par montants</value>
+    <value>Revenus seuls – par montant</value>
   </data>
   <data name="SoloGastosOrdenadoPorFechasToolStripMenuItem.Text" xml:space="preserve">
-    <value>Seules les dépenses triées par dates</value>
+    <value>Dépenses seules – par date</value>
   </data>
   <data name="SoloGastosOrdenadoPorConceptosToolStripMenuItem.Text" xml:space="preserve">
-    <value>Seules les dépenses triées par concepts</value>
+    <value>Dépenses seules – par catégorie</value>
   </data>
   <data name="SoloGastosOrdenadoPorImportesToolStripMenuItem.Text" xml:space="preserve">
-    <value>Uniquement les dépenses triées par montants</value>
+    <value>Dépenses seules – par montant</value>
   </data>
   <data name="ListadosDeApuntesPeriodicosToolStripMenuItem.Text" xml:space="preserve">
-    <value>Listes de notes habituelles</value>
+    <value>Rapports d’écritures récurrentes</value>
   </data>
   <data name="OrdenadoPorFechasToolStripMenuItem1.Text" xml:space="preserve">
-    <value>Trié par dates</value>
+    <value>Par date</value>
   </data>
   <data name="OrdenadoPorConceptosToolStripMenuItem1.Text" xml:space="preserve">
-    <value>Trié par concepts</value>
+    <value>Par catégorie</value>
   </data>
   <data name="OrdenadoPorImportesToolStripMenuItem2.Text" xml:space="preserve">
-    <value>Trié par montants</value>
+    <value>Par montant</value>
   </data>
   <data name="SoloIngresosOrdenadoPorFechasToolStripMenuItem1.Text" xml:space="preserve">
-    <value>Revenus uniquement triés par dates</value>
+    <value>Revenus seuls – par date</value>
   </data>
   <data name="SoloIngresosOrdenadoPorConceptosToolStripMenuItem1.Text" xml:space="preserve">
-    <value>Revenu uniquement trié par concepts</value>
+    <value>Revenus seuls – par catégorie</value>
   </data>
   <data name="SoloIngresosOrdenadoPorImportesToolStripMenuItem1.Text" xml:space="preserve">
-    <value>Revenus uniquement triés par montants</value>
+    <value>Revenus seuls – par montant</value>
   </data>
   <data name="SoloGastosOrdenadoPorFechasToolStripMenuItem1.Text" xml:space="preserve">
-    <value>Seules les dépenses triées par dates</value>
+    <value>Dépenses seules – par date</value>
   </data>
   <data name="SoloGastosOrdenadoPorConceptosToolStripMenuItem1.Text" xml:space="preserve">
-    <value>Seules les dépenses triées par concepts</value>
+    <value>Dépenses seules – par catégorie</value>
   </data>
   <data name="SoloGastosOrdenadoPorImportesToolStripMenuItem1.Text" xml:space="preserve">
-    <value>Uniquement les dépenses triées par montants</value>
+    <value>Dépenses seules – par montant</value>
   </data>
   <data name="GráficosDeIngresosPorConceptoToolStripMenuItem.Text" xml:space="preserve">
-    <value>Tableaux de revenus par concept</value>
+    <value>Graphiques des revenus par catégorie</value>
   </data>
   <data name="GráficosDeGastosPorConceptoToolStripMenuItem.Text" xml:space="preserve">
-    <value>Tableaux de dépenses par concept</value>
+    <value>Graphiques des dépenses par catégorie</value>
   </data>
   <data name="HerramientasToolStripMenuItem.Text" xml:space="preserve">
     <value>Outils</value>
   </data>
   <data name="HacerCopiaDeSeguridadToolStripMenuItem.Text" xml:space="preserve">
-    <value>Faire une sauvegarde</value>
+    <value>Sauvegarde</value>
   </data>
   <data name="HacerCopiaDeSeguridadToolStripMenuItem.ToolTipText" xml:space="preserve">
     <value>Créer une sauvegarde</value>
@@ -298,91 +298,91 @@
     <value>Restaurer la sauvegarde</value>
   </data>
   <data name="ReiniciarBaseDeDatosToolStripMenuItem.Text" xml:space="preserve">
-    <value>Redémarrer la base de données</value>
+    <value>Réinitialiser la base de données</value>
   </data>
   <data name="ReiniciarBaseDeDatosToolStripMenuItem.ToolTipText" xml:space="preserve">
-    <value>Redémarrer la base de données</value>
+    <value>Réinitialiser la base de données</value>
   </data>
   <data name="CompactarBaseDeDatosToolStripMenuItem.Text" xml:space="preserve">
-    <value>Base de données compacte</value>
+    <value>Compacter la base de données</value>
   </data>
   <data name="CompactarBaseDeDatosToolStripMenuItem.ToolTipText" xml:space="preserve">
-    <value>Base de données compacte</value>
+    <value>Compacter la base de données</value>
   </data>
   <data name="CalculadoraToolStripMenuItem.Text" xml:space="preserve">
     <value>Calculatrice</value>
   </data>
   <data name="CalculadoraToolStripMenuItem.ToolTipText" xml:space="preserve">
-    <value>Ouvrir la calculatrice</value>
+    <value>Calculatrice d’ouverture</value>
   </data>
   <data name="AyudaToolStripMenuItem.Text" xml:space="preserve">
     <value>Aide</value>
   </data>
   <data name="ArchivoDeAyudaToolStripMenuItem.Text" xml:space="preserve">
-    <value>Fichier d'aide</value>
+    <value>Archive d’aide</value>
   </data>
   <data name="ArchivoDeAyudaToolStripMenuItem.ToolTipText" xml:space="preserve">
-    <value>Contenu du fichier d'aide</value>
+    <value>Contenu du fichier d’aide</value>
   </data>
   <data name="HistorialDeVersionesToolStripMenuItem.Text" xml:space="preserve">
     <value>Historique des versions</value>
   </data>
   <data name="AcercaDeToolStripMenuItem.Text" xml:space="preserve">
-    <value>À propos ...</value>
+    <value>À propos de ...</value>
   </data>
   <data name="AcercaDeToolStripMenuItem.ToolTipText" xml:space="preserve">
-    <value>À propos de la demande</value>
+    <value>À propos de l’application</value>
   </data>
   <data name="ImportaAntiguoContahogarToolStripMenuItem.Text" xml:space="preserve">
-    <value>Importer l’ancienne base de données Contahogar</value>
+    <value>Importer l’ancienne base de données ContaHogar</value>
   </data>
   <data name="VactualVDisponible.Text" xml:space="preserve">
-    <value>Version actuelle : Version disponible</value>
+    <value>Version actuelle : version disponible</value>
   </data>
   <data name="BarraDeEstado.Text" xml:space="preserve">
-    <value>Barre d'état</value>
+    <value>BarraDeEstado</value>
   </data>
   <data name="TsLabelFormulario.Text" xml:space="preserve">
-    <value>En attendant...</value>
+    <value>En attente...</value>
   </data>
   <data name="TsLabelDia.Text" xml:space="preserve">
     <value>TsLabelDia</value>
   </data>
   <data name="TsLabelHora.Text" xml:space="preserve">
-    <value>TsLabelTime</value>
+    <value>TsLabelHora</value>
   </data>
   <data name="BarraDeHerramientas.Text" xml:space="preserve">
-    <value>Barre d'outils</value>
+    <value>BarraDeHerramientas</value>
   </data>
   <data name="BtnSalir.Text" xml:space="preserve">
-    <value>Quitter l'application</value>
+    <value>Demande de sortie</value>
   </data>
   <data name="BtnPreferencias.Text" xml:space="preserve">
     <value>Préférences</value>
   </data>
   <data name="BtnCambiarEjercicioActivo.Text" xml:space="preserve">
-    <value>Changer d'exercice actif</value>
+    <value>Changer d’exercice actif</value>
   </data>
   <data name="BtnConceptos.Text" xml:space="preserve">
-    <value>Ajouter, modifier, supprimer ou consulter des concepts comptables</value>
+    <value>Ajouter, modifier, supprimer ou consulter les catégories comptables</value>
   </data>
   <data name="BtnCuentasBancarias.Text" xml:space="preserve">
-    <value>Ajouter, modifier, supprimer ou consulter des comptes bancaires</value>
+    <value>Ajouter, modifier, supprimer ou afficher des comptes bancaires</value>
   </data>
   <data name="BtnTipoCuentas.Text" xml:space="preserve">
-    <value>Ajouter, modifier, supprimer ou interroger le type de compte bancaire</value>
+    <value>Ajouter, modifier, supprimer ou afficher le type de compte bancaire</value>
   </data>
   <data name="BtnApuntesContables.Text" xml:space="preserve">
-    <value>Ajouter, modifier, supprimer ou consulter des notes</value>
+    <value>Ajouter, modifier, supprimer ou consulter les écritures</value>
   </data>
   <data name="BtnApuntesPeriodicos.Text" xml:space="preserve">
-    <value>Ajouter, modifier, supprimer ou consulter les notes fréquemment utilisées</value>
+    <value>Ajouter, modifier, supprimer ou consulter les écritures récurrentes</value>
   </data>
   <data name="BtnPresupuestos.Text" xml:space="preserve">
-    <value>Saisir les montants des budgets</value>
+    <value>Saisir les montants du budget</value>
   </data>
   <data name="BtnDesviacionPresupuestos.Text" xml:space="preserve">
-    <value>Afficher le graphique budgétaire et l'écart</value>
+    <value>Afficher le graphique et les écarts budgétaires</value>
   </data>
   <data name="BtnCopiaSeguridad.Text" xml:space="preserve">
     <value>Créer une sauvegarde</value>
@@ -391,307 +391,306 @@
     <value>Restaurer la sauvegarde</value>
   </data>
   <data name="BtnCompactarBaseDatos.Text" xml:space="preserve">
-    <value>Base de données compacte</value>
+    <value>Compacter la base de données</value>
   </data>
   <data name="BtnIniciarBaseDatos.Text" xml:space="preserve">
-    <value>Redémarrer la base de données</value>
+    <value>Réinitialiser la base de données</value>
   </data>
   <data name="BtnCalculadora.Text" xml:space="preserve">
-    <value>Ouvrir la calculatrice</value>
+    <value>Calculatrice d’ouverture</value>
   </data>
   <data name="BtnAyuda.Text" xml:space="preserve">
-    <value>Contenu du fichier d'aide</value>
+    <value>Contenu du fichier d’aide</value>
   </data>
   <data name="BtnHistorialVersiones.Text" xml:space="preserve">
     <value>Historique des versions</value>
   </data>
   <data name="BtnAcercade.Text" xml:space="preserve">
-    <value>À propos de la demande</value>
+    <value>À propos de l’application</value>
   </data>
   <data name="BtnImportarContaHogar.Text" xml:space="preserve">
-    <value>Importer l’ancienne base de données Contahogar 2.0</value>
+    <value>Importer l’ancienne base de données ContaHogar 2.0</value>
   </data>
   <data name="LblNotificacion.Text" xml:space="preserve">
-    <value>« Logiciel en mode démo. Veuillez activer l’application pour supprimer cet avertissement. »</value>
+    <value>« Logiciel en mode démo. Veuillez activer l’application pour supprimer cet avertissement. »</value>
   </data>
   <data name="ButtonActualizar.Text" xml:space="preserve">
-    <value>Mettre à jour le bouton Excel</value>
+    <value>Mettre à jour Excel</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
     <value>ContaHogar 3.0</value>
   </data>
   <data name="IntroducirApuntesToolStripMenuItem.Text" xml:space="preserve">
-    <value>Saisir des notes</value>
+    <value>Saisir des écritures</value>
   </data>
   <data name="IntroducirApuntesToolStripMenuItem.ToolTipText" xml:space="preserve">
-    <value>Saisir plusieurs notes comptables à la suite</value>
+    <value>Saisir plusieurs écritures à la suite</value>
   </data>
   <data name="IntroducirTraspasosToolStripMenuItem.Text" xml:space="preserve">
-    <value>Saisir les transferts</value>
+    <value>Saisir des virements internes</value>
   </data>
   <data name="IntroducirTraspasosToolStripMenuItem.ToolTipText" xml:space="preserve">
-    <value>Saisir les virements entre comptes</value>
+    <value>Saisir des virements entre comptes</value>
   </data>
   <data name="AportaciónBizumToolStripMenuItem.Text" xml:space="preserve">
-    <value>Don/Contribution</value>
+    <value>Donation/Contribution</value>
   </data>
   <data name="BtnIntroducirApuntes.Text" xml:space="preserve">
-    <value>Saisir plusieurs notes comptables à la suite</value>
+    <value>Saisir plusieurs écritures à la suite</value>
   </data>
   <data name="BtnTraspasoCuentas.Text" xml:space="preserve">
-    <value>Saisir les virements entre comptes</value>
+    <value>Saisir des virements entre comptes</value>
   </data>
   <data name="LblDonacion.Text" xml:space="preserve">
-    <value>Cette application est gratuite, mais afin de vous atteindre tous, j'ai quelques dépenses de certification du code, j'apprécie un don. Cliquez sur le bouton, merci</value>
+    <value>Cette application est gratuite, mais pour vous atteindre tous, j’ai quelques frais de certification de code, j’apprécie un don. Cliquez sur le bouton, merci</value>
   </data>
   <data name="LblAvisoActivacion" xml:space="preserve">
-    <value>"Logiciel en mode démo. Veuillez activer le logiciel pour supprimer cet avertissement."</value>
+    <value>« Logiciel en mode démo. Veuillez activer le logiciel pour supprimer cet avertissement. »</value>
   </data>
   <data name="TraspasoCuentas" xml:space="preserve">
-    <value>Transfert entre comptes</value>
+    <value>Virement entre comptes</value>
   </data>
   <data name="MsgEspera" xml:space="preserve">
-    <value>En attendant...</value>
+    <value>En attente ...</value>
   </data>
   <data name="PreguntaBackup" xml:space="preserve">
-    <value>Êtes-vous sûr de RESTAURER la base de données ?</value>
+    <value>Voulez-vous vraiment restaurer la base de données ?</value>
   </data>
   <data name="RestaurarBD" xml:space="preserve">
     <value>Restaurer la base de données</value>
   </data>
   <data name="RestaurarOk" xml:space="preserve">
-    <value>Restauration réussie</value>
+    <value>Restauration achevée avec succès</value>
   </data>
   <data name="Restaurar" xml:space="preserve">
-    <value>RESTAURATION</value>
+    <value>RESTAURER</value>
   </data>
   <data name="CompactacionOk" xml:space="preserve">
-    <value>Compaction réalisée avec succès</value>
+    <value>Compaction accomplie avec succès</value>
   </data>
   <data name="Compactar" xml:space="preserve">
     <value>COMPACT</value>
   </data>
   <data name="CompactarError" xml:space="preserve">
-    <value>Erreur de compression de la base de données</value>
+    <value>Erreur lors du compression de la base de données</value>
   </data>
   <data name="MsgVaciarBD" xml:space="preserve">
-    <value>Êtes-vous sûr de VIDER et COMMENCER la base de données des NOTES - NOTES PÉRIODIQUES et BUDGETS pour l’exercice fiscal</value>
+    <value>Voulez-vous vraiment supprimer toutes les écritures, écritures récurrentes et budgets de l’exercice</value>
   </data>
   <data name="MsgVaciarBD2" xml:space="preserve">
-    <value>Je conseille de faire une sauvegarde</value>
+    <value>Je recommande de faire une sauvegarde</value>
   </data>
   <data name="MsgVaciarBD4" xml:space="preserve">
-    <value>Le vidage de la base de données va commencer</value>
+    <value>Le vidage de la base de données va démarrer</value>
   </data>
   <data name="MsgVaciarBD3" xml:space="preserve">
     <value>Base de données EMPTY</value>
   </data>
   <data name="MsgNoVaciarBD" xml:space="preserve">
-    <value>Les ÉLÉMENTS et les COMPTES COMPTABLES ne sont pas supprimés</value>
+    <value>Les catégories comptables et les comptes ne seront pas supprimés</value>
   </data>
   <data name="ApuntesContablesVaciado" xml:space="preserve">
-    <value>Notes comptables, vidage !</value>
+    <value>Écritures comptables supprimées !</value>
   </data>
   <data name="ApuntesPeriodicosVaciado" xml:space="preserve">
-    <value>Notes périodiques, vide !</value>
+    <value>Écritures récurrentes supprimées !</value>
   </data>
   <data name="PresupuestosVaciado" xml:space="preserve">
-    <value>Budgets, vidange !</value>
+    <value>Budgets supprimés !</value>
   </data>
   <data name="ListadoApuntesOrdenadoFechas" xml:space="preserve">
-    <value>Liste des notes triées par date</value>
+    <value>Écritures par date</value>
   </data>
   <data name="ListadoApuntesOrdenadoConceptos" xml:space="preserve">
-    <value>Liste des notes triées par concepts</value>
+    <value>Écritures par catégorie</value>
   </data>
   <data name="ListadoApuntesOrdenadoImportes" xml:space="preserve">
-    <value>Liste des billets triés par montants</value>
+    <value>Écritures par montant</value>
   </data>
   <data name="ListadoApuntesSoloIngresosFechas" xml:space="preserve">
-    <value>Liste des entrées uniquement Revenus ordonnés par dates</value>
+    <value>Écritures par date – Revenus seuls</value>
   </data>
   <data name="ListadoApuntesSoloIngresosConceptos" xml:space="preserve">
-    <value>Liste des entrées uniquement Revenus ordonnés par concepts</value>
+    <value>Écritures par catégorie – Revenus seuls</value>
   </data>
   <data name="ListadoApuntesSoloIngresosImportes" xml:space="preserve">
-    <value>Liste des entrées uniquement Revenus ordonnés par montants</value>
+    <value>Écritures par montant – Revenus seuls</value>
   </data>
   <data name="ListadoApuntesSoloGastosFechas" xml:space="preserve">
-    <value>Liste des dépenses uniquement des articles triées par dates</value>
+    <value>Écritures par date – Dépenses seules</value>
   </data>
   <data name="ListadoApuntesSoloGastosConceptos" xml:space="preserve">
-    <value>Liste des dépenses uniquement des articles ordonnées par concepts</value>
+    <value>Écritures par catégorie – Dépenses seules</value>
   </data>
   <data name="ListadoApuntesSoloGastosImportes" xml:space="preserve">
-    <value>Liste des articles uniquement Dépenses triées par montants</value>
+    <value>Écritures par montant – Dépenses seules</value>
   </data>
   <data name="ListadoPeriodicosFechas" xml:space="preserve">
-    <value>Liste des périodiques triés par date</value>
+    <value>Écritures récurrentes par date</value>
   </data>
   <data name="ListadoPeriodicosConceptos" xml:space="preserve">
-    <value>Liste des notes périodiques ordonnées par concepts</value>
+    <value>Écritures récurrentes par catégorie</value>
   </data>
   <data name="ListadoPeriodicosImportes" xml:space="preserve">
-    <value>Liste des notes périodiques triées par montants</value>
+    <value>Écritures récurrentes par montant</value>
   </data>
   <data name="ListadoPeriodicosSoloIngresosFechas" xml:space="preserve">
-    <value>Liste des entrées périodiques Revenus uniquement triés par dates</value>
+    <value>Écritures récurrentes par date – Revenus seuls</value>
   </data>
   <data name="ListadoPeriodicosSoloIngresosConceptos" xml:space="preserve">
-    <value>Liste des notes périodiques uniquement Revenus ordonnés par concepts</value>
+    <value>Écritures récurrentes par catégorie – Revenus seuls</value>
   </data>
   <data name="ListadoPeriodicosSoloIngresosImportes" xml:space="preserve">
-    <value>Liste des billets périodiques uniquement Revenu trié par montants</value>
+    <value>Écritures récurrentes par montant – Revenus seuls</value>
   </data>
   <data name="ListadoPeriodicosSoloGastosFechas" xml:space="preserve">
-    <value>Liste des éléments périodiques uniquement Dépenses triées par dates</value>
+    <value>Écritures récurrentes par date – Dépenses seules</value>
   </data>
   <data name="ListadoPeriodicosSoloGastosConceptos" xml:space="preserve">
-    <value>Liste des dépenses périodiques uniquement ordonnées par concepts</value>
+    <value>Écritures récurrentes par catégorie – Dépenses seules</value>
   </data>
   <data name="ListadoPeriodicosSoloGastosImportes" xml:space="preserve">
-    <value>Liste des éléments périodiques uniquement Dépenses triées par montants</value>
+    <value>Écritures récurrentes par montant – Dépenses seules</value>
   </data>
   <data name="ImportandoApuntes" xml:space="preserve">
-    <value>Importation depuis Contahogar des NOTES, Attends quelques secondes</value>
+    <value>Écritures : Importation depuis ContaHogar en cours. Veuillez patienter</value>
   </data>
   <data name="RealizarCopiaSeguridad" xml:space="preserve">
-    <value>Tu veux reculer ?
-de la base de données avant d’importer les notes ?</value>
+    <value>Sauvegarder la base de données
+avant d’importer les écritures ?</value>
   </data>
   <data name="RecomiendaCopiaSeguridad" xml:space="preserve">
-    <value>Tu veux continuer sans reculer ?
-Il est recommandé de le faire pour éviter la perte de données. Cette action ne peut être annulée</value>
+    <value>Voulez-vous continuer sans faire de sauvegarde ?
+Il est recommandé de l’effectuer afin d’éviter la perte de données. Cette action ne peut pas être annulée</value>
   </data>
   <data name="Advertencia" xml:space="preserve">
     <value>Avertissement</value>
   </data>
   <data name="TransferenciaApuntes" xml:space="preserve">
-    <value>Transfert achevé NOTES</value>
+    <value>Écritures : Transfert terminé</value>
   </data>
   <data name="RegistrosCopiados" xml:space="preserve">
     <value>Enregistrements copiés</value>
   </data>
   <data name="ErrorTransferenciaApuntes" xml:space="preserve">
-    <value>Erreur lors du transfert NOTES</value>
+    <value>Écritures : Échec du transfert</value>
   </data>
   <data name="ImportandoApuntesPeriodicos" xml:space="preserve">
-    <value>Important depuis Contahogar, les NOTES PÉRIODIQUES, Attendez quelques secondes</value>
+    <value>Écritures récurrentes : Importation depuis ContaHogar en cours. Veuillez patienter</value>
   </data>
   <data name="TransferenciaApuntesPeriodicos" xml:space="preserve">
-    <value>Transfert terminé NOTES PÉRIODIQUES</value>
+    <value>Écritures récurrentes : Transfert terminé</value>
   </data>
   <data name="ErrorTransferenciaApuntesPeriodicos" xml:space="preserve">
-    <value>Erreur lors du transfert NOTES PÉRIODIQUES</value>
+    <value>Écritures récurrentes : Échec du transfert</value>
   </data>
   <data name="ImportandoEjercicios" xml:space="preserve">
-    <value>Importation de Contahogar des EXERCICES, Attends quelques secondes...</value>
+    <value>Exercices : Importation depuis ContaHogar en cours. Veuillez patienter...</value>
   </data>
   <data name="TransferenciaEjercicios" xml:space="preserve">
-    <value>Transfert EXERCICES achevés</value>
+    <value>Exercices : Transfert terminé</value>
   </data>
   <data name="RegistrosOmitidos" xml:space="preserve">
-    <value>Disques sautés</value>
+    <value>Enregistrements omis.</value>
   </data>
   <data name="ErrorTransferenciaEjercicios" xml:space="preserve">
-    <value>Erreur lors des EXERCICES de transfert</value>
+    <value>Exercices : Échec du transfert</value>
   </data>
   <data name="ImportandoConceptos" xml:space="preserve">
-    <value>Important depuis Contahogar, les CONCEPTS, Attendez quelques secondes...</value>
+    <value>Catégories : Importation depuis ContaHogar en cours. Veuillez patienter...</value>
   </data>
   <data name="TransferenciaConceptos" xml:space="preserve">
-    <value>Transfert achevé CONCEPTS</value>
+    <value>Catégories : Transfert terminé</value>
   </data>
   <data name="ErrorTransferenciaConceptos" xml:space="preserve">
-    <value>Erreur lors du transfert CONCEPTS</value>
+    <value>Catégories : Échec du transfert</value>
   </data>
   <data name="ImportandoCuentas" xml:space="preserve">
-    <value>Importation depuis Contahogar, les COMPTES, Attendez quelques secondes...</value>
+    <value>Comptes : Importation depuis ContaHogar en cours. Veuillez patienter...</value>
   </data>
   <data name="TransferenciaCuentas" xml:space="preserve">
-    <value>Transfert de COMPTES complétés</value>
+    <value>Comptes : Transfert terminé</value>
   </data>
   <data name="ErrorTransferenciaCuentas" xml:space="preserve">
-    <value>Erreur lors du transfert du COMPTE</value>
+    <value>Comptes : Échec du transfert</value>
   </data>
   <data name="ImportandoPresupuestos" xml:space="preserve">
-    <value>Important depuis Contahogar, les BUDGETS, Attendez quelques secondes...</value>
+    <value>Budgets : Importation depuis ContaHogar en cours. Veuillez patienter...</value>
   </data>
   <data name="TransferenciaPresupuestos" xml:space="preserve">
-    <value>Transfert accompli QUOTES</value>
+    <value>Budgets : Transfert terminé</value>
   </data>
   <data name="ErrorTransferenciaPresupuestos" xml:space="preserve">
-    <value>Erreur lors du transfert QUOTES</value>
+    <value>Budgets : Échec du transfert</value>
   </data>
   <data name="BackupOk" xml:space="preserve">
-    <value>Sauvegarde réussie</value>
+    <value>Sauvegarde réalisée avec succès</value>
   </data>
   <data name="ImportarContahogar" xml:space="preserve">
-    <value>CONTACT D’IMPORTATION</value>
+    <value>IMPORT CONTAHOGAR</value>
   </data>
   <data name="ExisteCHDB2" xml:space="preserve">
-    <value>Le fichier CHDB2.mdb existe déjà dans C :\HomeAccount3.0
-L’importation sera effectuée</value>
+    <value>Le fichier CHDB2.mdb existe déjà dans C :\ContaHogar3.0
+L’importation va se poursuivre</value>
   </data>
   <data name="YaExisteRuta" xml:space="preserve">
-    <value>La Route C existe déjà :\ContaHogar3.0
-Copiez le fichier CHDB2.mdb de l’ancien Contahogar dans le dossier C :\ContaHogar3.0
-pour pouvoir effectuer le processus d’importation</value>
+    <value>La route C :\ContaHogar3.0 existe déjà
+Copiez le fichier CHDB2.mdb de l’ancien ContaHogar vers le dossier C :\ContaHogar3.0
+pour effectuer le processus d’importation</value>
   </data>
   <data name="RutaCreada" xml:space="preserve">
-    <value>Chemin C :\HomeAccount3.0, Créé.
-Copiez le fichier CHDB2.mdb de l’ancien Contahogar dans le dossier C :\ContaHogar3.0
-pour pouvoir effectuer le processus d’importation</value>
+    <value>Chemin C :\ContaHogar3.0, créé.
+Copiez le fichier CHDB2.mdb de l’ancien ContaHogar vers le dossier C :\ContaHogar3.0
+pour effectuer le processus d’importation</value>
   </data>
   <data name="MsgExisteClonMigracion" xml:space="preserve">
-    <value>La base de données sélectionnée possède déjà la structure relationnelle du New Age. Procédure annulée pour des raisons de sécurité</value>
+    <value>Cette base utilise déjà la nouvelle structure relationnelle. L’importation a été annulée pour protéger vos données.</value>
   </data>
   <data name="ImportaciónRelacionalCompletada" xml:space="preserve">
-    <value>Importation relationnelle réalisée avec un succès absolu ! Les maîtres des concepts, des récits et votre journal historique de notes ont été intégrés au New Age</value>
+    <value>Importation terminée ! Les catégories, les comptes et l’historique des écritures figurent dans la nouvelle base.</value>
   </data>
   <data name="ActualizacionCompletada" xml:space="preserve">
     <value>Mise à jour terminée</value>
   </data>
   <data name="MsgImportarAyuda" xml:space="preserve">
-    <value>Instructions : Copiez le dossier de votre ancien CHDB2.mdb Contahogar, qui 
-doit être dans C :\Program Files (x86)\HomeAccount\ vers le
-C :\HomeAccount3.0, qui a été créé, si ce n’était pas le cas, lorsque vous avez accepté cette importation</value>
+    <value>Copiez le fichier CHDB2.mdb de votre ancienne installation de ContaHogar, dans C:\Program Files (x86)\ContaHogar\, vers
+C:\ContaHogar3.0. Le dossier de destination a été créé lors de la confirmation de l’import, s’il n’existait pas déjà.</value>
   </data>
   <data name="DeseaContinuar" xml:space="preserve">
-    <value>Tu veux continuer ?</value>
+    <value>Veux-tu continuer ?</value>
   </data>
   <data name="NoExisteCHDB2" xml:space="preserve">
-    <value>Le fichier CHDB2.mdb n’existe PAS dans C :\HomeAccount3.0</value>
+    <value>CHDB2.mdb est introuvable dans C:\ContaHogar3.0</value>
   </data>
   <data name="MsgImportarCopiaPreventiva" xml:space="preserve">
-    <value>Sauvegarde préemptive générée avec succès dans</value>
+    <value>Sauvegarde préventive générée avec succès dans</value>
   </data>
   <data name="MsgImportar1" xml:space="preserve">
-    <value>Cette fonction a été conçue pour ajouter les notes de l’ancienne base de données ContaHogar à la nouvelle base de données ContaHogar 3.0,
- Le fichier CHBD2.mdb sera sauvegardé et recherché sur votre ordinateur, s’il n’est pas dans votre dossier habituel, sélectionnez son emplacement correct. Tu veux continuer ?</value>
+    <value>Cette fonction importe les écritures de l’ancienne base de ContaHogar dans ContaHogar 3.0.
+ Après la sauvegarde, l’application recherche CHBD2.mdb. Si le fichier n’est pas à son emplacement habituel, sélectionnez le bon dossier. Continuer ?</value>
   </data>
   <data name="ErrorCriticoPuenteRescate" xml:space="preserve">
-    <value>Erreur critique initialisant le stockage de données ponté de sauvetage</value>
+    <value>Erreur critique lors de l’initialisation du magasin de données avec le pont de sauvetage</value>
   </data>
   <data name="ErrorCriticoRestauracion" xml:space="preserve">
     <value>Erreur critique lors de la restauration de la base de données</value>
   </data>
   <data name="PeriodoVencido" xml:space="preserve">
-    <value>La période d’essai de 30 jours est terminée.
-Achetez la licence Premium à
-Microsoft Store, à suivre.</value>
+    <value>Votre période d’essai de 30 jours est terminée.
+Pour continuer, achetez la licence Premium
+dans le Microsoft Store.</value>
   </data>
   <data name="MnuEvolucionCuentas.Text" xml:space="preserve">
-    <value>Évolution des soldes de comptes à une date donnée</value>
+    <value>Évolution des soldes par compte à une date donnée</value>
   </data>
   <data name="MnuEvolucionConceptos.Text" xml:space="preserve">
-    <value>Évolution des dépenses/revenus par concept jusqu’à une date donnée</value>
+    <value>Évolution des dépenses et revenus par catégorie à une date donnée</value>
   </data>
   <data name="MsgSoftonic" xml:space="preserve">
-    <value>Merci d’avoir essayé notre logiciel ! 
-Il s’agit d’une version d’essai limitée à 25 notes. 
-Si vous devez faire plus d’inscriptions, vous pouvez sauter le pas
-à la version premium à tout moment.</value>
+    <value>Merci d’avoir essayé notre logiciel !
+La version d’essai est limitée à 25 écritures.
+Pour en saisir davantage, vous pouvez passer
+à la version Premium à tout moment.</value>
   </data>
   <data name="BtnStore.Text" xml:space="preserve">
     <value>Premium Version</value>
@@ -700,15 +699,15 @@ Si vous devez faire plus d’inscriptions, vous pouvez sauter le pas
     <value>Historique des versions</value>
   </data>
   <data name="ValorarToolStripMenuItem.Text" xml:space="preserve">
-    <value>Critique de ContaHogar 3.0 Premium</value>
+    <value>Attribuer des étoiles à ContaHogar 3.0 Premium</value>
   </data>
   <data name="ValorarToolStripMenuItem.ToolTipText" xml:space="preserve">
-    <value>Critique de ContaHogar 3.0 Premium</value>
+    <value>Attribuer des étoiles à ContaHogar 3.0 Premium</value>
   </data>
   <data name="ImportaAntiguoContahogarToolStripMenuItem.ToolTipText" xml:space="preserve">
-    <value>Importer l’ancienne base de données Contahogar</value>
+    <value>Importer l’ancienne base de données ContaHogar</value>
   </data>
   <data name="BtnEstrella.ToolTipText" xml:space="preserve">
-    <value>Tarif avec ContaHogar 3.0 Premium Stars</value>
+    <value>Attribuer des étoiles à ContaHogar 3.0 Premium</value>
   </data>
 </root>

@@ -121,15 +121,15 @@
     <value>Data da:</value>
   </data>
   <data name="Label2.Text" xml:space="preserve">
-    <value>Data a:</value>
+    <value>Data fino a:</value>
   </data>
   <data name="BtnAceptar.Text" xml:space="preserve">
-    <value>Accetta</value>
+    <value>OK</value>
   </data>
   <data name="BtnCancelar.Text" xml:space="preserve">
-    <value>Cancella</value>
+    <value>Annulla</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Date selezionate</value>
+    <value>Seleziona Date</value>
   </data>
 </root>

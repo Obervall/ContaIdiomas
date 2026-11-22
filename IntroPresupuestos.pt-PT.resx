@@ -121,28 +121,28 @@
     <value>Descrição:</value>
   </data>
   <data name="Label2.Text" xml:space="preserve">
-    <value>Conceito:</value>
+    <value>Categoria:</value>
   </data>
   <data name="GroupBox1.Text" xml:space="preserve">
-    <value>Conceitos Contábeis: </value>
+    <value>Categorias contabilísticas: </value>
   </data>
   <data name="BtnCancelar.Text" xml:space="preserve">
     <value>Cancelar</value>
   </data>
   <data name="BtnAceptar.Text" xml:space="preserve">
-    <value>Salvar e sair</value>
+    <value>Guardar e fechar</value>
   </data>
   <data name="GBoxDistribucion.Text" xml:space="preserve">
-    <value>Distribuição Orçamentária: </value>
+    <value>Distribuição do orçamento: </value>
   </data>
   <data name="RdbMensual.Text" xml:space="preserve">
-    <value>Distribua valores diferentes em cada mês.</value>
+    <value>Definir um montante diferente para cada mês.</value>
   </data>
   <data name="RdbAnual.Text" xml:space="preserve">
-    <value>Distribua o valor anual em partes iguais em cada mês.</value>
+    <value>Distribuir o montante anual em partes iguais por todos os meses.</value>
   </data>
   <data name="GBoxAnual.Text" xml:space="preserve">
-    <value>Distribuição Anual:</value>
+    <value>Distribuição anual:</value>
   </data>
   <data name="Label16.Text" xml:space="preserve">
     <value>€</value>
@@ -160,13 +160,13 @@
     <value>Fevereiro:</value>
   </data>
   <data name="Label5.Text" xml:space="preserve">
-    <value>Marchar:</value>
+    <value>Março:</value>
   </data>
   <data name="Label6.Text" xml:space="preserve">
     <value>Abril:</value>
   </data>
   <data name="Label7.Text" xml:space="preserve">
-    <value>Poderia:</value>
+    <value>Maio:</value>
   </data>
   <data name="Label8.Text" xml:space="preserve">
     <value>Junho:</value>
@@ -226,7 +226,7 @@
     <value>0,00</value>
   </data>
   <data name="GBoxMensual.Text" xml:space="preserve">
-    <value>Distribuição Mensal:</value>
+    <value>Distribuição mensal:</value>
   </data>
   <data name="Label28.Text" xml:space="preserve">
     <value>€</value>
@@ -265,31 +265,31 @@
     <value>€</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Introdução ao Orçamento por Conceitos Contábeis</value>
+    <value>Definir orçamentos por categoria</value>
   </data>
   <data name="AñadeEditaBorraCC" xml:space="preserve">
-    <value>Adicionar, Editar, Excluir ou Consultar Conceitos de Contabilidade</value>
+    <value>Adicionar, editar, eliminar ou consultar categorias contabilísticas</value>
   </data>
   <data name="RadioAnual" xml:space="preserve">
-    <value>Com essa seleção, insira uma quantidade 
-na caixa do Total Anual e será distribuído igualmente entre todos os meses</value>
+    <value>Introduza um montante em Total anual.
+Será distribuído em partes iguais por todos os meses.</value>
   </data>
   <data name="RadioMensual" xml:space="preserve">
-    <value>Com essa seleção, insira um valor nas caixas para cada mês</value>
+    <value>Introduza um montante no campo de cada mês</value>
   </data>
   <data name="SeleccionarConcepto" xml:space="preserve">
-    <value>Selecione o item de Contabilidade para definir o Orçamento</value>
+    <value>Selecione a categoria do orçamento</value>
   </data>
   <data name="TotalAnual" xml:space="preserve">
-    <value>Apresente o Total Anual Orçamentado, que será distribuído mensalmente</value>
+    <value>Introduza o orçamento anual a distribuir pelos meses</value>
   </data>
   <data name="SelecionarCC" xml:space="preserve">
-    <value>Por favor, selecione um item contábil</value>
+    <value>Selecione uma categoria contabilística</value>
   </data>
   <data name="TxtMensual" xml:space="preserve">
-    <value>Insira o Valor Orçado para este mês</value>
+    <value>Introduza o montante orçamentado para este mês</value>
   </data>
   <data name="PresupuestoGuardado" xml:space="preserve">
-    <value>Orçamentos</value>
+    <value>Orçamento guardado</value>
   </data>
 </root>

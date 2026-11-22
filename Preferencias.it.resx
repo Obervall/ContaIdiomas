@@ -121,31 +121,31 @@
     <value>Schermo intero</value>
   </data>
   <data name="ChbPantallaCierre.Text" xml:space="preserve">
-    <value>Visualizzazione secondo l'ultima chiusura</value>
+    <value>Ripristina l’ultima dimensione</value>
   </data>
   <data name="GBoxPantalla.Text" xml:space="preserve">
-    <value>Schermata Home Home:</value>
+    <value>Finestra principale all’avvio:</value>
   </data>
   <data name="BtnSalir.Text" xml:space="preserve">
-    <value>Salva / Esci</value>
+    <value>Salva e chiudi</value>
   </data>
   <data name="CheckBox3.Text" xml:space="preserve">
-    <value>Direct alla stampante predefinita</value>
+    <value>Usa stampante predefinita</value>
   </data>
   <data name="CheckBox2.Text" xml:space="preserve">
-    <value>Scegli la stampante</value>
+    <value>Scegli stampante</value>
   </data>
   <data name="CheckBox1.Text" xml:space="preserve">
     <value>Anteprima prima della stampa</value>
   </data>
   <data name="GroupBox1.Text" xml:space="preserve">
-    <value>Resoconti stampati:</value>
+    <value>Stampa report:</value>
   </data>
   <data name="TxtBaseDatos.Text" xml:space="preserve">
     <value>C:\</value>
   </data>
   <data name="GroupBox2.Text" xml:space="preserve">
-    <value>Posizione nel database:</value>
+    <value>Percorso database:</value>
   </data>
   <data name="Label1.Text" xml:space="preserve">
     <value>Valuta:</value>
@@ -157,7 +157,7 @@
     <value>Lingua:</value>
   </data>
   <data name="GroupBox3.Text" xml:space="preserve">
-    <value>Esportazione di percorsi Excel:</value>
+    <value>Cartella di esportazione Excel:</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
     <value>Preferenze</value>
@@ -205,42 +205,42 @@
     <value>Crea utente</value>
   </data>
   <data name="IntroduceNombreUsuario" xml:space="preserve">
-    <value>Inserisci il nome del nuovo utente o azienda
-(es: Maria o Azienda2)</value>
+    <value>Inserisci il nome del nuovo utente o dell’azienda
+(es. María o Azienda2)</value>
   </data>
   <data name="NuevoUsuario" xml:space="preserve">
     <value>Nuovo utente</value>
   </data>
   <data name="YaExisteArchivoMismoNombre" xml:space="preserve">
-    <value>Un file di database con questo nome esiste già</value>
+    <value>Esiste già un file di database con il nome</value>
   </data>
   <data name="BtnCambiarEmpresa.Text" xml:space="preserve">
     <value>Cambia utente</value>
   </data>
   <data name="PreguntaTraspasoEmpresa" xml:space="preserve">
-    <value>Il nuovo database sarà creato vuoto. 
+    <value>Il nuovo database verrà creato vuoto.
  
-Vuoi trasferire e mantenere i concetti e i conti bancari dell'attuale: {0} il nuovo utente {1}?</value>
+Vuoi copiare le categorie e i conti bancari da {0} al nuovo utente {1}?</value>
   </data>
   <data name="TraspasoDatosDinamico" xml:space="preserve">
-    <value>Trasferimento Dinamico dei Dati</value>
+    <value>Trasferimento dinamico dei dati</value>
   </data>
   <data name="ExitoRotundo" xml:space="preserve">
-    <value>Utente {0} creato e registrato con successo! 
+    <value>L’utente {0} è stato creato e registrato.
 
-L'app si riavvierà immediatamente per caricare il nuovo profilo.</value>
+L’applicazione verrà riavviata subito per caricare il nuovo profilo.</value>
   </data>
   <data name="ErrorGenerarUsuario" xml:space="preserve">
-    <value>Generatore di errori per nuovi utenti contabili</value>
+    <value>Impossibile creare il nuovo utente contabile</value>
   </data>
   <data name="ErrorCambioUsuario" xml:space="preserve">
-    <value>Errore quando si cambia azienda durante il caldo</value>
+    <value>Impossibile cambiare azienda senza riavviare</value>
   </data>
   <data name="ExitoCambioUsuario" xml:space="preserve">
-    <value>Collegato con successo all'azienda: {0}. 
-I dati sono stati aggiornati sullo schermo.</value>
+    <value>Connessione all’azienda {0} riuscita.
+I dati visualizzati sono stati aggiornati.</value>
   </data>
   <data name="CambioUsuario" xml:space="preserve">
-    <value>Modifica utente</value>
+    <value>Cambio utente</value>
   </data>
 </root>

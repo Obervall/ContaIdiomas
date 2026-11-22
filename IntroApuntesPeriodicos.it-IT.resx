@@ -118,19 +118,19 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="CmbPeriocidad.Items" xml:space="preserve">
-    <value>Quotidiano</value>
+    <value>Giornaliera</value>
   </data>
   <data name="CmbPeriocidad.Items1" xml:space="preserve">
     <value>Settimanale</value>
   </data>
   <data name="CmbPeriocidad.Items2" xml:space="preserve">
-    <value>Ogni due settimane</value>
+    <value>Ogni 15 giorni</value>
   </data>
   <data name="CmbPeriocidad.Items3" xml:space="preserve">
-    <value>Mensilio</value>
+    <value>Mensile</value>
   </data>
   <data name="CmbPeriocidad.Items4" xml:space="preserve">
-    <value>Semestrale</value>
+    <value>Bimestrale</value>
   </data>
   <data name="CmbPeriocidad.Items5" xml:space="preserve">
     <value>Trimestrale</value>
@@ -145,7 +145,7 @@
     <value>Periodicità:</value>
   </data>
   <data name="LblNumeroPagosCobros.Text" xml:space="preserve">
-    <value>N. di pagamenti:</value>
+    <value>N. pagamenti:</value>
   </data>
   <data name="Label7.Text" xml:space="preserve">
     <value>€</value>
@@ -154,7 +154,7 @@
     <value>Nota:</value>
   </data>
   <data name="Label5.Text" xml:space="preserve">
-    <value>Conteggio:</value>
+    <value>Conto:</value>
   </data>
   <data name="Label4.Text" xml:space="preserve">
     <value>Importo:</value>
@@ -163,42 +163,42 @@
     <value>Descrizione:</value>
   </data>
   <data name="Label2.Text" xml:space="preserve">
-    <value>Concetto:</value>
+    <value>Categoria:</value>
   </data>
   <data name="LblFechaPagoCobro.Text" xml:space="preserve">
-    <value>Primo pagamento:</value>
+    <value>1° pagamento:</value>
   </data>
   <data name="GroupBox1.Text" xml:space="preserve">
-    <value>Dati dalla voce periodica: </value>
+    <value>Dati del movimento ricorrente: </value>
   </data>
   <data name="BtnCancelar.Text" xml:space="preserve">
-    <value>Cancella</value>
+    <value>Annulla</value>
   </data>
   <data name="BtnAceptarSalir.Text" xml:space="preserve">
-    <value>Accetta</value>
+    <value>OK</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Introduzione delle Note periodiche</value>
+    <value>Inserisci movimenti ricorrenti</value>
   </data>
   <data name="ErrorGrabarApuntePeriodico" xml:space="preserve">
-    <value>Errore nel salvataggio della voce periodica</value>
+    <value>Impossibile salvare il movimento ricorrente</value>
   </data>
   <data name="IntroNumeroPagos" xml:space="preserve">
-    <value>Inserisci il numero di pagamenti/riscossioni da effettuare in questa voce periodica</value>
+    <value>Inserisci il numero di pagamenti o incassi del movimento</value>
   </data>
   <data name="MoHayPagosCobros" xml:space="preserve">
-    <value>NON c'è NESSUN numero di pagamenti/riscossioni</value>
+    <value>Numero di pagamenti o incassi mancante</value>
   </data>
   <data name="NoDescripcionVacia" xml:space="preserve">
-    <value>La Descrizione NON può essere vuota</value>
+    <value>La descrizione è obbligatoria</value>
   </data>
   <data name="SelecFechaPrimer" xml:space="preserve">
-    <value>Seleziona la data del primo pagamento/riscossione</value>
+    <value>Seleziona la data del primo pagamento o incasso</value>
   </data>
   <data name="SelecPeriodo" xml:space="preserve">
-    <value>Seleziona il periodo tra ogni pagamento/riscossione</value>
+    <value>Seleziona l’intervallo tra i pagamenti o gli incassi</value>
   </data>
   <data name="LblAyudaBuscar.Text" xml:space="preserve">
-    <value>Digita 3 lettere per filtrare o elimina il testo e premi Invio per vedere tutto.</value>
+    <value>Digita 3 lettere per filtrare oppure cancella il testo e premi Invio per mostrare tutto.</value>
   </data>
 </root>

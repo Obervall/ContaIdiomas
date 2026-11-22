@@ -124,34 +124,34 @@
     <value>Wöchentlich</value>
   </data>
   <data name="CmbPeriocidad.Items2" xml:space="preserve">
-    <value>Alle zwei Wochen</value>
+    <value>Alle 15 Tage</value>
   </data>
   <data name="CmbPeriocidad.Items3" xml:space="preserve">
     <value>Monatlich</value>
   </data>
   <data name="CmbPeriocidad.Items4" xml:space="preserve">
-    <value>Zweimonatlich</value>
+    <value>Alle zwei Monate</value>
   </data>
   <data name="CmbPeriocidad.Items5" xml:space="preserve">
     <value>Vierteljährlich</value>
   </data>
   <data name="CmbPeriocidad.Items6" xml:space="preserve">
-    <value>halbjährlich</value>
+    <value>Halbjährlich</value>
   </data>
   <data name="CmbPeriocidad.Items7" xml:space="preserve">
     <value>Jährlich</value>
   </data>
   <data name="Label9.Text" xml:space="preserve">
-    <value>Periodizität:</value>
+    <value>Intervall:</value>
   </data>
   <data name="LblNumeroPagosCobros.Text" xml:space="preserve">
-    <value>Anzahl der Zahlungen:</value>
+    <value>Zahlungsanzahl:</value>
   </data>
   <data name="Label7.Text" xml:space="preserve">
     <value>€</value>
   </data>
   <data name="Label6.Text" xml:space="preserve">
-    <value>Hinweis:</value>
+    <value>Notiz:</value>
   </data>
   <data name="Label5.Text" xml:space="preserve">
     <value>Konto:</value>
@@ -163,42 +163,42 @@
     <value>Beschreibung:</value>
   </data>
   <data name="Label2.Text" xml:space="preserve">
-    <value>Bezeichnung:</value>
+    <value>Kategorie:</value>
   </data>
   <data name="LblFechaPagoCobro.Text" xml:space="preserve">
-    <value>1. Zahlung:</value>
+    <value>Erste Zahlung:</value>
   </data>
   <data name="GroupBox1.Text" xml:space="preserve">
-    <value>Daten der periodischen Notizen: </value>
+    <value>Daten der Dauerbuchung: </value>
   </data>
   <data name="BtnCancelar.Text" xml:space="preserve">
     <value>Abbrechen</value>
   </data>
   <data name="BtnAceptarSalir.Text" xml:space="preserve">
-    <value>Buchen</value>
+    <value>OK</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Einführung von periodischen Notizen</value>
+    <value>Wiederkehrende Buchungen erfassen</value>
   </data>
   <data name="ErrorGrabarApuntePeriodico" xml:space="preserve">
-    <value>Fehler speichert den periodischen Eintrag</value>
+    <value>Wiederkehrende Buchung konnte nicht gespeichert werden</value>
   </data>
   <data name="IntroNumeroPagos" xml:space="preserve">
-    <value>Geben Sie die Anzahl der Zahlungen/Inkassozahlen in diesem Periodischen Eintrag ein</value>
+    <value>Anzahl der Zahlungen oder Geldeingänge für diese Buchung eingeben</value>
   </data>
   <data name="MoHayPagosCobros" xml:space="preserve">
-    <value>Es gibt KEINE Anzahl von Zahlungen/Inkassoverfahren</value>
+    <value>Anzahl der Zahlungen oder Geldeingänge fehlt</value>
   </data>
   <data name="NoDescripcionVacia" xml:space="preserve">
-    <value>Die Beschreibung darf NICHT leer sein</value>
+    <value>Beschreibung ist erforderlich</value>
   </data>
   <data name="SelecFechaPrimer" xml:space="preserve">
-    <value>Wählen Sie das erste Zahlungs-/Inkassodatum</value>
+    <value>Datum der ersten Zahlung oder des ersten Geldeingangs auswählen</value>
   </data>
   <data name="SelecPeriodo" xml:space="preserve">
-    <value>Wählen Sie den Zeitraum zwischen jeder Zahlung/Inkasso aus</value>
+    <value>Intervall zwischen Zahlungen oder Geldeingängen auswählen</value>
   </data>
   <data name="LblAyudaBuscar.Text" xml:space="preserve">
-    <value>Geben Sie 3 Buchstaben ein, um den Text zu filtern oder zu löschen, und drücken Sie Enter, um alle zu sehen.</value>
+    <value>Zum Filtern 3 Buchstaben eingeben oder den Text löschen und mit Eingabe alle anzeigen.</value>
   </data>
 </root>

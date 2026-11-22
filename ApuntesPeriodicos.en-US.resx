@@ -124,13 +124,13 @@
     <value>(Unfiltered)</value>
   </data>
   <data name="Label1.Text" xml:space="preserve">
-    <value>Rec.:</value>
+    <value>Recs:</value>
   </data>
   <data name="GroupBox2.Text" xml:space="preserve">
     <value>Edit</value>
   </data>
   <data name="GroupBox3.Text" xml:space="preserve">
-    <value>Information</value>
+    <value>Reports</value>
   </data>
   <data name="GroupBox4.Text" xml:space="preserve">
     <value>Accounts</value>
@@ -139,16 +139,16 @@
     <value>Account:</value>
   </data>
   <data name="GroupBox5.Text" xml:space="preserve">
-    <value>Concepts</value>
+    <value>Categories</value>
   </data>
   <data name="Label4.Text" xml:space="preserve">
-    <value>Concept:</value>
+    <value>Category:</value>
   </data>
   <data name="GroupBox6.Text" xml:space="preserve">
     <value>Dates</value>
   </data>
   <data name="Label6.Text" xml:space="preserve">
-    <value>Until:</value>
+    <value>To:</value>
   </data>
   <data name="Label5.Text" xml:space="preserve">
     <value>From:</value>
@@ -166,24 +166,24 @@
     <value>Income:</value>
   </data>
   <data name="GroupBox8.Text" xml:space="preserve">
-    <value>Navigation</value>
+    <value>Navigate</value>
   </data>
   <data name="BtnSalir.Text" xml:space="preserve">
-    <value>Exit</value>
+    <value>Close</value>
   </data>
   <data name="LblApuntes.Text" xml:space="preserve">
-    <value>PERIODIC TRANSACTIONS</value>
+    <value>RECURRING ENTRIES</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Periodic Transactions</value>
+    <value>Recurring entries</value>
   </data>
   <data name="EliminarApuntesPeriodicos" xml:space="preserve">
-    <value>Periodic Transactions, Erased !!</value>
+    <value>Recurring entries deleted!</value>
   </data>
   <data name="EliminarApuntesPeriodicosError" xml:space="preserve">
-    <value>Error in Deleting Periodic Entries Related to the Accounting Item</value>
+    <value>Could not delete recurring entries in this category</value>
   </data>
   <data name="IntroApuPer" xml:space="preserve">
-    <value>Introduction of Periodic Transactions</value>
+    <value>Enter recurring entries</value>
   </data>
 </root>

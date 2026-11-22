@@ -121,28 +121,28 @@
     <value>Vollbild</value>
   </data>
   <data name="ChbPantallaCierre.Text" xml:space="preserve">
-    <value>Bildschirm nach letztem Abschluss</value>
+    <value>Letzte Fenstergröße wiederherstellen</value>
   </data>
   <data name="GBoxPantalla.Text" xml:space="preserve">
-    <value>Home-Hauptbildschirm:</value>
+    <value>Hauptfenster beim Start:</value>
   </data>
   <data name="BtnSalir.Text" xml:space="preserve">
-    <value>Speichern und beenden</value>
+    <value>Speichern und schließen</value>
   </data>
   <data name="CheckBox3.Text" xml:space="preserve">
-    <value>Direkt zum Standarddrucker</value>
+    <value>Standarddrucker verwenden</value>
   </data>
   <data name="CheckBox2.Text" xml:space="preserve">
-    <value>Wählen Sie den Drucker</value>
+    <value>Drucker auswählen</value>
   </data>
   <data name="CheckBox1.Text" xml:space="preserve">
-    <value>Vorschau vor dem Drucken</value>
+    <value>Druckvorschau anzeigen</value>
   </data>
   <data name="GroupBox1.Text" xml:space="preserve">
     <value>Berichte drucken:</value>
   </data>
   <data name="GroupBox2.Text" xml:space="preserve">
-    <value>Datenbankstandort:</value>
+    <value>Datenbankpfad:</value>
   </data>
   <data name="Label1.Text" xml:space="preserve">
     <value>Währung:</value>
@@ -151,7 +151,7 @@
     <value>Sprache:</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Präferenzen</value>
+    <value>Einstellungen</value>
   </data>
   <data name="TxtPathExportar.Text" xml:space="preserve">
     <value>C:\</value>
@@ -160,7 +160,7 @@
     <value>C:\</value>
   </data>
   <data name="GroupBox3.Text" xml:space="preserve">
-    <value>Pfad-Export Excel:</value>
+    <value>Ordner für Excel-Export:</value>
   </data>
   <data name="CmbElegirIdioma.Items" xml:space="preserve">
     <value>Español</value>
@@ -205,42 +205,42 @@
     <value>Benutzer erstellen</value>
   </data>
   <data name="IntroduceNombreUsuario" xml:space="preserve">
-    <value>Geben Sie den Namen des neuen Nutzers oder Unternehmens ein
-(z. B.: Maria oder Company2)</value>
+    <value>Namen des neuen Benutzers oder Unternehmens eingeben
+(z. B. María oder Firma2)</value>
   </data>
   <data name="NuevoUsuario" xml:space="preserve">
-    <value>Neuer Nutzer</value>
+    <value>Neuer Benutzer</value>
   </data>
   <data name="YaExisteArchivoMismoNombre" xml:space="preserve">
-    <value>Eine Datenbankdatei mit diesem Namen existiert bereits</value>
+    <value>Eine Datenbankdatei ist bereits vorhanden mit dem Namen</value>
   </data>
   <data name="BtnCambiarEmpresa.Text" xml:space="preserve">
-    <value>Benutzer ändern</value>
+    <value>Benutzer wechseln</value>
   </data>
   <data name="PreguntaTraspasoEmpresa" xml:space="preserve">
-    <value>Die neue Datenbank wird leer erstellt. 
+    <value>Die neue Datenbank wird leer angelegt.
  
-Möchten Sie die Konzepte und Bankkonten des aktuellen: {0} des neuen Nutzers {1} überweisen und pflegen?</value>
+Möchten Sie die Kategorien und Bankkonten von {0} für den neuen Benutzer {1} übernehmen?</value>
   </data>
   <data name="TraspasoDatosDinamico" xml:space="preserve">
-    <value>Dynamischer Datentransfer</value>
+    <value>Dynamische Datenübernahme</value>
   </data>
   <data name="ExitoRotundo" xml:space="preserve">
-    <value>Der Nutzer {0} erfolgreich erstellt und registriert! 
+    <value>Benutzer {0} wurde erstellt und registriert!
 
-Die App startet sofort neu, um das neue Profil zu laden.</value>
+Die Anwendung wird jetzt neu gestartet, um das neue Profil zu laden.</value>
   </data>
   <data name="ErrorGenerarUsuario" xml:space="preserve">
-    <value>Fehlererzeugender neuer Buchhaltungsbenutzer</value>
+    <value>Neuer Buchhaltungsbenutzer konnte nicht erstellt werden</value>
   </data>
   <data name="ErrorCambioUsuario" xml:space="preserve">
-    <value>Fehler beim Firmenwechsel bei hitziger Hitze</value>
+    <value>Unternehmenswechsel ohne Neustart fehlgeschlagen</value>
   </data>
   <data name="ExitoCambioUsuario" xml:space="preserve">
-    <value>Erfolgreich mit dem Unternehmen verbunden: {0}. 
-Die Daten wurden auf dem Bildschirm aktualisiert.</value>
+    <value>Mit Unternehmen {0} verbunden.
+Die angezeigten Daten wurden aktualisiert.</value>
   </data>
   <data name="CambioUsuario" xml:space="preserve">
-    <value>Benutzeränderung</value>
+    <value>Benutzerwechsel</value>
   </data>
 </root>

@@ -127,10 +127,10 @@
     <value>Edição</value>
   </data>
   <data name="GroupBox3.Text" xml:space="preserve">
-    <value>Informação</value>
+    <value>Relatórios</value>
   </data>
   <data name="BtnSalir.Text" xml:space="preserve">
-    <value>Sair</value>
+    <value>Fechar</value>
   </data>
   <data name="Label3.Text" xml:space="preserve">
     <value>Conta:</value>
@@ -139,10 +139,10 @@
     <value>Contas</value>
   </data>
   <data name="Label4.Text" xml:space="preserve">
-    <value>Conceito:</value>
+    <value>Categoria:</value>
   </data>
   <data name="GroupBox5.Text" xml:space="preserve">
-    <value>Conceitos</value>
+    <value>Categorias</value>
   </data>
   <data name="Label6.Text" xml:space="preserve">
     <value>Até:</value>
@@ -166,128 +166,128 @@
     <value>Totais</value>
   </data>
   <data name="GroupBox8.Text" xml:space="preserve">
-    <value>Deslocar</value>
+    <value>Navegação</value>
   </data>
   <data name="LblApuntes.Text" xml:space="preserve">
-    <value>NOTAS</value>
+    <value>MOVIMENTOS</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Notas Contábeis</value>
+    <value>Movimentos contabilísticos</value>
   </data>
   <data name="EliminarApuntes" xml:space="preserve">
-    <value>Notas, deleções!!</value>
+    <value>Movimentos eliminados!</value>
   </data>
   <data name="EliminarApuntesError" xml:space="preserve">
-    <value>Erro na exclusão de entradas relacionadas ao conceito contábil</value>
+    <value>Não foi possível eliminar os movimentos desta categoria</value>
   </data>
   <data name="ToolTipLabelApuntes" xml:space="preserve">
-    <value>Com a tecla Delete: exclui as linhas selecionadas
-Com F5: Filtrar por Descrição
-Com F6: atualize as notas da grade de lançamentos e remova os filtros</value>
+    <value>Delete: eliminar linhas selecionadas
+F5: filtrar por descrição
+F6: atualizar movimentos e limpar filtros</value>
   </data>
   <data name="ToolTipListBox" xml:space="preserve">
-    <value>Com a tecla Esc: Fechar lista</value>
+    <value>Esc: fechar a lista</value>
   </data>
   <data name="ToolTipChekedList" xml:space="preserve">
-    <value>Lista de Conceito Aberto para seleção múltipla</value>
+    <value>Abrir a lista para selecionar várias categorias</value>
   </data>
   <data name="ToolTipFechas" xml:space="preserve">
-    <value>Habilitar ou desativar o acesso aos dados antes do ano fiscal atual</value>
+    <value>Permitir ou bloquear o acesso aos exercícios anteriores</value>
   </data>
   <data name="ToolTipExcel" xml:space="preserve">
-    <value>Exportar Notas para Excel</value>
+    <value>Exportar movimentos para Excel</value>
   </data>
   <data name="ToolTipAumentar" xml:space="preserve">
-    <value>Aumentar o tamanho da fonte</value>
+    <value>Aumentar tamanho do texto</value>
   </data>
   <data name="ToolTipNormal" xml:space="preserve">
-    <value>Restaurar a Medição Fomt</value>
+    <value>Repor tamanho do texto</value>
   </data>
   <data name="ToolTipF5" xml:space="preserve">
     <value>Filtrar por descrição</value>
   </data>
   <data name="ToolTipTraspasar" xml:space="preserve">
-    <value>Transferência de uma conta para outra</value>
+    <value>Transferir entre contas</value>
   </data>
   <data name="MsgText3" xml:space="preserve">
-    <value>Vários conceitos selecionados</value>
+    <value>Várias categorias selecionadas</value>
   </data>
   <data name="MsgText4" xml:space="preserve">
-    <value>VÁRIOS CONCEITOS</value>
+    <value>VÁRIAS CATEGORIAS</value>
   </data>
   <data name="MsgText2" xml:space="preserve">
-    <value>Introdução de Notas</value>
+    <value>Introduzir movimentos</value>
   </data>
   <data name="MsgText1" xml:space="preserve">
-    <value>Aviso de Filtro</value>
+    <value>Aviso de filtros</value>
   </data>
   <data name="RutaExcelExiste" xml:space="preserve">
-    <value>O Caminho C já existe:\HomeAccount3.0\Excel</value>
+    <value>A pasta já existe: C:\ContaHogar3.0\Excel</value>
   </data>
   <data name="RutaExcelCreada" xml:space="preserve">
-    <value>Caminho C:\HomeAccount3.0\Excel, Criado</value>
+    <value>Pasta criada: C:\ContaHogar3.0\Excel</value>
   </data>
   <data name="MsgAviso1" xml:space="preserve">
-    <value>Existem vários conceitos selecionados.
-Filtre primeiro por Relatos e Datas,
-depois por Conceitos Diversos</value>
+    <value>Estão selecionadas várias categorias.
+Filtre primeiro por contas e datas,
+depois por categorias.</value>
   </data>
   <data name="MsgSaldos1" xml:space="preserve">
-    <value>Os saldos iniciais NÃO podem ser eliminados</value>
+    <value>Não é possível eliminar os saldos iniciais</value>
   </data>
   <data name="MsgSaldos2" xml:space="preserve">
-    <value>Os saldos iniciais NÃO PODEM ser editados</value>
+    <value>Não é possível editar os saldos iniciais</value>
   </data>
   <data name="ArchivosDeExcel" xml:space="preserve">
-    <value>Arquivos Excel</value>
+    <value>Ficheiros Excel</value>
   </data>
   <data name="TodosLosArchivos" xml:space="preserve">
-    <value>Todos os Arquivos</value>
+    <value>Todos os ficheiros</value>
   </data>
   <data name="ExportacionCompletada" xml:space="preserve">
-    <value>Exportação concluída com sucesso</value>
+    <value>Exportação concluída</value>
   </data>
   <data name="ErrorExportacion" xml:space="preserve">
-    <value>Exportação de Erros</value>
+    <value>Erro na exportação</value>
   </data>
   <data name="ErrorAbrirArchivo" xml:space="preserve">
-    <value>Não foi possível abrir o Excel automaticamente</value>
+    <value>Não foi possível abrir automaticamente o ficheiro Excel</value>
   </data>
   <data name="AbrirArchivo" xml:space="preserve">
-    <value>Você quer abrir o arquivo gerado no Excel agora?</value>
+    <value>Abrir agora o ficheiro Excel gerado?</value>
   </data>
   <data name="ToolTipImportarBanco" xml:space="preserve">
-    <value>Extrato do Banco de Importação</value>
+    <value>Importar extrato bancário</value>
   </data>
   <data name="SeleccionaExtracto" xml:space="preserve">
-    <value>Selecione o extrato Excel do seu banco</value>
+    <value>Selecione o extrato bancário em formato Excel</value>
   </data>
   <data name="ProcederaAnalizarArchivo" xml:space="preserve">
-    <value>O Arquivo será analisado</value>
+    <value>O ficheiro será analisado</value>
   </data>
   <data name="ImportacionBancaria" xml:space="preserve">
-    <value>Importação Bancária</value>
+    <value>Importação bancária</value>
   </data>
   <data name="ErrorAbrirExcelBanco" xml:space="preserve">
-    <value>Erro ao abrir arquivo bancário</value>
+    <value>Não foi possível abrir o ficheiro do banco</value>
   </data>
   <data name="ErrorDesmenuzarCuenta" xml:space="preserve">
-    <value>Busca de erros ou decomposição das Notas da Conta</value>
+    <value>Não foi possível encontrar ou analisar as notas da conta</value>
   </data>
   <data name="NoSeEncuentraManualPdf" xml:space="preserve">
-    <value>O arquivo PDF Manual não foi encontrado na pasta do aplicativo</value>
+    <value>O manual PDF não foi encontrado na pasta da aplicação</value>
   </data>
   <data name="ErrorAbrirManual" xml:space="preserve">
-    <value>Erro ao abrir o Manual PDF</value>
+    <value>Não foi possível abrir o manual PDF</value>
   </data>
   <data name="ToolTipManualBancarioPdf" xml:space="preserve">
-    <value>Baixar o Manual de Ajuda</value>
+    <value>Descarregar o manual</value>
   </data>
   <data name="NoTieneCoordenadasProcesarExcel" xml:space="preserve">
-    <value>Esta Conta NÃO possui coordenadas nem o formato correto (1,1,1,1,1).
-Se precisar de ajuda, toque no botão PDF ao lado.</value>
+    <value>As coordenadas desta conta estão em falta ou não respeitam o formato (1,1,1,1,1).
+Para obter ajuda, clique no botão PDF ao lado.</value>
   </data>
   <data name="Label2.Text" xml:space="preserve">
-    <value>* Clique com o botão direito em uma descrição para filtrar - F6 para remover os filtros.</value>
+    <value>* Clique com o botão direito numa descrição para filtrar - F6 para limpar filtros.</value>
   </data>
 </root>

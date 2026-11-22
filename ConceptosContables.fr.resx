@@ -118,10 +118,10 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="LblNumRegistros.Text" xml:space="preserve">
-    <value>(Non filtré)</value>
+    <value>(Sans filtre)</value>
   </data>
   <data name="Label1.Text" xml:space="preserve">
-    <value>Reg.:</value>
+    <value>Enreg. :</value>
   </data>
   <data name="GroupBox1.Text" xml:space="preserve">
     <value>Enregistrements</value>
@@ -130,10 +130,10 @@
     <value>Édition</value>
   </data>
   <data name="GroupBox3.Text" xml:space="preserve">
-    <value>Information</value>
+    <value>Rapports</value>
   </data>
   <data name="BtnSalir.Text" xml:space="preserve">
-    <value>Sortir</value>
+    <value>Fermer</value>
   </data>
   <data name="CmbTipoConcepto.Items" xml:space="preserve">
     <value>DÉPENSE</value>
@@ -148,30 +148,30 @@
     <value>Type :</value>
   </data>
   <data name="GroupBox4.Text" xml:space="preserve">
-    <value>Notion de type</value>
+    <value>Type de catégorie</value>
   </data>
   <data name="GroupBox8.Text" xml:space="preserve">
-    <value>Déplacer</value>
+    <value>Navigation</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Notions comptables</value>
+    <value>Catégories comptables</value>
   </data>
   <data name="LblConceptos.Text" xml:space="preserve">
-    <value>CONCEPTS</value>
+    <value>CATÉGORIES</value>
   </data>
   <data name="ListadoConceptosContablesFiltrado" xml:space="preserve">
-    <value>Liste des concepts comptables. Filtré par :</value>
+    <value>Liste des catégories comptables. Filtre :</value>
   </data>
   <data name="ListadoConceptosContables" xml:space="preserve">
-    <value>Liste des concepts comptables.</value>
+    <value>Liste des catégories comptables.</value>
   </data>
   <data name="Concepto_Contable" xml:space="preserve">
-    <value>Concept comptable</value>
+    <value>Catégorie comptable</value>
   </data>
   <data name="Desc_TRASPASO" xml:space="preserve">
-    <value>Concept de système de transfert entre comptes bancaires, utilisé pour les retraits aux distributeurs automatiques...</value>
+    <value>Catégorie système pour les virements entre comptes, notamment les retraits au distributeur...</value>
   </data>
   <data name="Desc_SALDO" xml:space="preserve">
-    <value>Concept système pour l’Équilibre d’ouverture</value>
+    <value>Catégorie système pour le solde initial</value>
   </data>
 </root>

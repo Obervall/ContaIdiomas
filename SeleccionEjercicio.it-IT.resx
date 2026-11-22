@@ -118,45 +118,45 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="Label1.Text" xml:space="preserve">
-    <value>Esercizio fisico:</value>
+    <value>Esercizio:</value>
   </data>
   <data name="BtnCrearNuevo.Text" xml:space="preserve">
     <value>Crea Nuovo</value>
   </data>
   <data name="BtnAceptar.Text" xml:space="preserve">
-    <value>Accetta</value>
+    <value>&amp;OK</value>
   </data>
   <data name="BtnCancelar.Text" xml:space="preserve">
-    <value>Cancella</value>
+    <value>Annulla</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Esercizio selezionato</value>
+    <value>Seleziona esercizio</value>
   </data>
   <data name="MsgIntroEjercicio" xml:space="preserve">
-    <value>Arriva il nuovo anno fiscale</value>
+    <value>Inserisci il nuovo esercizio</value>
   </data>
   <data name="MsgTituloEjercicio" xml:space="preserve">
     <value>Nuovo esercizio</value>
   </data>
   <data name="MsgEjercicioAño" xml:space="preserve">
-    <value>Anno Fiscale = Anno corrente</value>
+    <value>Esercizio = anno corrente</value>
   </data>
   <data name="MsgAvisoAño" xml:space="preserve">
-    <value>L'Anno Fiscale deve essere un anno compreso tra il 1900 e il 3000</value>
+    <value>L’esercizio deve essere compreso tra il 1900 e il 3000</value>
   </data>
   <data name="MsgExiste" xml:space="preserve">
-    <value>Esiste già una traccia del </value>
+    <value>Esiste già un registro del </value>
   </data>
   <data name="MsgNoExiste" xml:space="preserve">
-    <value>Non esiste alcuna traccia del </value>
+    <value>Non esiste alcuna documentazione del </value>
   </data>
   <data name="MsgNoExistenReg" xml:space="preserve">
     <value>Non esistono registrazioni</value>
   </data>
   <data name="MsgErrorAñadirEjercicio" xml:space="preserve">
-    <value>Errore nell'aggiunta di un nuovo esercizio </value>
+    <value>Impossibile aggiungere il nuovo esercizio </value>
   </data>
   <data name="MsgErrorBuscarEjercicio" xml:space="preserve">
-    <value>Errore nella ricerca del nuovo esercizio </value>
+    <value>Impossibile trovare il nuovo esercizio </value>
   </data>
 </root>

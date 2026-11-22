@@ -118,7 +118,7 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="Label6.Text" xml:space="preserve">
-    <value>Observação:</value>
+    <value>Nota:</value>
   </data>
   <data name="Label4.Text" xml:space="preserve">
     <value>Número:</value>
@@ -136,7 +136,7 @@
     <value>Cancelar</value>
   </data>
   <data name="BtnAceptar.Text" xml:space="preserve">
-    <value>Aceitar</value>
+    <value>OK</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
     <value>Nova conta bancária</value>

@@ -118,53 +118,53 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="CmbTipoConcepto.Items" xml:space="preserve">
-    <value>Ausgabe</value>
+    <value>AUSGABE</value>
   </data>
   <data name="CmbTipoConcepto.Items1" xml:space="preserve">
     <value>EINNAHME</value>
   </data>
   <data name="Label6.Text" xml:space="preserve">
-    <value>Hinweis:</value>
+    <value>Notiz:</value>
   </data>
   <data name="Label4.Text" xml:space="preserve">
     <value>Beschreibung:</value>
   </data>
   <data name="Label3.Text" xml:space="preserve">
-    <value>Vorname:</value>
+    <value>Name:</value>
   </data>
   <data name="Label2.Text" xml:space="preserve">
-    <value>Art:</value>
+    <value>Typ:</value>
   </data>
   <data name="GroupBox1.Text" xml:space="preserve">
-    <value>Daten des Buchhaltungskonzepts: </value>
+    <value>Kategoriedaten: </value>
   </data>
   <data name="BtnCancelar.Text" xml:space="preserve">
     <value>Abbrechen</value>
   </data>
   <data name="BtnAceptar.Text" xml:space="preserve">
-    <value>Buchen</value>
+    <value>OK</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Neues Buchhaltungskonzept</value>
+    <value>Neue Buchungskategorie</value>
   </data>
   <data name="SeleccionarTipo" xml:space="preserve">
-    <value>Wählen Sie die Art des Buchhaltungskonzepts aus</value>
+    <value>Kategorietyp auswählen</value>
   </data>
   <data name="IntroducirDescripcion" xml:space="preserve">
-    <value>Geben Sie eine Beschreibung für das Buchhaltungskonzept ein</value>
+    <value>Beschreibung für die Kategorie eingeben</value>
   </data>
   <data name="MsgNombre" xml:space="preserve">
-    <value>Geben Sie einen Code ein, um das Buchhaltungskonzept zu identifizieren.
-Sie können Zahlen (1, 2, 3, 4...) oder Buchstaben sein
-(Mehr empfohlen... Freizeit, Auto, Miete, Gehalt,...)</value>
+    <value>Geben Sie einen Code für die Kategorie ein.
+Zahlen (1,2,3,4...) oder Buchstaben sind möglich.
+(Empfohlen: Freizeit, Auto, Miete, Gehalt,...)</value>
   </data>
   <data name="NoNombreSaldo" xml:space="preserve">
-    <value>Du kannst kein Konzept mit dem Namen BALANCE erstellen</value>
+    <value>Eine Kategorie mit dem Namen SALDO ist nicht zulässig</value>
   </data>
   <data name="YaExisteConcepto" xml:space="preserve">
-    <value>bereits in Accounting Concepts existiert</value>
+    <value>ist bereits als Buchungskategorie vorhanden</value>
   </data>
   <data name="MsgDatosNombre" xml:space="preserve">
-    <value>Es gibt KEINE Daten auf Name...</value>
+    <value>Name fehlt</value>
   </data>
 </root>

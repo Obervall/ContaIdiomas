@@ -121,7 +121,7 @@
     <value>Registos</value>
   </data>
   <data name="LblNumRegistros.Text" xml:space="preserve">
-    <value>(Não filtrado)</value>
+    <value>(Sem filtro)</value>
   </data>
   <data name="Label1.Text" xml:space="preserve">
     <value>Reg.:</value>
@@ -130,7 +130,7 @@
     <value>Edição</value>
   </data>
   <data name="GroupBox3.Text" xml:space="preserve">
-    <value>Informação</value>
+    <value>Relatórios</value>
   </data>
   <data name="GroupBox4.Text" xml:space="preserve">
     <value>Contas</value>
@@ -139,10 +139,10 @@
     <value>Conta:</value>
   </data>
   <data name="GroupBox5.Text" xml:space="preserve">
-    <value>Conceitos</value>
+    <value>Categorias</value>
   </data>
   <data name="Label4.Text" xml:space="preserve">
-    <value>Conceito:</value>
+    <value>Categoria:</value>
   </data>
   <data name="GroupBox6.Text" xml:space="preserve">
     <value>Datas</value>
@@ -166,24 +166,24 @@
     <value>Receitas:</value>
   </data>
   <data name="GroupBox8.Text" xml:space="preserve">
-    <value>Deslocar</value>
+    <value>Navegação</value>
   </data>
   <data name="BtnSalir.Text" xml:space="preserve">
-    <value>Sair</value>
+    <value>Fechar</value>
   </data>
   <data name="LblApuntes.Text" xml:space="preserve">
-    <value>NOTAS PERIÓDICAS</value>
+    <value>MOVIMENTOS RECORRENTES</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Notas Periódicas</value>
+    <value>Movimentos recorrentes</value>
   </data>
   <data name="EliminarApuntesPeriodicos" xml:space="preserve">
-    <value>Notas periódicas, apagadas!!</value>
+    <value>Movimentos recorrentes eliminados!</value>
   </data>
   <data name="EliminarApuntesPeriodicosError" xml:space="preserve">
-    <value>Erro na exclusão de entradas periódicas relacionadas ao item contábil</value>
+    <value>Não foi possível eliminar os movimentos recorrentes desta categoria</value>
   </data>
   <data name="IntroApuPer" xml:space="preserve">
-    <value>Introdução de notas periódicas</value>
+    <value>Introduzir movimentos recorrentes</value>
   </data>
 </root>

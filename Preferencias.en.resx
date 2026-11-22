@@ -121,28 +121,28 @@
     <value>Full screen</value>
   </data>
   <data name="ChbPantallaCierre.Text" xml:space="preserve">
-    <value>Screen according to last closing</value>
+    <value>Restore last window size</value>
   </data>
   <data name="GBoxPantalla.Text" xml:space="preserve">
-    <value>Home Main Screen:</value>
+    <value>Main window on startup:</value>
   </data>
   <data name="BtnSalir.Text" xml:space="preserve">
-    <value>Save and Exit</value>
+    <value>Save and close</value>
   </data>
   <data name="CheckBox3.Text" xml:space="preserve">
-    <value>Direct to Default Printer</value>
+    <value>Use default printer</value>
   </data>
   <data name="CheckBox2.Text" xml:space="preserve">
-    <value>Choose the Printer</value>
+    <value>Choose printer</value>
   </data>
   <data name="CheckBox1.Text" xml:space="preserve">
-    <value>Preview before Print</value>
+    <value>Preview before printing</value>
   </data>
   <data name="GroupBox1.Text" xml:space="preserve">
-    <value>Print Reports:</value>
+    <value>Print reports:</value>
   </data>
   <data name="GroupBox2.Text" xml:space="preserve">
-    <value>Database Location:</value>
+    <value>Database location:</value>
   </data>
   <data name="Label1.Text" xml:space="preserve">
     <value>Currency:</value>
@@ -160,7 +160,7 @@
     <value>C:\</value>
   </data>
   <data name="GroupBox3.Text" xml:space="preserve">
-    <value>Path Export Excel:</value>
+    <value>Excel export folder:</value>
   </data>
   <data name="CmbElegirIdioma.Items" xml:space="preserve">
     <value>Español</value>
@@ -202,45 +202,45 @@
     <value>Português</value>
   </data>
   <data name="BtnCrearUsuario.Text" xml:space="preserve">
-    <value>Create User</value>
+    <value>Create user</value>
   </data>
   <data name="IntroduceNombreUsuario" xml:space="preserve">
-    <value>Enter the Name of the New User or Company
-(Ex: Maria or Company2)</value>
+    <value>Enter the new user or company name
+(e.g. María or Company2)</value>
   </data>
   <data name="NuevoUsuario" xml:space="preserve">
-    <value>New User</value>
+    <value>New user</value>
   </data>
   <data name="YaExisteArchivoMismoNombre" xml:space="preserve">
-    <value>A database file with the name already exists</value>
+    <value>A database file already exists with the name</value>
   </data>
   <data name="BtnCambiarEmpresa.Text" xml:space="preserve">
-    <value>Change User</value>
+    <value>Switch user</value>
   </data>
   <data name="PreguntaTraspasoEmpresa" xml:space="preserve">
-    <value>The New Database will be created Empty. 
+    <value>The new database will be empty.
  
-Do you want to Transfer and Maintain the Concepts and Bank Accounts of the current: {0} the New User {1}?</value>
+Do you want to copy the categories and bank accounts from {0} to the new user {1}?</value>
   </data>
   <data name="TraspasoDatosDinamico" xml:space="preserve">
-    <value>Dynamic Data Transfer</value>
+    <value>Dynamic data transfer</value>
   </data>
   <data name="ExitoRotundo" xml:space="preserve">
-    <value>User {0} successfully created and registered! 
+    <value>User {0} was created and registered successfully!
 
-The app will restart immediately to load the new profile.</value>
+The application will restart now to load the new profile.</value>
   </data>
   <data name="ErrorGenerarUsuario" xml:space="preserve">
-    <value>Error Generating New Accounting User</value>
+    <value>Could not create the new accounting user</value>
   </data>
   <data name="ErrorCambioUsuario" xml:space="preserve">
-    <value>Error when changing companies in the heat</value>
+    <value>Could not switch companies without restarting</value>
   </data>
   <data name="ExitoCambioUsuario" xml:space="preserve">
-    <value>Successfully connected to the company: {0}. 
-The data has been updated on the screen.</value>
+    <value>Connected to company: {0}.
+The data on screen has been updated.</value>
   </data>
   <data name="CambioUsuario" xml:space="preserve">
-    <value>User Change</value>
+    <value>Switch user</value>
   </data>
 </root>

@@ -133,19 +133,19 @@
     <value>Description:</value>
   </data>
   <data name="Label2.Text" xml:space="preserve">
-    <value>Concept:</value>
+    <value>Category:</value>
   </data>
   <data name="Label1.Text" xml:space="preserve">
     <value>Date:</value>
   </data>
   <data name="GroupBox1.Text" xml:space="preserve">
-    <value>Transfer Origin Data: </value>
+    <value>Transfer source: </value>
   </data>
   <data name="BtnCancelar.Text" xml:space="preserve">
     <value>Cancel</value>
   </data>
   <data name="BtnAceptar.Text" xml:space="preserve">
-    <value>Accept</value>
+    <value>OK</value>
   </data>
   <data name="Label10.Text" xml:space="preserve">
     <value>Account:</value>
@@ -154,39 +154,39 @@
     <value>Date:</value>
   </data>
   <data name="GroupBox2.Text" xml:space="preserve">
-    <value>Transfer Destination Data: </value>
+    <value>Transfer destination: </value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Transfer between Accounts</value>
+    <value>Transfer between accounts</value>
   </data>
   <data name="SeleccionarCuentaOrigen" xml:space="preserve">
-    <value>Select the Source Account</value>
+    <value>Select the source account</value>
   </data>
   <data name="SeleccionarCuentaDestino" xml:space="preserve">
-    <value>Select the Destination Account</value>
+    <value>Select the destination account</value>
   </data>
   <data name="ImporteApunte" xml:space="preserve">
-    <value>Amount of the Entry</value>
+    <value>Entry amount</value>
   </data>
   <data name="IntroDescripcion" xml:space="preserve">
-    <value>Enter a description for the Entry</value>
+    <value>Enter a description for this entry</value>
   </data>
   <data name="ToolTipSeleccionarConcepto" xml:space="preserve">
-    <value>Select the Concept to which the Note refers</value>
+    <value>Select the category for this entry</value>
   </data>
   <data name="RegistroOrigenGrabadoCorrectamente" xml:space="preserve">
-    <value>Source Registration, Correctly Recorded</value>
+    <value>Source entry saved</value>
   </data>
   <data name="RegistroDestinoGrabadoCorrectamente" xml:space="preserve">
-    <value>Destination Registration, Recorded Correctly</value>
+    <value>Destination entry saved</value>
   </data>
   <data name="NoHayImporte" xml:space="preserve">
-    <value>There is NO Amount in Amount</value>
+    <value>No amount entered</value>
   </data>
   <data name="DescripcionVacia" xml:space="preserve">
-    <value>Description CANNOT be Empty</value>
+    <value>Description is required</value>
   </data>
   <data name="CuentasDiferentes" xml:space="preserve">
-    <value>Source and Destination accounts must be Different</value>
+    <value>Source and destination accounts must be different</value>
   </data>
 </root>

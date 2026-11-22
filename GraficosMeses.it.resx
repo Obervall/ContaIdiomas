@@ -127,13 +127,13 @@
     <value>Aree</value>
   </data>
   <data name="TsBtnAreas.ToolTipText" xml:space="preserve">
-    <value>Carte di tipo di area</value>
+    <value>Grafici ad area</value>
   </data>
   <data name="TsBtnLineas.Text" xml:space="preserve">
     <value>Linee</value>
   </data>
   <data name="TsBtnLineas.ToolTipText" xml:space="preserve">
-    <value>Grafici dei tipi di linea</value>
+    <value>Grafici a linee</value>
   </data>
   <data name="TsBtnPastel.Text" xml:space="preserve">
     <value>Torta</value>
@@ -148,13 +148,13 @@
     <value>ToolStrip1</value>
   </data>
   <data name="Chart1.Text" xml:space="preserve">
-    <value>Grafico 1</value>
+    <value>Chart1</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Grafica</value>
+    <value>Grafici</value>
   </data>
   <data name="Abril" xml:space="preserve">
-    <value>April-</value>
+    <value>Aprile-</value>
   </data>
   <data name="Agosto" xml:space="preserve">
     <value>Agosto-</value>
@@ -178,10 +178,10 @@
     <value>Marzo-</value>
   </data>
   <data name="Mayo" xml:space="preserve">
-    <value>May-</value>
+    <value>Maggio-</value>
   </data>
   <data name="Mes" xml:space="preserve">
-    <value>Mese -</value>
+    <value>Mese-</value>
   </data>
   <data name="Noviembre" xml:space="preserve">
     <value>Novembre-</value>
@@ -193,6 +193,6 @@
     <value>Settembre-</value>
   </data>
   <data name="TituloGrafico" xml:space="preserve">
-    <value>Grafici per mesi</value>
+    <value>Grafici mensili</value>
   </data>
 </root>

@@ -121,37 +121,37 @@
     <value>Beschreibung:</value>
   </data>
   <data name="Label2.Text" xml:space="preserve">
-    <value>Bezeichnung:</value>
+    <value>Kategorie:</value>
   </data>
   <data name="GroupBox1.Text" xml:space="preserve">
-    <value>Rechnungslegungskonzepte: </value>
+    <value>Buchungskategorien: </value>
   </data>
   <data name="BtnCancelar.Text" xml:space="preserve">
     <value>Abbrechen</value>
   </data>
   <data name="BtnAceptar.Text" xml:space="preserve">
-    <value>Speichern und beenden</value>
+    <value>Speichern und schließen</value>
   </data>
   <data name="GBoxDistribucion.Text" xml:space="preserve">
     <value>Budgetaufteilung: </value>
   </data>
   <data name="RdbMensual.Text" xml:space="preserve">
-    <value>Verteilen Sie unterschiedliche Mengen pro Monat.</value>
+    <value>Für jeden Monat einen eigenen Betrag festlegen.</value>
   </data>
   <data name="RdbAnual.Text" xml:space="preserve">
-    <value>Verteilen Sie die Jahresmenge zu gleichen Teilen auf jeden Monat.</value>
+    <value>Jahresbetrag gleichmäßig auf alle Monate verteilen.</value>
   </data>
   <data name="GBoxAnual.Text" xml:space="preserve">
-    <value>Jährliche Verteilung:</value>
+    <value>Jahresaufteilung:</value>
   </data>
   <data name="Label16.Text" xml:space="preserve">
     <value>€</value>
   </data>
   <data name="Label15.Text" xml:space="preserve">
-    <value>Insgesamt pro Jahr:</value>
+    <value>Jahressumme:</value>
   </data>
   <data name="TxtAnual.Text" xml:space="preserve">
-    <value>0:00</value>
+    <value>0,00</value>
   </data>
   <data name="Label1.Text" xml:space="preserve">
     <value>Januar:</value>
@@ -190,43 +190,43 @@
     <value>Dezember:</value>
   </data>
   <data name="TxtEnero.Text" xml:space="preserve">
-    <value>0:00</value>
+    <value>0,00</value>
   </data>
   <data name="TxtFebrero.Text" xml:space="preserve">
-    <value>0:00</value>
+    <value>0,00</value>
   </data>
   <data name="TxtMarzo.Text" xml:space="preserve">
-    <value>0:00</value>
+    <value>0,00</value>
   </data>
   <data name="TxtAbril.Text" xml:space="preserve">
-    <value>0:00</value>
+    <value>0,00</value>
   </data>
   <data name="TxtMayo.Text" xml:space="preserve">
-    <value>0:00</value>
+    <value>0,00</value>
   </data>
   <data name="TxtJunio.Text" xml:space="preserve">
-    <value>0:00</value>
+    <value>0,00</value>
   </data>
   <data name="TxtJulio.Text" xml:space="preserve">
-    <value>0:00</value>
+    <value>0,00</value>
   </data>
   <data name="TxtAgosto.Text" xml:space="preserve">
-    <value>0:00</value>
+    <value>0,00</value>
   </data>
   <data name="TxtSeptiembre.Text" xml:space="preserve">
-    <value>0:00</value>
+    <value>0,00</value>
   </data>
   <data name="TxtOctubre.Text" xml:space="preserve">
-    <value>0:00</value>
+    <value>0,00</value>
   </data>
   <data name="TxtNoviembre.Text" xml:space="preserve">
-    <value>0:00</value>
+    <value>0,00</value>
   </data>
   <data name="TxtDiciembre.Text" xml:space="preserve">
-    <value>0:00</value>
+    <value>0,00</value>
   </data>
   <data name="GBoxMensual.Text" xml:space="preserve">
-    <value>Monatliche Verteilung:</value>
+    <value>Monatsaufteilung:</value>
   </data>
   <data name="Label28.Text" xml:space="preserve">
     <value>€</value>
@@ -265,31 +265,31 @@
     <value>€</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Einführung des Kostenvoranschlags nach Buchhaltungskonzepten</value>
+    <value>Budgets nach Kategorie festlegen</value>
   </data>
   <data name="AñadeEditaBorraCC" xml:space="preserve">
-    <value>Buchhaltungskonzepte hinzufügen, bearbeiten, löschen oder konsultieren</value>
+    <value>Buchungskategorien hinzufügen, bearbeiten, löschen oder anzeigen</value>
   </data>
   <data name="RadioAnual" xml:space="preserve">
-    <value>Mit dieser Auswahl geben Sie eine Menge ein 
-im Jährlichen Gesamtpaket und wird gleichmäßig auf alle Monate verteilt</value>
+    <value>Geben Sie einen Betrag unter Jahressumme ein.
+Er wird gleichmäßig auf alle Monate verteilt.</value>
   </data>
   <data name="RadioMensual" xml:space="preserve">
-    <value>Mit dieser Auswahl geben Sie für jeden Monat einen Betrag in die Kästchen ein</value>
+    <value>Für jeden Monat einen Betrag eingeben</value>
   </data>
   <data name="SeleccionarConcepto" xml:space="preserve">
-    <value>Wählen Sie den Buchhaltungsposten aus, um das Budget zu definieren</value>
+    <value>Kategorie für dieses Budget auswählen</value>
   </data>
   <data name="TotalAnual" xml:space="preserve">
-    <value>Hier kommt die budgetierte Jahressumme ins Spiel, die monatlich ausgezahlt wird</value>
+    <value>Jahresbudget eingeben, das auf die Monate verteilt wird</value>
   </data>
   <data name="SelecionarCC" xml:space="preserve">
-    <value>Bitte wählen Sie einen Buchhaltungsposten aus</value>
+    <value>Wählen Sie eine Buchungskategorie aus</value>
   </data>
   <data name="TxtMensual" xml:space="preserve">
-    <value>Geben Sie den budgetierten Betrag für diesen Monat ein</value>
+    <value>Budgetbetrag für diesen Monat eingeben</value>
   </data>
   <data name="PresupuestoGuardado" xml:space="preserve">
-    <value>Budget korrekt gespart</value>
+    <value>Budget gespeichert</value>
   </data>
 </root>

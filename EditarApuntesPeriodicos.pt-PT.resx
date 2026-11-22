@@ -118,31 +118,31 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="LblEditando.Text" xml:space="preserve">
-    <value>EDITANDO ENTRADA CONTÁBIL</value>
+    <value>EDIÇÃO DE MOVIMENTO</value>
   </data>
   <data name="Label7.Text" xml:space="preserve">
     <value>€</value>
   </data>
   <data name="Label6.Text" xml:space="preserve">
-    <value>Observação:</value>
+    <value>Nota:</value>
   </data>
   <data name="Label5.Text" xml:space="preserve">
     <value>Conta:</value>
   </data>
   <data name="Label4.Text" xml:space="preserve">
-    <value>Quantia:</value>
+    <value>Montante:</value>
   </data>
   <data name="Label3.Text" xml:space="preserve">
     <value>Descrição:</value>
   </data>
   <data name="Label2.Text" xml:space="preserve">
-    <value>Conceito:</value>
+    <value>Categoria:</value>
   </data>
   <data name="Label1.Text" xml:space="preserve">
     <value>Data:</value>
   </data>
   <data name="GroupBox1.Text" xml:space="preserve">
-    <value>Nota Dados: </value>
+    <value>Dados do movimento: </value>
   </data>
   <data name="BtnCancelar.Text" xml:space="preserve">
     <value>Cancelar</value>
@@ -151,21 +151,21 @@
     <value>Eliminar</value>
   </data>
   <data name="BtnAceptar.Text" xml:space="preserve">
-    <value>Aceitar</value>
+    <value>OK</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Editar notas periódicas</value>
+    <value>Editar movimentos recorrentes</value>
   </data>
   <data name="RegistroApuntePeriódicoBorrado" xml:space="preserve">
-    <value>Registro de Nota Periódica, Excluído!!!</value>
+    <value>Movimento recorrente eliminado!</value>
   </data>
   <data name="SeguroEliminarRegistro" xml:space="preserve">
-    <value>Você tem certeza de que vai deletar a Entrada Periódica selecionada?</value>
+    <value>Eliminar o movimento recorrente selecionado?</value>
   </data>
   <data name="LblEliminando" xml:space="preserve">
-    <value>APAGUE A NOTA PERIÓDICA!!</value>
+    <value>ELIMINAR MOVIMENTO RECORRENTE!</value>
   </data>
   <data name="ErrorEliminarApuntePeriodico" xml:space="preserve">
-    <value>Erro ao excluir uma entrada periódica</value>
+    <value>Não foi possível eliminar o movimento recorrente</value>
   </data>
 </root>

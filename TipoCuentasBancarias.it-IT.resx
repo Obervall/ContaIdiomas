@@ -121,28 +121,28 @@
     <value>Record</value>
   </data>
   <data name="Label1.Text" xml:space="preserve">
-    <value>Reg.:</value>
+    <value>Rec.:</value>
   </data>
   <data name="GroupBox2.Text" xml:space="preserve">
-    <value>Edizione</value>
+    <value>Modifica</value>
   </data>
   <data name="GroupBox3.Text" xml:space="preserve">
-    <value>Rapporti</value>
+    <value>Report</value>
   </data>
   <data name="BtnSalir.Text" xml:space="preserve">
-    <value>Esci</value>
+    <value>Chiudi</value>
   </data>
   <data name="GroupBox8.Text" xml:space="preserve">
     <value>Navigazione</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Tipizzazione dei conti bancari</value>
+    <value>Tipo di conto bancario</value>
   </data>
   <data name="CmbTipoConcepto.Items" xml:space="preserve">
-    <value>SPESE</value>
+    <value>USCITA</value>
   </data>
   <data name="CmbTipoConcepto.Items1" xml:space="preserve">
-    <value>REDDITO</value>
+    <value>ENTRATA</value>
   </data>
   <data name="CmbTipoConcepto.Items2" xml:space="preserve">
     <value>SPECIALE</value>
@@ -157,24 +157,24 @@
     <value>Errore nella verifica dell'integrità dei dati</value>
   </data>
   <data name="GroupBox4.Text" xml:space="preserve">
-    <value>Concetto di tipo</value>
+    <value>Tipo di categoria</value>
   </data>
   <data name="Label3.Text" xml:space="preserve">
     <value>Tipo:</value>
   </data>
   <data name="NoSePuedeEliminar" xml:space="preserve">
-    <value>Impossibile eliminare il tipo</value>
+    <value>Il tipo non può essere eliminato</value>
   </data>
   <data name="PorqueAsignado" xml:space="preserve">
-    <value>Perché è stato assegnato</value>
+    <value>Perché ha Assegnato</value>
   </data>
   <data name="SeguroEliminar" xml:space="preserve">
-    <value>Sei sicuro di rimuovere il tipo di conto bancario</value>
+    <value>Sei sicuro di voler eliminare il Tipo di Conto Bancario?</value>
   </data>
   <data name="SeleccionarTipo" xml:space="preserve">
-    <value>Seleziona un tipo di account dalla lista.</value>
+    <value>Seleziona un tipo di account dall'elenco.</value>
   </data>
   <data name="TituloReporte" xml:space="preserve">
-    <value>Elenco Tipo di Conti Bancari</value>
+    <value>Elenco dei tipi di conti bancari</value>
   </data>
 </root>

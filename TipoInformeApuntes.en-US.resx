@@ -118,51 +118,51 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="RadioButton5.Text" xml:space="preserve">
-    <value>Grouped by Checked Items</value>
+    <value>Group by selected categories</value>
   </data>
   <data name="RadioButton4.Text" xml:space="preserve">
-    <value>Agrupado por Fechas</value>
+    <value>Grouped by Dates</value>
   </data>
   <data name="RadioButton3.Text" xml:space="preserve">
-    <value>Agrupado por Cuentas</value>
+    <value>Grouped by Accounts</value>
   </data>
   <data name="RadioButton2.Text" xml:space="preserve">
-    <value>Agrupado por Conceptos</value>
+    <value>Group by category</value>
   </data>
   <data name="RadioButton1.Text" xml:space="preserve">
-    <value>Detallando Todos los movimientos</value>
+    <value>Detailing All moves</value>
   </data>
   <data name="GroupBox1.Text" xml:space="preserve">
-    <value>Seleccionar el Tipo de Informe</value>
+    <value>Select the Report Type</value>
   </data>
   <data name="BtnAceptar.Text" xml:space="preserve">
-    <value>Aceptar</value>
+    <value>OK</value>
   </data>
   <data name="BtnCancelar.Text" xml:space="preserve">
-    <value>Cancelar</value>
+    <value>Cancel</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Tipo de Informe Apuntes Contables</value>
+    <value>Entry report type</value>
   </data>
   <data name="ListadoCompleto" xml:space="preserve">
-    <value>Complete list.</value>
+    <value>Complete List.</value>
   </data>
   <data name="ListadoConceptos" xml:space="preserve">
-    <value>List by Concepts.</value>
+    <value>Report by category.</value>
   </data>
   <data name="ListadoCuentas" xml:space="preserve">
-    <value>Listing by Accounts.</value>
+    <value>List by Accounts.</value>
   </data>
   <data name="ListadoFechas" xml:space="preserve">
     <value>List by Dates.</value>
   </data>
   <data name="ListadoConceptosChequeados" xml:space="preserve">
-    <value>List with Miscellaneous Checked Concepts.</value>
+    <value>Report for selected categories.</value>
   </data>
   <data name="ListadoFechasConceptosChequeados" xml:space="preserve">
-    <value>List by Dates of Miscellaneously Checked Concepts.</value>
+    <value>Report by date for selected categories.</value>
   </data>
   <data name="ListadoCuentasConceptosChequeados" xml:space="preserve">
-    <value>List by Miscellaneously Checked Concept Accounts.</value>
+    <value>Report by account for selected categories.</value>
   </data>
 </root>

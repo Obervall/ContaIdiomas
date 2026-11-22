@@ -118,7 +118,7 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="Label1.Text" xml:space="preserve">
-    <value>Etichetta1</value>
+    <value>Label1</value>
   </data>
   <data name="RadioButton9.Text" xml:space="preserve">
     <value>Grafico del Mese 3D</value>
@@ -127,36 +127,36 @@
     <value>Tabella delle date 3D</value>
   </data>
   <data name="RadioButton7.Text" xml:space="preserve">
-    <value>Grafico 3D dei Conti Bancari</value>
+    <value>Grafico del conto bancario 3D</value>
   </data>
   <data name="RadioButton6.Text" xml:space="preserve">
-    <value>Grafico di 3D Accounting Concepts</value>
+    <value>Grafico 3D per categoria</value>
   </data>
   <data name="RadioButton5.Text" xml:space="preserve">
-    <value>Classifica di ......</value>
+    <value>Classifica per ......</value>
   </data>
   <data name="RadioButton4.Text" xml:space="preserve">
     <value>Classifica per mesi</value>
   </data>
   <data name="RadioButton3.Text" xml:space="preserve">
-    <value>Tabella delle date</value>
+    <value>Grafico per data</value>
   </data>
   <data name="RadioButton2.Text" xml:space="preserve">
-    <value>Grafico dei conti bancari</value>
+    <value>Grafico per conto bancario</value>
   </data>
   <data name="RadioButton1.Text" xml:space="preserve">
-    <value>Grafico per Elementi Contabili</value>
+    <value>Grafico per categoria contabile</value>
   </data>
   <data name="GroupBox1.Text" xml:space="preserve">
-    <value>Seleziona il tipo di tabella che desideri</value>
+    <value>Seleziona il tipo di grafico che desideri</value>
   </data>
   <data name="BtnAceptar.Text" xml:space="preserve">
-    <value>Accetta</value>
+    <value>OK</value>
   </data>
   <data name="BtnCancelar.Text" xml:space="preserve">
-    <value>Cancella</value>
+    <value>Annulla</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Tipo di classifica</value>
+    <value>Tipo di grafico</value>
   </data>
 </root>

@@ -118,7 +118,7 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="Label1.Text" xml:space="preserve">
-    <value>Reg.:</value>
+    <value>Enreg. :</value>
   </data>
   <data name="GroupBox1.Text" xml:space="preserve">
     <value>Enregistrements</value>
@@ -127,10 +127,10 @@
     <value>Édition</value>
   </data>
   <data name="GroupBox3.Text" xml:space="preserve">
-    <value>Information</value>
+    <value>Rapports</value>
   </data>
   <data name="BtnSalir.Text" xml:space="preserve">
-    <value>Sortir</value>
+    <value>Fermer</value>
   </data>
   <data name="CmbTipoConcepto.Items" xml:space="preserve">
     <value>DÉPENSE</value>
@@ -145,10 +145,10 @@
     <value>Type :</value>
   </data>
   <data name="GroupBox4.Text" xml:space="preserve">
-    <value>Notion de type</value>
+    <value>Type de catégorie</value>
   </data>
   <data name="GroupBox8.Text" xml:space="preserve">
-    <value>Déplacer</value>
+    <value>Navigation</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
     <value>Type de compte bancaire</value>
@@ -160,19 +160,19 @@
     <value>Veuillez sélectionner un type de compte dans la liste.</value>
   </data>
   <data name="ErrorVerificarIntegridad" xml:space="preserve">
-    <value>Erreur dans la vérification de l’intégrité des données</value>
+    <value>Erreur lors de la vérification de l’intégrité des données</value>
   </data>
   <data name="NoSePuedeEliminar" xml:space="preserve">
-    <value>Impossible de supprimer le type</value>
+    <value>Le type ne peut pas être supprimé</value>
   </data>
   <data name="PorqueAsignado" xml:space="preserve">
-    <value>Parce qu’elle a été assignée</value>
+    <value>Parce qu’elle a Assigné</value>
   </data>
   <data name="CuentaBancaria" xml:space="preserve">
     <value>dans les comptes bancaires</value>
   </data>
   <data name="SeguroEliminar" xml:space="preserve">
-    <value>Êtes-vous sûr de supprimer le type de compte bancaire</value>
+    <value>Êtes-vous sûr de vouloir supprimer le type de compte bancaire</value>
   </data>
   <data name="ConfirmarBorrado" xml:space="preserve">
     <value>Confirmer la suppression</value>

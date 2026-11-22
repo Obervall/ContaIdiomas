@@ -118,19 +118,19 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="Label2.Text" xml:space="preserve">
-    <value>Texto a filtrar:</value>
+    <value>Texto do filtro:</value>
   </data>
   <data name="Label1.Text" xml:space="preserve">
-    <value>Campo no que filtrar:</value>
+    <value>Campo a filtrar:</value>
   </data>
   <data name="CmbCampos.Items" xml:space="preserve">
     <value>Descrição</value>
   </data>
   <data name="GroupBox1.Text" xml:space="preserve">
-    <value>Informação de Filtro: </value>
+    <value>Dados do filtro: </value>
   </data>
   <data name="BtnAceptar.Text" xml:space="preserve">
-    <value>Aceitar</value>
+    <value>OK</value>
   </data>
   <data name="BtnCancelar.Text" xml:space="preserve">
     <value>Cancelar</value>
@@ -139,7 +139,7 @@
     <value>Manter os outros filtros</value>
   </data>
   <data name="GroupBox2.Text" xml:space="preserve">
-    <value>Opções de Filtrado</value>
+    <value>Opções de filtragem</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
     <value>Filtro F5</value>

@@ -118,7 +118,7 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="LblEditando.Text" xml:space="preserve">
-    <value>BEARBEITUNG DES BUCHHALTUNGSEINTRAGS</value>
+    <value>BUCHUNG BEARBEITEN</value>
   </data>
   <data name="Label7.Text" xml:space="preserve">
     <value>€</value>
@@ -136,57 +136,57 @@
     <value>Beschreibung:</value>
   </data>
   <data name="Label2.Text" xml:space="preserve">
-    <value>Konzept:</value>
+    <value>Kategorie:</value>
   </data>
   <data name="Label1.Text" xml:space="preserve">
     <value>Datum:</value>
   </data>
   <data name="GroupBox1.Text" xml:space="preserve">
-    <value>Hinweisdaten: </value>
+    <value>Buchungsdaten: </value>
   </data>
   <data name="BtnCancelar.Text" xml:space="preserve">
     <value>Abbrechen</value>
   </data>
   <data name="BtnEliminar.Text" xml:space="preserve">
-    <value>Beseitigen</value>
+    <value>Löschen</value>
   </data>
   <data name="BtnAceptar.Text" xml:space="preserve">
-    <value>Buchen</value>
+    <value>OK</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Notizen bearbeiten</value>
+    <value>Buchungen bearbeiten</value>
   </data>
   <data name="LblEliminando" xml:space="preserve">
-    <value>BUCHHALTUNGSEINTRAG LÖSCHEN!!</value>
+    <value>BUCHUNG LÖSCHEN!</value>
   </data>
   <data name="MsgBoxRegistroBorrado" xml:space="preserve">
-    <value>Buchhaltungsbuchhaltung, Löschung der Buchhaltung!!</value>
+    <value>Buchung gelöscht!</value>
   </data>
   <data name="MsgBoxErrorEliminarRegistro" xml:space="preserve">
-    <value>Fehler beim Löschen des Buchhaltungseintrags</value>
+    <value>Buchung konnte nicht gelöscht werden</value>
   </data>
   <data name="MsgBoxNoHayImporte" xml:space="preserve">
-    <value>Es gibt KEINEN Betrag im Betrag</value>
+    <value>Kein Betrag eingegeben</value>
   </data>
   <data name="MsgBoxErrorInsertar" xml:space="preserve">
-    <value>Fehlerverarbeitung des Eintrags</value>
+    <value>Buchung konnte nicht verarbeitet werden</value>
   </data>
   <data name="ToolTipSeleccionarCuenta" xml:space="preserve">
-    <value>Wählen Sie das Konto aus, auf das sich der Eintrag bezieht</value>
+    <value>Konto für diese Buchung auswählen</value>
   </data>
   <data name="ToolTipSeleccionarDescripcion" xml:space="preserve">
-    <value>Geben Sie eine Beschreibung für den Eintrag ein</value>
+    <value>Beschreibung für diese Buchung eingeben</value>
   </data>
   <data name="ToolTipIngresarImporte" xml:space="preserve">
-    <value>Höhe des Eintrags</value>
+    <value>Buchungsbetrag</value>
   </data>
   <data name="ToolTipSeleccionarConcepto" xml:space="preserve">
-    <value>Wählen Sie das Konzept aus, auf das sich die Notiz bezieht</value>
+    <value>Kategorie für diese Buchung auswählen</value>
   </data>
   <data name="MsgBoxEliminarApunte" xml:space="preserve">
-    <value>Bist du sicher, dass du den ausgewählten Buchhaltungseintrag löschst?</value>
+    <value>Ausgewählte Buchung löschen?</value>
   </data>
   <data name="ToolTipModificaImporte" xml:space="preserve">
-    <value>Betrag ändern, wenn es -ist, gib in + ein, der Typ ist verantwortlich für Zeichen ändern</value>
+    <value>Auch bei einem negativen Betrag (-) einen positiven Betrag (+) eingeben. Der Typ bestimmt das Vorzeichen.</value>
   </data>
 </root>

@@ -121,72 +121,72 @@
     <value>€</value>
   </data>
   <data name="Label6.Text" xml:space="preserve">
-    <value>Note:</value>
+    <value>Note :</value>
   </data>
   <data name="Label5.Text" xml:space="preserve">
-    <value>Compte:</value>
+    <value>Compte :</value>
   </data>
   <data name="Label4.Text" xml:space="preserve">
-    <value>Montant:</value>
+    <value>Montant :</value>
   </data>
   <data name="Label3.Text" xml:space="preserve">
-    <value>Description:</value>
+    <value>Description :</value>
   </data>
   <data name="Label2.Text" xml:space="preserve">
-    <value>Concept:</value>
+    <value>Catégorie :</value>
   </data>
   <data name="Label1.Text" xml:space="preserve">
-    <value>Date:</value>
+    <value>Date :</value>
   </data>
   <data name="GroupBox1.Text" xml:space="preserve">
-    <value>Datos del Origen del Traspaso: </value>
+    <value>Origine du virement : </value>
   </data>
   <data name="BtnCancelar.Text" xml:space="preserve">
     <value>Annuler</value>
   </data>
   <data name="BtnAceptar.Text" xml:space="preserve">
-    <value>Accepter</value>
+    <value>OK</value>
   </data>
   <data name="Label10.Text" xml:space="preserve">
-    <value>Compte:</value>
+    <value>Compte :</value>
   </data>
   <data name="Label14.Text" xml:space="preserve">
-    <value>Date:</value>
+    <value>Date :</value>
   </data>
   <data name="GroupBox2.Text" xml:space="preserve">
-    <value>Datos del Destino del Traspaso: </value>
+    <value>Destination du virement : </value>
   </data>
   <data name="$this.Text" xml:space="preserve">
     <value>Virement entre comptes</value>
   </data>
   <data name="SeleccionarCuentaOrigen" xml:space="preserve">
-    <value>Sélectionnez le compte source</value>
+    <value>Sélectionnez le compte à débiter</value>
   </data>
   <data name="SeleccionarCuentaDestino" xml:space="preserve">
-    <value>Sélectionnez le compte de destination</value>
+    <value>Sélectionnez le compte à créditer</value>
   </data>
   <data name="ImporteApunte" xml:space="preserve">
-    <value>Nombre de l’entrée</value>
+    <value>Montant de l’écriture</value>
   </data>
   <data name="IntroDescripcion" xml:space="preserve">
-    <value>Entrez une description pour l’entrée</value>
+    <value>Saisissez une description pour cette écriture</value>
   </data>
   <data name="ToolTipSeleccionarConcepto" xml:space="preserve">
-    <value>Sélectionnez le concept auquel la note fait référence</value>
+    <value>Sélectionnez la catégorie de cette écriture</value>
   </data>
   <data name="RegistroOrigenGrabadoCorrectamente" xml:space="preserve">
-    <value>Enregistrement de la source, correctement enregistré</value>
+    <value>Écriture de débit enregistrée</value>
   </data>
   <data name="RegistroDestinoGrabadoCorrectamente" xml:space="preserve">
-    <value>Enregistrement de la destination, correctement enregistré</value>
+    <value>Écriture de crédit enregistrée</value>
   </data>
   <data name="NoHayImporte" xml:space="preserve">
-    <value>Il n’y a PAS de montant dans le montant</value>
+    <value>Aucun montant saisi</value>
   </data>
   <data name="DescripcionVacia" xml:space="preserve">
-    <value>Description NE PEUT PAS être Vide</value>
+    <value>La description est obligatoire</value>
   </data>
   <data name="CuentasDiferentes" xml:space="preserve">
-    <value>Les comptes source et destination doivent être différents</value>
+    <value>Les comptes à débiter et à créditer doivent être différents</value>
   </data>
 </root>

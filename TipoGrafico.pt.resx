@@ -118,37 +118,37 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="RadioButton9.Text" xml:space="preserve">
-    <value>Gráfico Mensal 3D</value>
+    <value>Gráfico do Mês 3D</value>
   </data>
   <data name="RadioButton8.Text" xml:space="preserve">
-    <value>Gráfico de data 3D</value>
+    <value>Gráfico de Datas 3D</value>
   </data>
   <data name="RadioButton7.Text" xml:space="preserve">
-    <value>Gráfico por contas bancárias 3D</value>
+    <value>Gráfico de Conta Bancária 3D</value>
   </data>
   <data name="RadioButton6.Text" xml:space="preserve">
-    <value>Gráfico por conceitos de contabilidade 3D</value>
+    <value>Gráfico 3D por categoria</value>
   </data>
   <data name="RadioButton5.Text" xml:space="preserve">
-    <value>Gráfico por......</value>
+    <value>Gráfico por ......</value>
   </data>
   <data name="RadioButton4.Text" xml:space="preserve">
-    <value>Gráfico por meses</value>
+    <value>Chart por Meses</value>
   </data>
   <data name="RadioButton3.Text" xml:space="preserve">
-    <value>Gráfico por datas</value>
+    <value>Gráfico por data</value>
   </data>
   <data name="RadioButton2.Text" xml:space="preserve">
-    <value>Gráfico por contas bancárias</value>
+    <value>Gráfico por conta bancária</value>
   </data>
   <data name="RadioButton1.Text" xml:space="preserve">
-    <value>Gráfico por Conceitos Contábeis</value>
+    <value>Gráfico por categoria contabilística</value>
   </data>
   <data name="GroupBox1.Text" xml:space="preserve">
-    <value>Selecione o tipo de gráfico desejado</value>
+    <value>Selecione o tipo de gráfico que deseja</value>
   </data>
   <data name="BtnAceptar.Text" xml:space="preserve">
-    <value>Aceitar</value>
+    <value>OK</value>
   </data>
   <data name="BtnCancelar.Text" xml:space="preserve">
     <value>Cancelar</value>

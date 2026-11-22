@@ -118,46 +118,46 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="LblNumRegistros.Text" xml:space="preserve">
-    <value>(Non filtré)</value>
+    <value>(Sans filtre)</value>
   </data>
   <data name="GroupBox1.Text" xml:space="preserve">
     <value>Enregistrements</value>
   </data>
   <data name="GroupBox3.Text" xml:space="preserve">
-    <value>Information</value>
+    <value>Rapports</value>
   </data>
   <data name="BtnSalir.Text" xml:space="preserve">
-    <value>Sortir</value>
+    <value>Fermer</value>
   </data>
   <data name="Label3.Text" xml:space="preserve">
-    <value>Concept:</value>
+    <value>Catégorie :</value>
   </data>
   <data name="GroupBox4.Text" xml:space="preserve">
-    <value>Concepts</value>
+    <value>Catégories</value>
   </data>
   <data name="LblDesviacion.Text" xml:space="preserve">
-    <value>Écart annuel :</value>
+    <value>Écart annuel :</value>
   </data>
   <data name="LblObjetivo.Text" xml:space="preserve">
-    <value>Objectif atteint!</value>
+    <value>Objectif atteint !</value>
   </data>
   <data name="GroupBox8.Text" xml:space="preserve">
-    <value>Déplacer</value>
+    <value>Navigation</value>
   </data>
   <data name="GroupBox2.Text" xml:space="preserve">
     <value>Édition</value>
   </data>
   <data name="EliminarPresupuestos" xml:space="preserve">
-    <value>Budgets, suppressions !!</value>
+    <value>Budgets supprimés !</value>
   </data>
   <data name="EliminarPresupuestosError" xml:space="preserve">
-    <value>Erreur lors de la suppression des budgets liés à l’élément comptable</value>
+    <value>Impossible de supprimer les budgets de cette catégorie</value>
   </data>
   <data name="Label1.Text" xml:space="preserve">
-    <value>Reg.:</value>
+    <value>Enreg. :</value>
   </data>
   <data name="Concepto" xml:space="preserve">
-    <value>Concept</value>
+    <value>Catégorie</value>
   </data>
   <data name="Mes" xml:space="preserve">
     <value>Mois</value>
@@ -166,70 +166,70 @@
     <value>Budget</value>
   </data>
   <data name="NoLogrado" xml:space="preserve">
-    <value>Objectif NON atteint !</value>
+    <value>Objectif non atteint !</value>
   </data>
   <data name="DesviacionAhorro" xml:space="preserve">
-    <value>Déviation (économies)</value>
+    <value>Écart (économies)</value>
   </data>
   <data name="EstrucGastos" xml:space="preserve">
-    <value>2. STRUCTURE DES DÉPENSES</value>
+    <value>2. RÉPARTITION DES DÉPENSES</value>
   </data>
   <data name="InformeFiltrado" xml:space="preserve">
-    <value>ÉTAT DE LA PERFORMANCE BUDGÉTAIRE FILTRÉE</value>
+    <value>SUIVI BUDGÉTAIRE (FILTRÉ)</value>
   </data>
   <data name="InformeSinFiltrar" xml:space="preserve">
-    <value>DÉCLARATION DE PERFORMANCE BUDGÉTAIRE</value>
+    <value>SUIVI BUDGÉTAIRE</value>
   </data>
   <data name="EstrucIngresos" xml:space="preserve">
-    <value>1. STRUCTURE DES REVENUS</value>
+    <value>1. RÉPARTITION DES REVENUS</value>
   </data>
   <data name="Desviacion" xml:space="preserve">
-    <value>Déviation</value>
+    <value>Écart</value>
   </data>
   <data name="NoHayIngresos" xml:space="preserve">
-    <value>Aucun mouvement de revenus n’a été enregistré</value>
+    <value>Aucun revenu enregistré</value>
   </data>
   <data name="TotalIngresos" xml:space="preserve">
     <value>TOTAL DES REVENUS</value>
   </data>
   <data name="NoHayGastos" xml:space="preserve">
-    <value>Aucun mouvement de dépenses n’a été enregistré</value>
+    <value>Aucune dépense enregistrée</value>
   </data>
   <data name="TotalGastos" xml:space="preserve">
-    <value>DÉPENSES TOTALES</value>
+    <value>TOTAL DES DÉPENSES</value>
   </data>
   <data name="ResultadoNeto" xml:space="preserve">
-    <value>BÉNÉFICE NET POUR LA PÉRIODE (Revenus - Dépenses)</value>
+    <value>RÉSULTAT NET DE LA PÉRIODE (Revenus - Dépenses)</value>
   </data>
   <data name="ResultadoRealNeto" xml:space="preserve">
-    <value>Bénéfice net effectif</value>
+    <value>Résultat net réel</value>
   </data>
   <data name="ResultadoPresupuestadoNeto" xml:space="preserve">
-    <value>Bénéfice net budgété</value>
+    <value>Résultat net prévu</value>
   </data>
   <data name="DesviacionGlobal" xml:space="preserve">
-    <value>DÉVIATION GLOBALE COMPLÈTE</value>
+    <value>ÉCART GLOBAL</value>
   </data>
   <data name="PreguntaEliminarPresupuesto" xml:space="preserve">
-    <value>Êtes-vous sûr de supprimer le budget de l’élément sélectionné pour cet exercice ?</value>
+    <value>Supprimer le budget de la catégorie sélectionnée pour cet exercice ?</value>
   </data>
   <data name="TituloEliminarPresupuesto" xml:space="preserve">
     <value>Supprimer le budget</value>
   </data>
   <data name="PresupuestosBorradosExito" xml:space="preserve">
-    <value>Enregistrements dans les budgets supprimés avec succès</value>
+    <value>Enregistrements budgétaires supprimés</value>
   </data>
   <data name="ErrorEliminarPresupuestos" xml:space="preserve">
-    <value>Oubli de supprimer les enregistrements dans les budgets</value>
+    <value>Impossible de supprimer les enregistrements budgétaires</value>
   </data>
   <data name="LblMontoDesviacion.Text" xml:space="preserve">
-    <value>LbAmountÉcart</value>
+    <value>LblMontoDesviacion</value>
   </data>
   <data name="Label2.Text" xml:space="preserve">
     <value>=</value>
   </data>
   <data name="DesviacionParcial" xml:space="preserve">
-    <value>Déviation partielle jusqu’à</value>
+    <value>Écart jusqu’à</value>
   </data>
   <data name="Mes_1" xml:space="preserve">
     <value>Janvier</value>

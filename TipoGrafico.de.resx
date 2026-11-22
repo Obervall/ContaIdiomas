@@ -118,37 +118,37 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="RadioButton9.Text" xml:space="preserve">
-    <value>Grafik nach Monaten 3D</value>
+    <value>3D-Monatsdiagramm</value>
   </data>
   <data name="RadioButton8.Text" xml:space="preserve">
-    <value>Grafik nach 3D-Datumsangaben</value>
+    <value>3D-Datumsdiagramm</value>
   </data>
   <data name="RadioButton7.Text" xml:space="preserve">
-    <value>Grafik nach Bankkonten 3D</value>
+    <value>3D-Bankkontodiagramm</value>
   </data>
   <data name="RadioButton6.Text" xml:space="preserve">
-    <value>Grafik nach 3D-Buchhaltungskonzepten</value>
+    <value>3D-Diagramm nach Kategorie</value>
   </data>
   <data name="RadioButton5.Text" xml:space="preserve">
-    <value>Grafik von ......</value>
+    <value>Diagramm nach ......</value>
   </data>
   <data name="RadioButton4.Text" xml:space="preserve">
-    <value>Grafik nach Monaten</value>
+    <value>Diagramm nach Monaten</value>
   </data>
   <data name="RadioButton3.Text" xml:space="preserve">
-    <value>Grafik nach Datum</value>
+    <value>Diagramm nach Datum</value>
   </data>
   <data name="RadioButton2.Text" xml:space="preserve">
-    <value>Grafik nach Bankkonten</value>
+    <value>Diagramm nach Bankkonto</value>
   </data>
   <data name="RadioButton1.Text" xml:space="preserve">
-    <value>Grafik nach Buchhaltungskonzepten</value>
+    <value>Diagramm nach Buchungskategorie</value>
   </data>
   <data name="GroupBox1.Text" xml:space="preserve">
-    <value>Wählen Sie den gewünschten Diagrammtyp</value>
+    <value>Wählen Sie den gewünschten Diagrammtyp aus</value>
   </data>
   <data name="BtnAceptar.Text" xml:space="preserve">
-    <value>Ok</value>
+    <value>OK</value>
   </data>
   <data name="BtnCancelar.Text" xml:space="preserve">
     <value>Abbrechen</value>

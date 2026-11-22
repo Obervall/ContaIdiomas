@@ -118,75 +118,75 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="LblEditando.Text" xml:space="preserve">
-    <value>MODIFICATION DE L’ENTRÉE COMPTABLE</value>
+    <value>MODIFICATION D’UNE ÉCRITURE</value>
   </data>
   <data name="Label7.Text" xml:space="preserve">
     <value>€</value>
   </data>
   <data name="Label6.Text" xml:space="preserve">
-    <value>Note:</value>
+    <value>Note :</value>
   </data>
   <data name="Label5.Text" xml:space="preserve">
-    <value>Compte:</value>
+    <value>Compte :</value>
   </data>
   <data name="Label4.Text" xml:space="preserve">
-    <value>Montant:</value>
+    <value>Montant :</value>
   </data>
   <data name="Label3.Text" xml:space="preserve">
-    <value>Description:</value>
+    <value>Description :</value>
   </data>
   <data name="Label2.Text" xml:space="preserve">
-    <value>Concept:</value>
+    <value>Catégorie :</value>
   </data>
   <data name="Label1.Text" xml:space="preserve">
-    <value>Date:</value>
+    <value>Date :</value>
   </data>
   <data name="GroupBox1.Text" xml:space="preserve">
-    <value>Remarque Données: </value>
+    <value>Détails de l’écriture : </value>
   </data>
   <data name="BtnCancelar.Text" xml:space="preserve">
     <value>Annuler</value>
   </data>
   <data name="BtnEliminar.Text" xml:space="preserve">
-    <value>Éliminer</value>
+    <value>Supprimer</value>
   </data>
   <data name="BtnAceptar.Text" xml:space="preserve">
-    <value>Accepter</value>
+    <value>OK</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
     <value>Modifier les écritures</value>
   </data>
   <data name="LblEliminando" xml:space="preserve">
-    <value>SUPPRIME L’ENTRÉE COMPTABLE !!</value>
+    <value>SUPPRIMER L’ÉCRITURE !</value>
   </data>
   <data name="MsgBoxRegistroBorrado" xml:space="preserve">
-    <value>Enregistrement comptable, suppression !!</value>
+    <value>Écriture supprimée !</value>
   </data>
   <data name="MsgBoxErrorEliminarRegistro" xml:space="preserve">
-    <value>Erreur lors de la suppression d’un enregistrement d’entrée comptable</value>
+    <value>Impossible de supprimer l’écriture</value>
   </data>
   <data name="MsgBoxNoHayImporte" xml:space="preserve">
-    <value>Il n’y a PAS de montant dans le montant</value>
+    <value>Aucun montant saisi</value>
   </data>
   <data name="MsgBoxErrorInsertar" xml:space="preserve">
-    <value>Traitement des erreurs de l’entrée</value>
+    <value>Impossible de traiter l’écriture</value>
   </data>
   <data name="ToolTipSeleccionarCuenta" xml:space="preserve">
-    <value>Sélectionnez le compte auquel l’entrée fait référence</value>
+    <value>Sélectionnez le compte de cette écriture</value>
   </data>
   <data name="ToolTipSeleccionarDescripcion" xml:space="preserve">
-    <value>Entrez une description pour l’entrée</value>
+    <value>Saisissez une description pour cette écriture</value>
   </data>
   <data name="ToolTipIngresarImporte" xml:space="preserve">
-    <value>Nombre de l’entrée</value>
+    <value>Montant de l’écriture</value>
   </data>
   <data name="ToolTipSeleccionarConcepto" xml:space="preserve">
-    <value>Sélectionnez le concept auquel la note fait référence</value>
+    <value>Sélectionnez la catégorie de cette écriture</value>
   </data>
   <data name="MsgBoxEliminarApunte" xml:space="preserve">
-    <value>Êtes-vous sûr de supprimer l’entrée comptable sélectionnée ?</value>
+    <value>Supprimer l’écriture sélectionnée ?</value>
   </data>
   <data name="ToolTipModificaImporte" xml:space="preserve">
-    <value>Modifier la quantité, si c’est -, taper + le type est responsable de Changer le signe</value>
+    <value>Saisissez un montant positif (+), même s’il est négatif (-). Le type détermine le signe.</value>
   </data>
 </root>

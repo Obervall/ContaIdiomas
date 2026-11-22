@@ -121,69 +121,69 @@
     <value>Record</value>
   </data>
   <data name="LblNumRegistros.Text" xml:space="preserve">
-    <value>(Non filtrato)</value>
+    <value>(Senza filtri)</value>
   </data>
   <data name="Label1.Text" xml:space="preserve">
-    <value>Reg.:</value>
+    <value>Rec.:</value>
   </data>
   <data name="GroupBox2.Text" xml:space="preserve">
-    <value>Edizione</value>
+    <value>Modifica</value>
   </data>
   <data name="GroupBox3.Text" xml:space="preserve">
-    <value>Rapporti</value>
+    <value>Report</value>
   </data>
   <data name="GroupBox4.Text" xml:space="preserve">
-    <value>Resoconti</value>
+    <value>Conti</value>
   </data>
   <data name="Label3.Text" xml:space="preserve">
-    <value>Conteggio:</value>
+    <value>Conto:</value>
   </data>
   <data name="GroupBox5.Text" xml:space="preserve">
-    <value>Concetti</value>
+    <value>Categorie</value>
   </data>
   <data name="Label4.Text" xml:space="preserve">
-    <value>Concetto:</value>
+    <value>Categoria:</value>
   </data>
   <data name="GroupBox6.Text" xml:space="preserve">
     <value>Date</value>
   </data>
   <data name="Label6.Text" xml:space="preserve">
-    <value>Fino a:</value>
+    <value>Al:</value>
   </data>
   <data name="Label5.Text" xml:space="preserve">
-    <value>Da:</value>
+    <value>Dal:</value>
   </data>
   <data name="GroupBox7.Text" xml:space="preserve">
     <value>Totali</value>
   </data>
   <data name="Label9.Text" xml:space="preserve">
-    <value>Bilanciamento:</value>
+    <value>Saldo:</value>
   </data>
   <data name="Label8.Text" xml:space="preserve">
-    <value>Spese:</value>
+    <value>Uscite:</value>
   </data>
   <data name="Label7.Text" xml:space="preserve">
-    <value>Reddito:</value>
+    <value>Entrate:</value>
   </data>
   <data name="GroupBox8.Text" xml:space="preserve">
     <value>Navigazione</value>
   </data>
   <data name="BtnSalir.Text" xml:space="preserve">
-    <value>Esci</value>
+    <value>Chiudi</value>
   </data>
   <data name="LblApuntes.Text" xml:space="preserve">
-    <value>NOTE PERIODICHE</value>
+    <value>MOVIMENTI RICORRENTI</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Note periodiche</value>
+    <value>Movimenti ricorrenti</value>
   </data>
   <data name="EliminarApuntesPeriodicos" xml:space="preserve">
-    <value>Note periodiche cancellate!!</value>
+    <value>Movimenti ricorrenti eliminati!</value>
   </data>
   <data name="EliminarApuntesPeriodicosError" xml:space="preserve">
-    <value>Errore nell'eliminazione delle voci periodiche di diario relative alla voce contabile</value>
+    <value>Impossibile eliminare i movimenti ricorrenti della categoria</value>
   </data>
   <data name="IntroApuPer" xml:space="preserve">
-    <value>Introduzione delle Note periodiche</value>
+    <value>Inserisci movimenti ricorrenti</value>
   </data>
 </root>

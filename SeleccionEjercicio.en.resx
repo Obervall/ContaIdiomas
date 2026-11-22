@@ -118,28 +118,28 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="Label1.Text" xml:space="preserve">
-    <value>Exercise:</value>
+    <value>Accounting year:</value>
   </data>
   <data name="BtnCrearNuevo.Text" xml:space="preserve">
     <value>Create New</value>
   </data>
   <data name="BtnAceptar.Text" xml:space="preserve">
-    <value>&amp;Accept</value>
+    <value>&amp;OK</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Select the Exercise</value>
+    <value>Select accounting year</value>
   </data>
   <data name="MsgIntroEjercicio" xml:space="preserve">
-    <value>Enter the New Fiscal Year</value>
+    <value>Enter the new accounting year</value>
   </data>
   <data name="MsgTituloEjercicio" xml:space="preserve">
-    <value>New Exercise</value>
+    <value>New accounting year</value>
   </data>
   <data name="MsgEjercicioAño" xml:space="preserve">
-    <value>Year Fiscal Year = Current Year</value>
+    <value>Accounting year = Current year</value>
   </data>
   <data name="MsgAvisoAño" xml:space="preserve">
-    <value>The Fiscal Year must be a year between 1900 and 3000</value>
+    <value>The accounting year must be between 1900 and 3000</value>
   </data>
   <data name="MsgExiste" xml:space="preserve">
     <value>There is already a record of the </value>
@@ -151,10 +151,10 @@
     <value>No records exist</value>
   </data>
   <data name="MsgErrorAñadirEjercicio" xml:space="preserve">
-    <value>Error Adding New Exercise </value>
+    <value>Could not add the new accounting year </value>
   </data>
   <data name="MsgErrorBuscarEjercicio" xml:space="preserve">
-    <value>Error Searching for the New Exercise </value>
+    <value>Could not find the new accounting year </value>
   </data>
   <data name="BtnCancelar.Text" xml:space="preserve">
     <value>Cancel</value>

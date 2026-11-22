@@ -118,27 +118,27 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="$this.Text" xml:space="preserve">
-    <value>Schneller Einführungsleitfaden</value>
+    <value>Kurzanleitung</value>
   </data>
   <data name="TextoManualCompleto" xml:space="preserve">
-    <value>Schritt 1: Konzept auswählen
-• a) Wenn das Konzept bereits in den Buchungen gefiltert ist, wird es standardmäßig ausgewählt.
-• b) Klappen Sie die Liste mit dem Pfeil auf und wählen Sie das gewünschte Konzept mit der Maus aus.
-• c) Klicken Sie auf das Feld und geben Sie den ersten Buchstaben ein: Jeder Tastendruck springt zum nächsten Konzept, das mit diesem Buchstaben beginnt. Drücken Sie Enter, wenn das gewünschte Konzept ausgewählt ist.
+    <value>Schritt 1: Kategorie auswählen
+• a) Wenn die Buchungen bereits nach Kategorie gefiltert sind, ist diese Kategorie vorausgewählt.
+• b) Öffnen Sie die Auswahlliste über den Pfeil und wählen Sie mit der Maus eine Kategorie aus.
+• c) Klicken Sie in das Feld und geben Sie den ersten Buchstaben ein. Jeder Tastendruck springt zur nächsten Kategorie mit diesem Anfangsbuchstaben. Bestätigen Sie mit der Eingabetaste.
 Schritt 2: Beschreibung eingeben
-• a) Übernehmen Sie die Standardbeschreibung des ausgewählten Konzepts und drücken Sie Enter, um direkt zum Betrag zu springen.
-• b) Text zur allgemeinen Beschreibung hinzufügen: Wenn der Text im Verlauf existiert, öffnet sich das Suchfeld mit den Treffern. Drücken Sie die Pfeiltaste Nach Unten, um durch die Liste zu navigieren, wählen Sie den gewünschten Eintrag aus und drücken Sie Enter.
-• c) Markieren Sie den gesamten Text, drücken Sie Entf und geben Sie mindestens 3 Buchstaben ein, um das Suchfeld zu öffnen. Navigieren Sie mit der Pfeiltaste Nach Unten, wählen Sie die gewünschte Option aus und drücken Sie Enter.
-• d) Für eine neue Beschreibung geben Sie den gewünschten Text ein und drücken Sie Enter. Das System bittet um Bestätigung zum Hinzufügen; bestätigen Sie mit Ja.
+• a) Übernehmen Sie die Standardbeschreibung der Kategorie und drücken Sie die Eingabetaste, um direkt zum Betrag zu wechseln.
+• b) Ergänzen Sie die Standardbeschreibung. Bei Treffern im Verlauf öffnet sich die Suchliste. Wählen Sie mit der Pfeiltaste nach unten einen Treffer und bestätigen Sie mit der Eingabetaste.
+• c) Markieren Sie den gesamten Text, drücken Sie Entf und geben Sie mindestens 3 Buchstaben ein. Wählen Sie in der Suchliste mit der Pfeiltaste nach unten einen Treffer und bestätigen Sie mit der Eingabetaste.
+• d) Geben Sie eine neue Beschreibung ein und drücken Sie die Eingabetaste. Bestätigen Sie die Rückfrage mit Ja.
 Schritt 3: Betrag eingeben
-• Geben Sie den Betrag ein und drücken Sie Enter.
+• Geben Sie den Betrag ein und drücken Sie die Eingabetaste.
 Schritt 4: Bankkonto auswählen
-• a) Wenn das Bankkonto bereits in den Buchungen gefiltert ist, wird es standardmäßig ausgewählt.
-• b) Klappen Sie die Liste mit dem Pfeil auf und wählen Sie das gewünschte Konto mit der Maus aus.
-• c) Klicken Sie auf das Feld und geben Sie den ersten Buchstaben ein: Jeder Tastendruck springt zum nächsten Konto, das mit diesem Buchstaben beginnt. Drücken Sie Enter, wenn das gewünschte Konto ausgewählt ist.
+• a) Wenn die Buchungen bereits nach Bankkonto gefiltert sind, ist dieses Konto vorausgewählt.
+• b) Öffnen Sie die Auswahlliste über den Pfeil und wählen Sie mit der Maus ein Konto aus.
+• c) Klicken Sie in das Feld und geben Sie den ersten Buchstaben ein. Jeder Tastendruck springt zum nächsten Konto mit diesem Anfangsbuchstaben. Bestätigen Sie mit der Eingabetaste.
 Schritt 5: Buchung abschließen
 • a) Geben Sie bei Bedarf eine Notiz ein.
-• b) Drücken Sie Übernehmen und Weiter, um weitere Buchungen einzugeben, oder Übernehmen und Schließen, um den Vorgang zu beenden.</value>
+• b) Klicken Sie auf Speichern und weiter für eine weitere Buchung oder auf Speichern und schließen, um die Eingabe zu beenden.</value>
   </data>
   <data name="MiCuadroTextoAyuda.Text" xml:space="preserve">
     <value>Textfeld</value>
