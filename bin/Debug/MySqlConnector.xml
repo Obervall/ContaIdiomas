@@ -168,7 +168,7 @@
             <param name="cancellationToken">A cancellation token to cancel the asynchronous operation.</param>
             <returns>A <see cref="T:System.Threading.Tasks.ValueTask"/> representing the asynchronous operation or a completed <see cref="T:System.Threading.Tasks.ValueTask"/> if no data needed to be sent.</returns>
         </member>
-        <member name="M:MySqlConnector.Core.ICommandPayloadCreator.WriteQueryCommand(MySqlConnector.Core.CommandListPosition@,System.Collections.Generic.IDictionary{System.String,MySqlConnector.Core.CachedProcedure},MySqlConnector.Protocol.Serialization.ByteBufferWriter,System.Boolean)">
+        <member name="M:MySqlConnector.Core.ICommandPayloadCreator.WriteQueryCommand(MySqlConnector.Core.CommandListPosition@,System.Collections.Generic.IDictionary{System.String,MySqlConnector.Core.CachedProcedure},MySqlConnector.Protocol.Serialization.ByteBufferWriter,System.Boolean,System.Diagnostics.Activity)">
             <summary>
             Writes the payload for an "execute query" command to <paramref name="writer"/>.
             </summary>
@@ -176,6 +176,7 @@
             <param name="cachedProcedures">A <see cref="T:MySqlConnector.Core.CachedProcedure"/> for all the stored procedures in the command list, if any.</param>
             <param name="writer">The <see cref="T:MySqlConnector.Protocol.Serialization.ByteBufferWriter"/> to write the payload to.</param>
             <param name="appendSemicolon">Whether a statement-separating semicolon should be appended if it's missing.</param>
+            <param name="activity">The command activity whose trace context should be propagated to the server, if any.</param>
             <returns><c>true</c> if a command was written; otherwise, <c>false</c> (if there were no more commands in the list).</returns>
         </member>
         <member name="P:MySqlConnector.Core.IConnectionPoolMetadata.ConnectionPool">
@@ -1530,6 +1531,11 @@
             The path to a CA certificate file in a PEM Encoded (.pem) format. This should be used with a value for the <see cref="P:MySqlConnector.MySqlConnectionStringBuilder.SslMode"/> property of <see cref="F:MySqlConnector.MySqlSslMode.VerifyCA"/> or <see cref="F:MySqlConnector.MySqlSslMode.VerifyFull"/> to enable verification of a CA certificate that is not trusted by the operating system’s certificate store.
             </summary>
         </member>
+        <member name="P:MySqlConnector.MySqlConnectionStringBuilder.SkipCertificateRevocationCheck">
+            <summary>
+            Turns off the TLS certificate revocation check when using <see cref="F:MySqlConnector.MySqlSslMode.VerifyFull"/>. This allows a connection to be made even when revocation status can't be determined, but it also means revoked certificates may not be detected. All other checks are still performed. Intended for private clouds that don't use revocation.
+            </summary>
+        </member>
         <member name="P:MySqlConnector.MySqlConnectionStringBuilder.TlsVersion">
             <summary>
             The TLS versions which may be used during TLS negotiation, or empty to use OS defaults.
@@ -1829,6 +1835,103 @@
             </summary>
             <param name="connectionString">The connection string.</param>
         </member>
+        <member name="T:MySqlConnector.MySqlConnectorSemanticConventionsKinds">
+            <summary>
+            Specifies which OpenTelemetry semantic convention versions MySqlConnector emits for tracing spans.
+            </summary>
+        </member>
+        <member name="F:MySqlConnector.MySqlConnectorSemanticConventionsKinds.None">
+            <summary>
+            Emit no semantic convention attributes or events.
+            </summary>
+        </member>
+        <member name="F:MySqlConnector.MySqlConnectorSemanticConventionsKinds.Experimental">
+            <summary>
+            Emit legacy experimental database semantic convention attributes and events.
+            </summary>
+        </member>
+        <member name="F:MySqlConnector.MySqlConnectorSemanticConventionsKinds.Stable">
+            <summary>
+            Emit stable database semantic convention attributes and events.
+            </summary>
+        </member>
+        <member name="T:MySqlConnector.MySqlConnectorServiceCollectionExtensions">
+            <summary>
+            Extension method for setting up MySqlConnector services in an <see cref="T:Microsoft.Extensions.DependencyInjection.IServiceCollection" />.
+            </summary>
+        </member>
+        <member name="M:MySqlConnector.MySqlConnectorServiceCollectionExtensions.AddMySqlDataSource(Microsoft.Extensions.DependencyInjection.IServiceCollection,System.String,Microsoft.Extensions.DependencyInjection.ServiceLifetime,Microsoft.Extensions.DependencyInjection.ServiceLifetime)">
+            <summary>
+            Registers a <see cref="T:MySqlConnector.MySqlDataSource" /> and a <see cref="T:MySqlConnector.MySqlConnection" /> in the <see cref="T:Microsoft.Extensions.DependencyInjection.IServiceCollection" />.
+            </summary>
+            <param name="serviceCollection">The <see cref="T:Microsoft.Extensions.DependencyInjection.IServiceCollection" /> to add services to.</param>
+            <param name="connectionString">A MySQL connection string.</param>
+            <param name="connectionLifetime">The lifetime with which to register the <see cref="T:MySqlConnector.MySqlConnection" /> in the container. Defaults to <see cref="F:Microsoft.Extensions.DependencyInjection.ServiceLifetime.Transient" />.</param>
+            <param name="dataSourceLifetime">The lifetime with which to register the <see cref="T:MySqlConnector.MySqlDataSource" /> service in the container. Defaults to <see cref="F:Microsoft.Extensions.DependencyInjection.ServiceLifetime.Singleton" />.</param>
+            <returns>The same service collection so that multiple calls can be chained.</returns>
+        </member>
+        <member name="M:MySqlConnector.MySqlConnectorServiceCollectionExtensions.AddMySqlDataSource(Microsoft.Extensions.DependencyInjection.IServiceCollection,System.String,System.Action{MySqlConnector.MySqlDataSourceBuilder},Microsoft.Extensions.DependencyInjection.ServiceLifetime,Microsoft.Extensions.DependencyInjection.ServiceLifetime)">
+            <summary>
+            Registers a <see cref="T:MySqlConnector.MySqlDataSource" /> and a <see cref="T:MySqlConnector.MySqlConnection" /> in the <see cref="T:Microsoft.Extensions.DependencyInjection.IServiceCollection" />.
+            </summary>
+            <param name="serviceCollection">The <see cref="T:Microsoft.Extensions.DependencyInjection.IServiceCollection" /> to add services to.</param>
+            <param name="connectionString">A MySQL connection string.</param>
+            <param name="dataSourceBuilderAction">An action to configure the <see cref="T:MySqlConnector.MySqlDataSourceBuilder" /> for further customizations of the <see cref="T:MySqlConnector.MySqlDataSource" />.</param>
+            <param name="connectionLifetime">The lifetime with which to register the <see cref="T:MySqlConnector.MySqlConnection" /> in the container. Defaults to <see cref="F:Microsoft.Extensions.DependencyInjection.ServiceLifetime.Transient" />.</param>
+            <param name="dataSourceLifetime">The lifetime with which to register the <see cref="T:MySqlConnector.MySqlDataSource" /> service in the container. Defaults to <see cref="F:Microsoft.Extensions.DependencyInjection.ServiceLifetime.Singleton" />.</param>
+            <returns>The same service collection so that multiple calls can be chained.</returns>
+        </member>
+        <member name="M:MySqlConnector.MySqlConnectorServiceCollectionExtensions.AddMySqlDataSource(Microsoft.Extensions.DependencyInjection.IServiceCollection,System.String,System.Action{System.IServiceProvider,MySqlConnector.MySqlDataSourceBuilder},Microsoft.Extensions.DependencyInjection.ServiceLifetime,Microsoft.Extensions.DependencyInjection.ServiceLifetime)">
+            <summary>
+            Registers a <see cref="T:MySqlConnector.MySqlDataSource" /> and a <see cref="T:MySqlConnector.MySqlConnection" /> in the <see cref="T:Microsoft.Extensions.DependencyInjection.IServiceCollection" />.
+            </summary>
+            <param name="serviceCollection">The <see cref="T:Microsoft.Extensions.DependencyInjection.IServiceCollection" /> to add services to.</param>
+            <param name="connectionString">A MySQL connection string.</param>
+            <param name="dataSourceBuilderAction">An action to configure the <see cref="T:MySqlConnector.MySqlDataSourceBuilder" /> for further customizations of the <see cref="T:MySqlConnector.MySqlDataSource" />.</param>
+            <param name="connectionLifetime">The lifetime with which to register the <see cref="T:MySqlConnector.MySqlConnection" /> in the container. Defaults to <see cref="F:Microsoft.Extensions.DependencyInjection.ServiceLifetime.Transient" />.</param>
+            <param name="dataSourceLifetime">The lifetime with which to register the <see cref="T:MySqlConnector.MySqlDataSource" /> service in the container. Defaults to <see cref="F:Microsoft.Extensions.DependencyInjection.ServiceLifetime.Singleton" />.</param>
+            <returns>The same service collection so that multiple calls can be chained.</returns>
+        </member>
+        <member name="M:MySqlConnector.MySqlConnectorServiceCollectionExtensions.AddKeyedMySqlDataSource(Microsoft.Extensions.DependencyInjection.IServiceCollection,System.Object,System.String,Microsoft.Extensions.DependencyInjection.ServiceLifetime,Microsoft.Extensions.DependencyInjection.ServiceLifetime)">
+            <summary>
+            Registers a <see cref="T:MySqlConnector.MySqlDataSource" /> and a <see cref="T:MySqlConnector.MySqlConnection" /> in the <see cref="T:Microsoft.Extensions.DependencyInjection.IServiceCollection" />.
+            </summary>
+            <param name="serviceCollection">The <see cref="T:Microsoft.Extensions.DependencyInjection.IServiceCollection" /> to add services to.</param>
+            <param name="serviceKey">The <see cref="P:Microsoft.Extensions.DependencyInjection.ServiceDescriptor.ServiceKey"/> of the service.</param>
+            <param name="connectionString">A MySQL connection string.</param>
+            <param name="connectionLifetime">The lifetime with which to register the <see cref="T:MySqlConnector.MySqlConnection" /> in the container. Defaults to <see cref="F:Microsoft.Extensions.DependencyInjection.ServiceLifetime.Transient" />.</param>
+            <param name="dataSourceLifetime">The lifetime with which to register the <see cref="T:MySqlConnector.MySqlDataSource" /> service in the container. Defaults to <see cref="F:Microsoft.Extensions.DependencyInjection.ServiceLifetime.Singleton" />.</param>
+            <returns>The same service collection so that multiple calls can be chained.</returns>
+            <remarks>If the <paramref name="serviceKey"/> is a <see langword="string"/>, it will automatically be used to initialize the data source name.</remarks>
+        </member>
+        <member name="M:MySqlConnector.MySqlConnectorServiceCollectionExtensions.AddKeyedMySqlDataSource(Microsoft.Extensions.DependencyInjection.IServiceCollection,System.Object,System.String,System.Action{MySqlConnector.MySqlDataSourceBuilder},Microsoft.Extensions.DependencyInjection.ServiceLifetime,Microsoft.Extensions.DependencyInjection.ServiceLifetime)">
+            <summary>
+            Registers a <see cref="T:MySqlConnector.MySqlDataSource" /> and a <see cref="T:MySqlConnector.MySqlConnection" /> in the <see cref="T:Microsoft.Extensions.DependencyInjection.IServiceCollection" />.
+            </summary>
+            <param name="serviceCollection">The <see cref="T:Microsoft.Extensions.DependencyInjection.IServiceCollection" /> to add services to.</param>
+            <param name="serviceKey">The <see cref="P:Microsoft.Extensions.DependencyInjection.ServiceDescriptor.ServiceKey"/> of the service.</param>
+            <param name="connectionString">A MySQL connection string.</param>
+            <param name="dataSourceBuilderAction">An action to configure the <see cref="T:MySqlConnector.MySqlDataSourceBuilder" /> for further customizations of the <see cref="T:MySqlConnector.MySqlDataSource" />.</param>
+            <param name="connectionLifetime">The lifetime with which to register the <see cref="T:MySqlConnector.MySqlConnection" /> in the container. Defaults to <see cref="F:Microsoft.Extensions.DependencyInjection.ServiceLifetime.Transient" />.</param>
+            <param name="dataSourceLifetime">The lifetime with which to register the <see cref="T:MySqlConnector.MySqlDataSource" /> service in the container. Defaults to <see cref="F:Microsoft.Extensions.DependencyInjection.ServiceLifetime.Singleton" />.</param>
+            <returns>The same service collection so that multiple calls can be chained.</returns>
+            <remarks>If the <paramref name="serviceKey"/> is a <see langword="string"/>, it will automatically be used to initialize the data source name; this can
+            be overridden by the <paramref name="dataSourceBuilderAction"/> configuration action.</remarks>
+        </member>
+        <member name="M:MySqlConnector.MySqlConnectorServiceCollectionExtensions.AddKeyedMySqlDataSource(Microsoft.Extensions.DependencyInjection.IServiceCollection,System.Object,System.String,System.Action{System.IServiceProvider,MySqlConnector.MySqlDataSourceBuilder},Microsoft.Extensions.DependencyInjection.ServiceLifetime,Microsoft.Extensions.DependencyInjection.ServiceLifetime)">
+            <summary>
+            Registers a <see cref="T:MySqlConnector.MySqlDataSource" /> and a <see cref="T:MySqlConnector.MySqlConnection" /> in the <see cref="T:Microsoft.Extensions.DependencyInjection.IServiceCollection" />.
+            </summary>
+            <param name="serviceCollection">The <see cref="T:Microsoft.Extensions.DependencyInjection.IServiceCollection" /> to add services to.</param>
+            <param name="serviceKey">The <see cref="P:Microsoft.Extensions.DependencyInjection.ServiceDescriptor.ServiceKey"/> of the service.</param>
+            <param name="connectionString">A MySQL connection string.</param>
+            <param name="dataSourceBuilderAction">An action to configure the <see cref="T:MySqlConnector.MySqlDataSourceBuilder" /> for further customizations of the <see cref="T:MySqlConnector.MySqlDataSource" />.</param>
+            <param name="connectionLifetime">The lifetime with which to register the <see cref="T:MySqlConnector.MySqlConnection" /> in the container. Defaults to <see cref="F:Microsoft.Extensions.DependencyInjection.ServiceLifetime.Transient" />.</param>
+            <param name="dataSourceLifetime">The lifetime with which to register the <see cref="T:MySqlConnector.MySqlDataSource" /> service in the container. Defaults to <see cref="F:Microsoft.Extensions.DependencyInjection.ServiceLifetime.Singleton" />.</param>
+            <returns>The same service collection so that multiple calls can be chained.</returns>
+            <remarks>If the <paramref name="serviceKey"/> is a <see langword="string"/>, it will automatically be used to initialize the data source name; this can
+            be overridden by the <paramref name="dataSourceBuilderAction"/> configuration action.</remarks>
+        </member>
         <member name="T:MySqlConnector.MySqlConnectorTracingOptionsBuilder">
             <summary>
             <see cref="T:MySqlConnector.MySqlConnectorTracingOptionsBuilder"/> provides an API for configuring OpenTelemetry tracing options.
@@ -1836,9 +1939,17 @@
         </member>
         <member name="M:MySqlConnector.MySqlConnectorTracingOptionsBuilder.EnableResultSetHeaderEvent(System.Boolean)">
             <summary>
-            Gets or sets a value indicating whether to enable the "time-to-first-read" event.
-            Default is true to preserve existing behavior.
+            Sets whether to enable the "read-result-set-header" event.
+            Default is false; set to true to opt in to this event.
             </summary>
+        </member>
+        <member name="M:MySqlConnector.MySqlConnectorTracingOptionsBuilder.WithSemanticConventionsKinds(MySqlConnector.MySqlConnectorSemanticConventionsKinds)">
+            <summary>
+            Sets the kinds of database conventions emitted for tracing spans.
+            </summary>
+            <param name="kinds">The kinds of semantic conventions to emit.</param>
+            <returns>This builder, so options can be chained.</returns>
+            <remarks>The default is controlled by the <c>OTEL_SEMCONV_STABILITY_OPT_IN</c> environment variable.</remarks>
         </member>
         <member name="T:MySqlConnector.MySqlConversionException">
             <summary>

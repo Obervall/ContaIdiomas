@@ -6,10 +6,6 @@ C:\ComptaLlar\Hogar\bin\Debug\arm64\SqlServerSpatial170.dll
 C:\ComptaLlar\Hogar\bin\Debug\Ajuda_ContaHogar_CAT.pdf
 C:\ComptaLlar\Hogar\bin\Debug\Ayuda_ContaHogar_ES.pdf
 C:\ComptaLlar\Hogar\bin\Debug\Help_ContaHogar_EN.pdf
-C:\ComptaLlar\Hogar\bin\Debug\Manual_Importacion_Bancaria.pdf
-C:\ComptaLlar\Hogar\bin\Debug\Manual_Import_Bank_Transactions.pdf
-C:\ComptaLlar\Hogar\bin\Debug\Manual_Transaccions_Bancarias.pdf
-C:\ComptaLlar\Hogar\bin\Debug\Version.pdf
 C:\ComptaLlar\Hogar\bin\Debug\Logo ContaHogar.ico
 C:\ComptaLlar\Hogar\bin\Debug\Politica de Privacidad.pdf
 C:\ComptaLlar\Hogar\bin\Debug\ContaHogar3.0.exe.config
@@ -783,3 +779,34 @@ C:\ComptaLlar\Hogar\obj\Debug\ContaHogar3.0.application
 C:\ComptaLlar\Hogar\obj\Debug\ContaHog.276DA8AC.Up2Date
 C:\ComptaLlar\Hogar\obj\Debug\ContaHogar3.0.exe
 C:\ComptaLlar\Hogar\obj\Debug\ContaHogar3.0.pdb
+C:\ComptaLlar\Hogar\bin\Debug\Aide_ContaHogar_FR.pdf
+C:\ComptaLlar\Hogar\bin\Debug\Ajuda_ContaHogar_PT.pdf
+C:\ComptaLlar\Hogar\bin\Debug\Guida_ContaHogar_IT.pdf
+C:\ComptaLlar\Hogar\bin\Debug\Hilfe_ContaHogar_DE.pdf
+C:\ComptaLlar\Hogar\bin\Debug\Bank_Transactions_Manual_EN.pdf
+C:\ComptaLlar\Hogar\bin\Debug\Handbuch_Banktransaktionen_DE.pdf
+C:\ComptaLlar\Hogar\bin\Debug\Manuale_Transazioni_Bancarie_IT.pdf
+C:\ComptaLlar\Hogar\bin\Debug\Manual_Importacion_Bancaria_ES.pdf
+C:\ComptaLlar\Hogar\bin\Debug\Manual_Transaccions_Bancaries_CAT.pdf
+C:\ComptaLlar\Hogar\bin\Debug\Manual_Transaçoes_Bancos_PT.pdf
+C:\ComptaLlar\Hogar\bin\Debug\Manuel_transactions_bancaires_FR.pdf
+C:\ComptaLlar\Hogar\bin\Debug\Cronologia_versioni_IT.pdf
+C:\ComptaLlar\Hogar\bin\Debug\Historial_Versiones_ES.pdf
+C:\ComptaLlar\Hogar\bin\Debug\Historial_versions_CAT.pdf
+C:\ComptaLlar\Hogar\bin\Debug\Historico_Versoes_PT.pdf
+C:\ComptaLlar\Hogar\bin\Debug\Historique_versions_FR.pdf
+C:\ComptaLlar\Hogar\bin\Debug\Versionsgeschichte_DE.pdf
+C:\ComptaLlar\Hogar\bin\Debug\Version_History_EN.pdf
+C:\ComptaLlar\Hogar\obj\Debug\ContaHogar.Cabecera.ca-ES.resources
+C:\ComptaLlar\Hogar\obj\Debug\ContaHogar.Cabecera.ca.resources
+C:\ComptaLlar\Hogar\obj\Debug\ContaHogar.Cabecera.de-DE.resources
+C:\ComptaLlar\Hogar\obj\Debug\ContaHogar.Cabecera.de.resources
+C:\ComptaLlar\Hogar\obj\Debug\ContaHogar.Cabecera.en-US.resources
+C:\ComptaLlar\Hogar\obj\Debug\ContaHogar.Cabecera.en.resources
+C:\ComptaLlar\Hogar\obj\Debug\ContaHogar.Cabecera.es.resources
+C:\ComptaLlar\Hogar\obj\Debug\ContaHogar.Cabecera.fr-FR.resources
+C:\ComptaLlar\Hogar\obj\Debug\ContaHogar.Cabecera.fr.resources
+C:\ComptaLlar\Hogar\obj\Debug\ContaHogar.Cabecera.it-IT.resources
+C:\ComptaLlar\Hogar\obj\Debug\ContaHogar.Cabecera.it.resources
+C:\ComptaLlar\Hogar\obj\Debug\ContaHogar.Cabecera.pt-PT.resources
+C:\ComptaLlar\Hogar\obj\Debug\ContaHogar.Cabecera.pt.resources

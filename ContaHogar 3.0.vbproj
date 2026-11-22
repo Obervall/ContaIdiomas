@@ -960,6 +960,45 @@
     <EmbeddedResource Include="Buscar.resx">
       <DependentUpon>Buscar.vb</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="Cabecera.ca-ES.resx">
+      <DependentUpon>Cabecera.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cabecera.ca.resx">
+      <DependentUpon>Cabecera.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cabecera.de-DE.resx">
+      <DependentUpon>Cabecera.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cabecera.de.resx">
+      <DependentUpon>Cabecera.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cabecera.en-US.resx">
+      <DependentUpon>Cabecera.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cabecera.en.resx">
+      <DependentUpon>Cabecera.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cabecera.es.resx">
+      <DependentUpon>Cabecera.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cabecera.fr-FR.resx">
+      <DependentUpon>Cabecera.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cabecera.fr.resx">
+      <DependentUpon>Cabecera.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cabecera.it-IT.resx">
+      <DependentUpon>Cabecera.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cabecera.it.resx">
+      <DependentUpon>Cabecera.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cabecera.pt-PT.resx">
+      <DependentUpon>Cabecera.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cabecera.pt.resx">
+      <DependentUpon>Cabecera.vb</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Cabecera.resx">
       <DependentUpon>Cabecera.vb</DependentUpon>
     </EmbeddedResource>

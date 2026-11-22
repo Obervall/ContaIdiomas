@@ -91,26 +91,26 @@
     </dependentAssembly>
   </dependency>
   <dependency>
-    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="ContaHogar3.0.exe" size="5176832">
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="ContaHogar3.0.exe" size="5190144">
       <assemblyIdentity name="ContaHogar3.0" version="0.0.0.0" language="neutral" processorArchitecture="msil" />
       <hash>
         <dsig:Transforms>
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>xRcdWp7jTtM8naNYT5yp4/Epaifp4mxmkkRhMOQCKXU=</dsig:DigestValue>
+        <dsig:DigestValue>eTOiFDR5hvQrW3sAWdqYsHcrq5I08dgkhTZic1fAOrY=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
   <dependency>
-    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="es\ContaHogar3.0.resources.dll" size="596992">
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="es\ContaHogar3.0.resources.dll" size="597504">
       <assemblyIdentity name="ContaHogar3.0.resources" version="0.0.0.0" language="es" processorArchitecture="msil" />
       <hash>
         <dsig:Transforms>
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>VdxiR0pQwp3mBRLP0Q6jO7OPEPSN5J7xVioyA0HnuAA=</dsig:DigestValue>
+        <dsig:DigestValue>6B6fkjp7OCrCExNAw1+bkuHmLeF94/F6Az0ImPyBmJU=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
@@ -146,7 +146,7 @@
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>9gvHu7HxvtS6eCLKFiN1JOwfJLzVjoVAl8M/wT8Bvv4=</dsig:DigestValue>
+        <dsig:DigestValue>+Vb/M5VJHldjS0oSpnTcM8UBIKPigGyzWel/7oM1g7E=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
@@ -619,14 +619,14 @@
     </dependentAssembly>
   </dependency>
   <dependency>
-    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="MySqlConnector.dll" size="855400">
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="MySqlConnector.dll" size="869224">
       <assemblyIdentity name="MySqlConnector" version="2.0.0.0" publicKeyToken="D33D3E53AA5F8C92" language="neutral" processorArchitecture="msil" />
       <hash>
         <dsig:Transforms>
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>R/Qa+2qyWB7Q8gTwgP727mAHsxozoOiBAP0gb0m6+Os=</dsig:DigestValue>
+        <dsig:DigestValue>1gkEN/O/XpmmCRGYz7ZpuS2pZI+jPimusSyKCKJjP38=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
@@ -786,22 +786,49 @@
       </hash>
     </dependentAssembly>
   </dependency>
-  <file name="Ajuda_ContaHogar_CAT.pdf" size="5751376">
+  <file name="Aide_ContaHogar_FR.pdf" size="6181549">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>30tiyfA0dlyfvGpmgj49ld89fyVCYz2slHrXQI7ocfo=</dsig:DigestValue>
+      <dsig:DigestValue>24+k1RijTgwLo/LGUFN0aUNKqnzaeRqfAbpFQhdZGug=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="Ayuda_ContaHogar_ES.pdf" size="6000407">
+  <file name="Ajuda_ContaHogar_CAT.pdf" size="5913727">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>eqgAxbCJEVi714LHoLCrcDZwzvTE99JNNeQSYqY7jN0=</dsig:DigestValue>
+      <dsig:DigestValue>EEzdeP6pIFLGT/iEiYM2c6AGjyB+ojMGNEOSZVTm3Ik=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Ajuda_ContaHogar_PT.pdf" size="6164038">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>y4S/wVzYXnfKjn/egyLxRpXfv/+HPur6il3McnW+KT4=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Ayuda_ContaHogar_ES.pdf" size="6163291">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>bW21OtCvUYFFMZoMB7/x+PRdMf0WAvJJXkP87thjpHo=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Bank_Transactions_Manual_EN.pdf" size="567748">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>F4hgcfkslqtQsFwb+PtxkLj/WrSTso+9i/cCnkZuyS8=</dsig:DigestValue>
     </hash>
   </file>
   <file name="ContaHogar.mdb" size="499712" writeableType="applicationData">
@@ -813,13 +840,22 @@
       <dsig:DigestValue>aBL6JESGbX8TaCYFtnHbeB4JTR6QVdnzdj26eNuNVaA=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="ContaHogar3.0.exe.config" size="7647">
+  <file name="ContaHogar3.0.exe.config" size="7926">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>TC1zCWiXxBPi5n+K0AoGupXskzk7Ufo3TDuCaRiPCas=</dsig:DigestValue>
+      <dsig:DigestValue>8GyHOZR8511/vCZ5ibBgk1dIo2ST0vUbB4ZfnT0TlVs=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Cronologia_versioni_IT.pdf" size="4799059">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>KkfNq86Mj34eew9MQ3pfXUoI71SiL4iygUs/6nLejiU=</dsig:DigestValue>
     </hash>
   </file>
   <file name="CuentaHogar.ico" size="44979">
@@ -831,13 +867,76 @@
       <dsig:DigestValue>+ru8ONB/kTEQZ/9E8agrwy5q27aNQ2DGSuBBrqQhLPA=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="Help_ContaHogar_EN.pdf" size="5649567">
+  <file name="Guida_ContaHogar_IT.pdf" size="6157110">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>jO6vkbQl+QTEF7m0d7mieOrsPRx6l5LxiRV+7LD3jCM=</dsig:DigestValue>
+      <dsig:DigestValue>8/nV7TpGnK9deltItU+D75b2hS8p1LjDO44RwVOItrs=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Handbuch_Banktransaktionen_DE.pdf" size="570396">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>CNOS1IgKT8fRQOm/5PhfKs/SSwDQbGESkSKA3rE7ZTg=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Help_ContaHogar_EN.pdf" size="5812845">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>RiKWFW9dCGjci6BjrBNykrfIqTS4V8EqXXCrXAdVE5c=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Hilfe_ContaHogar_DE.pdf" size="6181741">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>SX1liQatoSU4ZF0V4TfUKprk84Hbd2QuwmkNFiC3QiU=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Historial_Versiones_ES.pdf" size="4799182">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>jguMZGYDXKpm1NyayXg30joHyq4hVaa/jJDW9IAGpYc=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Historial_versions_CAT.pdf" size="4802982">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>VaBNSSJh7xl0V0JcXaxZIx0/I3USiGrqHV3KFE/bCzw=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Historico_Versoes_PT.pdf" size="4806523">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>IAPoLsz5JLG5YLyfkihKn5+QuCVT6cSVTgbVfcbMa9k=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Historique_versions_FR.pdf" size="4802670">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>EI669/yG0PPLipu+C+Rzg6Kf0R65acMqQDT+8Pc4KFI=</dsig:DigestValue>
     </hash>
   </file>
   <file name="HogarMdb.ico" size="245054">
@@ -858,31 +957,49 @@
       <dsig:DigestValue>nPBt6GGTAkCh8NxO136Ccf0d93RqbVVspuQH1LICDyU=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="Manual_Import_Bank_Transactions.pdf" size="1000020">
+  <file name="Manual_Importacion_Bancaria_ES.pdf" size="567347">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>vBJ4uRaOT4i1Crvv5pACU0WeQ2BJ9vy+gcbvGyCnIic=</dsig:DigestValue>
+      <dsig:DigestValue>weq/E8tQjpZnkdxfMvH/cMA88zc607mTaHKuyOqovs8=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="Manual_Importacion_Bancaria.pdf" size="1013767">
+  <file name="Manual_Transaccions_Bancaries_CAT.pdf" size="567467">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>kZlmNoaUJO+RuK2cI2B54Dqjf4TG4+twPi34syoWgeE=</dsig:DigestValue>
+      <dsig:DigestValue>vyYtf2zyzyGZXX2GFlmATgcewz81sjOh/Pn4P93+M9A=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="Manual_Transaccions_Bancarias.pdf" size="1026057">
+  <file name="Manual_Transaçoes_Bancos_PT.pdf" size="568939">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>h2xEo5FEeWiMkOtlm6fMMk+LGp/fm89PpvWqfesZt+Q=</dsig:DigestValue>
+      <dsig:DigestValue>q2WGfIiMNignxqMg61G4rFixwAMXIPsOej+qTZzOKQo=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Manuale_Transazioni_Bancarie_IT.pdf" size="567513">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>YuFeikKNt8WTOcjb5t6nnNY2f1uhOdixokbiqipWoLA=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Manuel_transactions_bancaires_FR.pdf" size="570858">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>I4lUFoAA8pLz9kTvPv8DZ7i6UEr3cXeizRAdAfjAs9s=</dsig:DigestValue>
     </hash>
   </file>
   <file name="Politica de Privacidad.pdf" size="247300">
@@ -903,13 +1020,22 @@
       <dsig:DigestValue>mkWmz6JF8CMWEK9hj51/VxmPQWGPSEH3TpqWQy+01xU=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="Version.pdf" size="4933287">
+  <file name="Version_History_EN.pdf" size="4798578">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-      <dsig:DigestValue>3EuDIaIjoDhEOj+D0TqQDDFRWuJ5YVJvqSAJ/KZNVcI=</dsig:DigestValue>
+      <dsig:DigestValue>IyfSW6jCYYC1KQ6VoFa07a8o1d+jqch2HhXh4KtYIxE=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Versionsgeschichte_DE.pdf" size="4813121">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>+AuqI7IoILzZ11PqjDPy5vcFqLxiwaKBe3dvNxJC+Hk=</dsig:DigestValue>
     </hash>
   </file>
   <compatibility xmlns="urn:schemas-microsoft-com:compatibility.v1">
