@@ -212,7 +212,7 @@ Ils ne sont pas supprimés de la base de données</value>
     <value>(Sans filtre)</value>
   </data>
   <data name="CON" xml:space="preserve">
-    <value>CON</value>
+    <value>AVEC</value>
   </data>
   <data name="Tipo" xml:space="preserve">
     <value>Type</value>
@@ -302,94 +302,94 @@ Ils ne sont pas supprimés de la base de données</value>
     <value>Erreur lors de la vérification de l’intégrité</value>
   </data>
   <data name="AGUA" xml:space="preserve">
-    <value>AGUA</value>
+    <value>EAU</value>
   </data>
   <data name="ALIMENTACION" xml:space="preserve">
-    <value>ALIMENTACION</value>
+    <value>GASTRONOMIE</value>
   </data>
   <data name="CANAL+" xml:space="preserve">
     <value>CANAL+</value>
   </data>
   <data name="CASA" xml:space="preserve">
-    <value>CASA</value>
+    <value>MAISON</value>
   </data>
   <data name="COMUNIDAD" xml:space="preserve">
-    <value>COMUNIDAD</value>
+    <value>COMMUNAUTÉ</value>
   </data>
   <data name="DECESOS" xml:space="preserve">
-    <value>DECESOS</value>
+    <value>DÉCÈS</value>
   </data>
   <data name="ESTETICA" xml:space="preserve">
-    <value>ESTETICA</value>
+    <value>ESTHÉTIQUE</value>
   </data>
   <data name="FARMACIA" xml:space="preserve">
-    <value>FARMACIA</value>
+    <value>PHARMACIE</value>
   </data>
   <data name="GAS_NATURAL" xml:space="preserve">
-    <value>GAS NATURAL</value>
+    <value>GAZ NATUREL</value>
   </data>
   <data name="GASOLINA" xml:space="preserve">
-    <value>GASOLINA</value>
+    <value>ESSENCE</value>
   </data>
   <data name="GASTOS_BANCARIOS" xml:space="preserve">
-    <value>GASTOS BANCARIOS</value>
+    <value>FRAIS BANCAIRES</value>
   </data>
   <data name="HACIENDA" xml:space="preserve">
-    <value>HACIENDA</value>
+    <value>TREASURY</value>
   </data>
   <data name="IMPUESTO_1" xml:space="preserve">
-    <value>IMPUESTO 1</value>
+    <value>TAX 1</value>
   </data>
   <data name="IMPUESTO_2" xml:space="preserve">
-    <value>IMPUESTO 2</value>
+    <value>TAX 2</value>
   </data>
   <data name="IMPUESTO_3" xml:space="preserve">
-    <value>IMPUESTO 3</value>
+    <value>TAX 3</value>
   </data>
   <data name="IMPUESTO_4" xml:space="preserve">
-    <value>IMPUESTO 4</value>
+    <value>TAX 4</value>
   </data>
   <data name="IMPUESTO_5" xml:space="preserve">
-    <value>IMPUESTO 5</value>
+    <value>TAX 5</value>
   </data>
   <data name="INTERESES" xml:space="preserve">
-    <value>INTERESES</value>
+    <value>CENTRES D’INTÉRÊT</value>
   </data>
   <data name="JARDIN" xml:space="preserve">
     <value>JARDIN</value>
   </data>
   <data name="LUZ" xml:space="preserve">
-    <value>LUZ</value>
+    <value>LUMIÈRE</value>
   </data>
   <data name="OCIO" xml:space="preserve">
-    <value>OCIO</value>
+    <value>LOISIRS</value>
   </data>
   <data name="PENSION" xml:space="preserve">
     <value>PENSION</value>
   </data>
   <data name="ROPA" xml:space="preserve">
-    <value>ROPA</value>
+    <value>VÊTEMENTS</value>
   </data>
   <data name="SEGURO_CASA" xml:space="preserve">
-    <value>SEGURO CASA</value>
+    <value>ASSURANCE HABITATION</value>
   </data>
   <data name="SEGURO_COCHE" xml:space="preserve">
-    <value>SEGURO COCHE</value>
+    <value>ASSURANCE AUTO</value>
   </data>
   <data name="SEGURO_MOTO" xml:space="preserve">
-    <value>SEGURO MOTO</value>
+    <value>ASSURANCE MOTO</value>
   </data>
   <data name="TELEFONO" xml:space="preserve">
-    <value>TELEFONO</value>
+    <value>TÉLÉPHONE</value>
   </data>
   <data name="TRASPASO" xml:space="preserve">
-    <value>TRASPASO</value>
+    <value>TRANSFERT</value>
   </data>
   <data name="VARIOS" xml:space="preserve">
-    <value>VARIOS</value>
+    <value>DIVERS</value>
   </data>
   <data name="VEHICULOS" xml:space="preserve">
-    <value>VEHICULOS</value>
+    <value>VÉHICULES</value>
   </data>
   <data name="Desc_AGUA" xml:space="preserve">
     <value>Eau</value>
@@ -662,13 +662,13 @@ que le fichier n’est pas ouvert</value>
     <value>Sans programmation..</value>
   </data>
   <data name="REGULARIZACION_1" xml:space="preserve">
-    <value>REGULARIZACION 1</value>
+    <value>RÉGULARISATION 1</value>
   </data>
   <data name="REGULARIZACION_2" xml:space="preserve">
-    <value>REGULARIZACION 2</value>
+    <value>RÉGULARISATION 2</value>
   </data>
   <data name="CLIENTE00" xml:space="preserve">
-    <value>CLIENTE</value>
+    <value>CLIENT</value>
   </data>
   <data name="Desc_CLIENTE00" xml:space="preserve">
     <value>Client</value>
@@ -1010,7 +1010,7 @@ ou permet un accès contrôlé aux dossiers pour pouvoir utiliser ContaHogar 3.0
     <value>Matrice de banque de traitement des erreurs</value>
   </data>
   <data name="AppDisplayName" xml:space="preserve">
-    <value>ContaHogar 3.0 Premium</value>
+    <value>FinancesFamille 3.0 Premium</value>
   </data>
   <data name="SeCrearaEjercicio" xml:space="preserve">
     <value>L’exercice fiscal sera créé</value>

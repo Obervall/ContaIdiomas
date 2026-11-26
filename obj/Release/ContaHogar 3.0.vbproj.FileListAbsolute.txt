@@ -5,7 +5,6 @@ C:\ComptaLlar\Hogar\bin\Release\arm64\SqlServerSpatial170.dll
 C:\ComptaLlar\Hogar\bin\Release\Ajuda_ContaHogar_CAT.pdf
 C:\ComptaLlar\Hogar\bin\Release\Ayuda_ContaHogar_ES.pdf
 C:\ComptaLlar\Hogar\bin\Release\Help_ContaHogar_EN.pdf
-C:\ComptaLlar\Hogar\bin\Release\Version.pdf
 C:\ComptaLlar\Hogar\bin\Release\Logo ContaHogar.ico
 C:\ComptaLlar\Hogar\bin\Release\Politica de Privacidad.pdf
 C:\ComptaLlar\Hogar\bin\Release\ContaHogar3.0.exe.config
@@ -791,3 +790,23 @@ C:\ComptaLlar\Hogar\bin\Release\Manual_Importacion_Bancaria_ES.pdf
 C:\ComptaLlar\Hogar\bin\Release\Manual_Transaccions_Bancaries_CAT.pdf
 C:\ComptaLlar\Hogar\bin\Release\Manual_Transaçoes_Bancos_PT.pdf
 C:\ComptaLlar\Hogar\bin\Release\Manuel_transactions_bancaires_FR.pdf
+C:\ComptaLlar\Hogar\bin\Release\Cronologia_versioni_IT.pdf
+C:\ComptaLlar\Hogar\bin\Release\Historial_Versiones_ES.pdf
+C:\ComptaLlar\Hogar\bin\Release\Historial_versions_CAT.pdf
+C:\ComptaLlar\Hogar\bin\Release\Historico_Versoes_PT.pdf
+C:\ComptaLlar\Hogar\bin\Release\Historique_versions_FR.pdf
+C:\ComptaLlar\Hogar\bin\Release\Versionsgeschichte_DE.pdf
+C:\ComptaLlar\Hogar\bin\Release\Version_History_EN.pdf
+C:\ComptaLlar\Hogar\obj\Release\ContaHogar.Cabecera.ca-ES.resources
+C:\ComptaLlar\Hogar\obj\Release\ContaHogar.Cabecera.ca.resources
+C:\ComptaLlar\Hogar\obj\Release\ContaHogar.Cabecera.de-DE.resources
+C:\ComptaLlar\Hogar\obj\Release\ContaHogar.Cabecera.de.resources
+C:\ComptaLlar\Hogar\obj\Release\ContaHogar.Cabecera.en-US.resources
+C:\ComptaLlar\Hogar\obj\Release\ContaHogar.Cabecera.en.resources
+C:\ComptaLlar\Hogar\obj\Release\ContaHogar.Cabecera.es.resources
+C:\ComptaLlar\Hogar\obj\Release\ContaHogar.Cabecera.fr-FR.resources
+C:\ComptaLlar\Hogar\obj\Release\ContaHogar.Cabecera.fr.resources
+C:\ComptaLlar\Hogar\obj\Release\ContaHogar.Cabecera.it-IT.resources
+C:\ComptaLlar\Hogar\obj\Release\ContaHogar.Cabecera.it.resources
+C:\ComptaLlar\Hogar\obj\Release\ContaHogar.Cabecera.pt-PT.resources
+C:\ComptaLlar\Hogar\obj\Release\ContaHogar.Cabecera.pt.resources

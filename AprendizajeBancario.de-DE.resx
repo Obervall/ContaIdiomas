@@ -183,7 +183,7 @@ Fehler</value>
   </data>
   <data name="EjercicioActual" xml:space="preserve">
     <value>Das Buchungsjahr entspricht nicht dem aktuellen Jahr.
-Als Datum wird der 31. Dezember des Buchungsjahres festgelegt</value>
+Als Datum wird der 31. Dezember des Buchungsjahres festgelegt.</value>
   </data>
   <data name="Fecha31Diciembre" xml:space="preserve">
     <value>Datum auf 31. Dezember gesetzt</value>

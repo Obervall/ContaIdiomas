@@ -163,43 +163,43 @@
     <value>Excel export folder:</value>
   </data>
   <data name="CmbElegirIdioma.Items" xml:space="preserve">
-    <value>Español</value>
+    <value>Spanish</value>
   </data>
   <data name="CmbElegirIdioma.Items1" xml:space="preserve">
-    <value>Català</value>
+    <value>Catalan</value>
   </data>
   <data name="CmbElegirIdioma.Items2" xml:space="preserve">
     <value>English</value>
   </data>
   <data name="CmbElegirIdioma.Items3" xml:space="preserve">
-    <value>Français</value>
+    <value>French</value>
   </data>
   <data name="CmbElegirIdioma.Items4" xml:space="preserve">
-    <value>Deutsch</value>
+    <value>German</value>
   </data>
   <data name="CmbElegirIdioma.Items5" xml:space="preserve">
-    <value>Português</value>
+    <value>Portuguese</value>
   </data>
   <data name="CmbElegirIdioma.Items6" xml:space="preserve">
-    <value>Italiano</value>
+    <value>Italian</value>
   </data>
   <data name="CmbMonedas.Items" xml:space="preserve">
-    <value>Español</value>
+    <value>Spanish</value>
   </data>
   <data name="CmbMonedas.Items1" xml:space="preserve">
-    <value>Català</value>
+    <value>Catalan</value>
   </data>
   <data name="CmbMonedas.Items2" xml:space="preserve">
     <value>English</value>
   </data>
   <data name="CmbMonedas.Items3" xml:space="preserve">
-    <value>Français</value>
+    <value>French</value>
   </data>
   <data name="CmbMonedas.Items4" xml:space="preserve">
-    <value>Deutsch</value>
+    <value>German</value>
   </data>
   <data name="CmbMonedas.Items5" xml:space="preserve">
-    <value>Português</value>
+    <value>Portuguese</value>
   </data>
   <data name="BtnCrearUsuario.Text" xml:space="preserve">
     <value>Create user</value>

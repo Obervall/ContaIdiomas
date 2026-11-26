@@ -30,20 +30,20 @@ Public Class Preferencias
         AddHandler Me.GroupBox2.MouseMove, AddressOf VerificarFiltrosDesactivados
         AddHandler Me.GroupBox3.MouseMove, AddressOf VerificarFiltrosDesactivados
 
-        If My.Settings.CulturaUsuario = "es-ES" Then
-            CmbElegirIdioma.Text = "Español"
-        ElseIf My.Settings.CulturaUsuario = "ca" Then
-            CmbElegirIdioma.Text = "Català"
+		If My.Settings.CulturaUsuario = "es-ES" Then
+			CmbElegirIdioma.Text = rmse.GetString("CmbElegirIdioma.Items") ' "Español"
+		ElseIf My.Settings.CulturaUsuario = "ca" Then
+            CmbElegirIdioma.Text = rmse.GetString("CmbElegirIdioma.Items1") ' "Català"
         ElseIf My.Settings.CulturaUsuario = "en" Then
-            CmbElegirIdioma.Text = "English"
+            CmbElegirIdioma.Text = rmse.GetString("CmbElegirIdioma.Items2") ' "English"
         ElseIf My.Settings.CulturaUsuario = "fr" Then
-            CmbElegirIdioma.Text = "Français"
+            CmbElegirIdioma.Text = rmse.GetString("CmbElegirIdioma.Items3") ' "Français"
         ElseIf My.Settings.CulturaUsuario = "de" Then
-            CmbElegirIdioma.Text = "Deutsch"
+            CmbElegirIdioma.Text = rmse.GetString("CmbElegirIdioma.Items4") ' "Deutsch"
         ElseIf My.Settings.CulturaUsuario = "pt" Then
-            CmbElegirIdioma.Text = "Português"
+            CmbElegirIdioma.Text = rmse.GetString("CmbElegirIdioma.Items5") ' "Português"
         ElseIf My.Settings.CulturaUsuario = "it" Then
-            CmbElegirIdioma.Text = "Italiano"
+            CmbElegirIdioma.Text = rmse.GetString("CmbElegirIdioma.Items6") ' "Italiano"
         End If
 
         ' Array con los símbolos individuales más comunes
@@ -148,19 +148,19 @@ Public Class Preferencias
 
         If estaCargado Then
             Dim cultura As String = "es-ES"
-            If CmbElegirIdioma.SelectedItem.ToString() = "Español" Then
+            If CmbElegirIdioma.SelectedItem.ToString() = rmse.GetString("CmbElegirIdioma.Items") Then
                 cultura = "es-ES"
-            ElseIf CmbElegirIdioma.SelectedItem.ToString() = "Català" Then
+            ElseIf CmbElegirIdioma.SelectedItem.ToString() = rmse.GetString("CmbElegirIdioma.Items1") Then
                 cultura = "ca"
-            ElseIf CmbElegirIdioma.SelectedItem.ToString() = "English" Then
+            ElseIf CmbElegirIdioma.SelectedItem.ToString() = rmse.GetString("CmbElegirIdioma.Items2") Then
                 cultura = "en"
-            ElseIf CmbElegirIdioma.SelectedItem.ToString() = "Français" Then
+            ElseIf CmbElegirIdioma.SelectedItem.ToString() = rmse.GetString("CmbElegirIdioma.Items3") Then
                 cultura = "fr"
-            ElseIf CmbElegirIdioma.SelectedItem.ToString() = "Deutsch" Then
+            ElseIf CmbElegirIdioma.SelectedItem.ToString() = rmse.GetString("CmbElegirIdioma.Items4") Then
                 cultura = "de"
-            ElseIf CmbElegirIdioma.SelectedItem.ToString() = "Português" Then
+            ElseIf CmbElegirIdioma.SelectedItem.ToString() = rmse.GetString("CmbElegirIdioma.Items5") Then
                 cultura = "pt"
-            ElseIf CmbElegirIdioma.SelectedItem.ToString() = "Italiano" Then
+            ElseIf CmbElegirIdioma.SelectedItem.ToString() = rmse.GetString("CmbElegirIdioma.Items6") Then
                 cultura = "it"
             End If
 

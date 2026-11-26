@@ -154,25 +154,25 @@
     <value>C:\</value>
   </data>
   <data name="CmbElegirIdioma.Items" xml:space="preserve">
-    <value>Español</value>
+    <value>Espanyol</value>
   </data>
   <data name="CmbElegirIdioma.Items1" xml:space="preserve">
-    <value>Català</value>
+    <value>català</value>
   </data>
   <data name="CmbElegirIdioma.Items2" xml:space="preserve">
-    <value>English</value>
+    <value>Anglès</value>
   </data>
   <data name="CmbElegirIdioma.Items3" xml:space="preserve">
-    <value>Français</value>
+    <value>Francès</value>
   </data>
   <data name="CmbElegirIdioma.Items4" xml:space="preserve">
-    <value>Deutsch</value>
+    <value>Alemany</value>
   </data>
   <data name="CmbElegirIdioma.Items5" xml:space="preserve">
-    <value>Português</value>
+    <value>Portuguès</value>
   </data>
   <data name="CmbElegirIdioma.Items6" xml:space="preserve">
-    <value>Italiano</value>
+    <value>Italià</value>
   </data>
   <data name="Label2.Text" xml:space="preserve">
     <value>Idioma:</value>
@@ -181,22 +181,22 @@
     <value>Path Exportar Excel:</value>
   </data>
   <data name="CmbMonedas.Items" xml:space="preserve">
-    <value>Español</value>
+    <value>Espanyol</value>
   </data>
   <data name="CmbMonedas.Items1" xml:space="preserve">
-    <value>Català</value>
+    <value>català</value>
   </data>
   <data name="CmbMonedas.Items2" xml:space="preserve">
-    <value>English</value>
+    <value>Anglès</value>
   </data>
   <data name="CmbMonedas.Items3" xml:space="preserve">
-    <value>Français</value>
+    <value>Francès</value>
   </data>
   <data name="CmbMonedas.Items4" xml:space="preserve">
-    <value>Deutsch</value>
+    <value>Alemany</value>
   </data>
   <data name="CmbMonedas.Items5" xml:space="preserve">
-    <value>Português</value>
+    <value>Portuguès</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
     <value>Preferències</value>

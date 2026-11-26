@@ -621,6 +621,7 @@ Public Class Principal
         ' 🎯 5. SIEMBRA O ACTUALIZACIÓN AUTOMÁTICA DE MANUALES EN 7 IDIOMAS (MSIX)
         ' =========================================================================
         Dim documentosPDF() As String = {
+    "Politica de Privacidad.pdf",
     "Ayuda_ContaHogar_ES.pdf",
     "Help_ContaHogar_EN.pdf",
     "Ajuda_ContaHogar_CAT.pdf",

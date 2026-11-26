@@ -182,8 +182,8 @@ Error</value>
     <value>Error searching the description</value>
   </data>
   <data name="EjercicioActual" xml:space="preserve">
-    <value>The accounting year is not the current year
-The date is set to 31 December of the accounting year</value>
+    <value>The accounting year is not the current year.
+The date is set to 31 December of the accounting year.</value>
   </data>
   <data name="Fecha31Diciembre" xml:space="preserve">
     <value>Date set to 31 December</value>

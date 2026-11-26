@@ -183,7 +183,7 @@ Erro</value>
   </data>
   <data name="EjercicioActual" xml:space="preserve">
     <value>O exercício não coincide com o ano atual.
-A data é definida como 31 de dezembro do exercício</value>
+A data é definida como 31 de dezembro do exercício.</value>
   </data>
   <data name="Fecha31Diciembre" xml:space="preserve">
     <value>Data definida como 31 de dezembro</value>

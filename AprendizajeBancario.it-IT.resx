@@ -183,7 +183,7 @@ Errore</value>
   </data>
   <data name="EjercicioActual" xml:space="preserve">
     <value>L’esercizio non coincide con l’anno corrente.
-La data viene impostata al 31 dicembre dell’esercizio</value>
+La data viene impostata al 31 dicembre dell’esercizio.</value>
   </data>
   <data name="Fecha31Diciembre" xml:space="preserve">
     <value>Data impostata al 31 dicembre</value>
