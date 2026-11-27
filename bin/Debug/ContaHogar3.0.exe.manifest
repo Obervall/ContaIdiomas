@@ -91,14 +91,14 @@
     </dependentAssembly>
   </dependency>
   <dependency>
-    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="ContaHogar3.0.exe" size="5190144">
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="ContaHogar3.0.exe" size="5179904">
       <assemblyIdentity name="ContaHogar3.0" version="0.0.0.0" language="neutral" processorArchitecture="msil" />
       <hash>
         <dsig:Transforms>
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>DVtfrjoxc+XUR4HrijwVNHxI5fQu9lJTdBCecXTbCrI=</dsig:DigestValue>
+        <dsig:DigestValue>VzrRjMe2a+2bCVJV2Wb6z3189QonkqyheHfPhHmDwmA=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
@@ -110,7 +110,7 @@
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>ocdwAcWD1DPzFyY/BeE29y/9WgleRXTXg/iMpfc+Wow=</dsig:DigestValue>
+        <dsig:DigestValue>vsNY2vYGczpt9ixdh58J+5K5vqDG21jHrCrrzxwsk0g=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>

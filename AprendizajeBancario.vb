@@ -63,8 +63,11 @@ Public Class AprendizajeBancario
                         Dim idCuentaBanco As Integer = Convert.ToInt32(dr("CuentaAPU"))
                         CmbCuenta.SelectedValue = idCuentaBanco
 
-                        ' 1. Seleccionamos el concepto por defecto
+                        ' 1. Seleccionamos el concepto por defecto (ID 1 si existe; si fue borrado, el primero de la lista)
                         CmbConcepto.SelectedValue = 1
+                        If CmbConcepto.SelectedIndex = -1 AndAlso CmbConcepto.Items.Count > 0 Then
+                            CmbConcepto.SelectedIndex = 0
+                        End If
 
                         ' 2. Ejecutamos la rutina unificada (que rellena TxtBuscarLetras y guarda el texto en vDescripcion)
                         LlenarDescripcionConcepto()
