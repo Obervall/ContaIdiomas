@@ -926,8 +926,6 @@ Public Class Principal
             LblNotificacion.Visible = False
             BtnStore.Visible = False
         End If
-
-
     End Sub
 
     Private Sub IP_Timer(ByVal sender As Object, ByVal e As EventArgs)

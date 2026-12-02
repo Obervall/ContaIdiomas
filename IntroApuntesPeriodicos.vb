@@ -33,25 +33,23 @@ Public Class IntroApuntesPeriodicos
         vFecha1Enero = anioBase
         vFecha31Diciembre = anioBase
 
-        ' 3. Creamos los objetos de fecha límites de forma nativa
+        ' 3. Rango de fechas a largo plazo (desde el 1 de enero del ejercicio hasta +20 años)
         Dim fechaInicio As New Date(anioBase, 1, 1)
-        Dim fechaFin As New Date(anioBase, 12, 31)
+        Dim fechaFin As New Date(anioBase + 20, 12, 31)
 
-        ' 4. Aplicamos los rangos al control
+        ' 4. Aplicamos los rangos al control (reset previo para evitar choques al reabrir)
+        DateTimePicker1.MinDate = DateTimePicker.MinimumDateTime
+        DateTimePicker1.MaxDate = DateTimePicker.MaximumDateTime
         DateTimePicker1.MinDate = fechaInicio
         DateTimePicker1.MaxDate = fechaFin
 
-        ' 5. Evaluamos la condición lógica de forma limpia convirtiendo a texto explícito
+        ' 5. Fecha inicial dentro del rango permitido
         If anioBase.ToString() <> vAñoActual.ToString() Then
-            ' Si el año de ejercicio es diferente al actual, calculamos el año siguiente de forma exacta
-            Dim anioSiguiente As Integer = anioBase + 1
-
-            ' Asignamos el valor al 31 de diciembre del año siguiente (lógica de apuntes periódicos)
-            DateTimePicker1.Value = New Date(anioSiguiente, 12, 31)
+            ' Arranca el 1 de enero del ejercicio seleccionado (ej: 01/01/2027)
+            DateTimePicker1.Value = fechaInicio
         Else
-            ' Si coincide con el año en curso, se inicializa con la fecha de hoy
-            ' Nota: Aseguramos que la conversión a fecha sea limpia e independiente del idioma
-            DateTimePicker1.Value = Convert.ToDateTime(vfechaHoy)
+            Dim hoy As Date = Convert.ToDateTime(vfechaHoy)
+            DateTimePicker1.Value = If(hoy < fechaInicio, fechaInicio, If(hoy > fechaFin, fechaFin, hoy))
         End If
 
         Dim TL(12) As ToolTip
