@@ -1,3 +1,17 @@
 ﻿Dependencias/
 .vs/
 *.msi
+/bin/Debug/Cronologia_versioni_IT.pdf
+/bin/Debug/Historial_Versiones_ES.pdf
+/bin/Debug/Historial_versions_CAT.pdf
+/bin/Debug/Historico_Versoes_PT.pdf
+/bin/Debug/Historique_versions_FR.pdf
+/bin/Debug/Versionsgeschichte_DE.pdf
+/bin/Debug/Version_History_EN.pdf
+/bin/Release/Cronologia_versioni_IT.pdf
+/bin/Release/Historial_Versiones_ES.pdf
+/bin/Release/Historial_versions_CAT.pdf
+/bin/Release/Historico_Versoes_PT.pdf
+/bin/Release/Historique_versions_FR.pdf
+/bin/Release/Versionsgeschichte_DE.pdf
+/bin/Release/Version_History_EN.pdf
