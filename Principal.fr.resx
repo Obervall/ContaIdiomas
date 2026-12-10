@@ -489,9 +489,6 @@
   <data name="OrdenadoPorImportesToolStripMenuItem2.Size" type="System.Drawing.Size, System.Drawing">
     <value>393, 26</value>
   </data>
-  <data name="OrdenadoPorImportesToolStripMenuItem2.Text" xml:space="preserve">
-    <value>Par montant</value>
-  </data>
   <data name="ToolStripSeparator13.Size" type="System.Drawing.Size, System.Drawing">
     <value>390, 6</value>
   </data>
@@ -8046,5 +8043,77 @@ Pour en saisir davantage, vous pouvez passer
   </data>
   <data name="BtnEstrella.ToolTipText" xml:space="preserve">
     <value>Attribuer des étoiles à ContaHogar 3.0 Premium</value>
+  </data>
+  <data name="OrdenadoPorNotasToolStripMenuItem.Text" xml:space="preserve">
+    <value>Trié par notes</value>
+  </data>
+  <data name="SoloIngresosOrdenadoPorDescripciónToolStripMenuItem.Text" xml:space="preserve">
+    <value>Revenus uniquement triés par description</value>
+  </data>
+  <data name="SoloIngresosOrdenadoPorNotasToolStripMenuItem.Text" xml:space="preserve">
+    <value>Revenus uniquement triés par notes</value>
+  </data>
+  <data name="SoloGastosOrdenadoPorDescripciónToolStripMenuItem.Text" xml:space="preserve">
+    <value>Seules les dépenses triées par description</value>
+  </data>
+  <data name="SoloGastosOrdenadoPorNotasToolStripMenuItem.Text" xml:space="preserve">
+    <value>Uniquement les dépenses triées par notes</value>
+  </data>
+  <data name="OrdenadoPorImportesToolStripMenuItem1.Text" xml:space="preserve">
+    <value>Par montant</value>
+  </data>
+  <data name="OrdenadoPorDescripciónToolStripMenuItem1.Text" xml:space="preserve">
+    <value>Trié par description</value>
+  </data>
+  <data name="OrdenadoPorNotasToolStripMenuItem1.Text" xml:space="preserve">
+    <value>Trié par notes</value>
+  </data>
+  <data name="SoloIngresosOrdenadoPorDescripciónToolStripMenuItem1.Text" xml:space="preserve">
+    <value>Revenus uniquement triés par description</value>
+  </data>
+  <data name="SoloIngresosOrdenadoPorNotasToolStripMenuItem1.Text" xml:space="preserve">
+    <value>Revenus uniquement triés par notes</value>
+  </data>
+  <data name="SoloGastosOrdenadoPorDescripciónToolStripMenuItem1.Text" xml:space="preserve">
+    <value>Seules les dépenses triées par description</value>
+  </data>
+  <data name="SoloGastosOrdenadoPorNotasToolStripMenuItem1.Text" xml:space="preserve">
+    <value>Uniquement les dépenses triées par notes</value>
+  </data>
+  <data name="ListadoApuntesOrdenadoDescripcion" xml:space="preserve">
+    <value>Liste des notes triées par description</value>
+  </data>
+  <data name="ListadoApuntesOrdenadoNotas" xml:space="preserve">
+    <value>Liste des notes triées par notes</value>
+  </data>
+  <data name="ListadoApuntesSoloIngresosDescripcion" xml:space="preserve">
+    <value>Notes de liste Revenus uniquement triés par description</value>
+  </data>
+  <data name="ListadoApuntesSoloIngresosNotas" xml:space="preserve">
+    <value>Liste des notes uniquement Revenu trié par notes</value>
+  </data>
+  <data name="ListadoApuntesSoloGastosDescripcion" xml:space="preserve">
+    <value>Liste des notes uniquement Dépenses triées par description</value>
+  </data>
+  <data name="ListadoApuntesSoloGastosNotas" xml:space="preserve">
+    <value>Liste des notes uniquement Dépenses triées par notes</value>
+  </data>
+  <data name="ListadoPeriodicosDescripcion" xml:space="preserve">
+    <value>Liste des notes périodiques triées par description</value>
+  </data>
+  <data name="ListadoPeriodicosNotas" xml:space="preserve">
+    <value>Liste des notes périodiques classées par notes</value>
+  </data>
+  <data name="ListadoPeriodicosSoloGastosDescripcion" xml:space="preserve">
+    <value>Liste des notes périodiques uniquement Dépenses triées par description</value>
+  </data>
+  <data name="ListadoPeriodicosSoloGastosNotas" xml:space="preserve">
+    <value>Liste des notes périodiques Dépenses uniquement triées par notes</value>
+  </data>
+  <data name="ListadoPeriodicosSoloIngresosDescripcion" xml:space="preserve">
+    <value>Liste des notes périodiques Revenu uniquement trié par description</value>
+  </data>
+  <data name="ListadoPeriodicosSoloIngresosNotas" xml:space="preserve">
+    <value>Liste des notes périodiques uniquement Revenu trié par notes</value>
   </data>
 </root>

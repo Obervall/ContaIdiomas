@@ -1145,6 +1145,8 @@ Public Class Principal
         Me.TsLabelFormulario.Text = resManager.GetString("Usuario") & ": " & txtAvisoBdActiva.Trim() & " " & rmse.GetString("MsgEspera")
     End Sub
 
+    '*********************************************************************************
+    ' Informes Ordenados de Apuntes Contables
     Private Sub OrdenadoPorFechasToolStripMenuItem_Click(sender As Object, e As EventArgs) Handles OrdenadoPorFechasToolStripMenuItem.Click
         vTituloInforme = rmse.GetString("ListadoApuntesOrdenadoFechas") '1
         TsLabelFormulario.Text = rmse.GetString("ListadoApuntesOrdenadoFechas")
@@ -1199,6 +1201,44 @@ Public Class Principal
         ' Destruimos el formulario.
         frmSeleccionFechas.Dispose()
         vOrdenadoPorImportesAPU = 0
+        Me.TsLabelFormulario.Text = resManager.GetString("Usuario") & ": " & txtAvisoBdActiva.Trim() & " " & rmse.GetString("MsgEspera")
+    End Sub
+
+    'Private Sub OrdenadoPorDescripciónToolStripMenuItem_Click(sender As Object, e As EventArgs)
+    '    vTituloInforme = rmse.GetString("ListadoApuntesOrdenadoDescripcion") '3
+    '    TsLabelFormulario.Text = rmse.GetString("ListadoApuntesOrdenadoDescripcion")
+    '    ' Comprobamos si existe un identificador asociado.
+    '    If ((frmSeleccionFechas Is Nothing) OrElse (Not frmSeleccionFechas.IsHandleCreated)) Then
+    '        frmSeleccionFechas = New SeleccionFechas
+    '    End If
+    '    ' 3. Forzar la traducción y el tamaño correcto antes de medir la ventana
+    '    ActualizarTextosFormulario(frmSeleccionFechas)
+    '    ' Llamamos al formulario de manera modal.
+    '    vOrdenadoPorDescripcionAPU = 1
+    '    frmSeleccionFechas.ShowDialog()
+    '    'MessageBox.Show("Se ha cerrado el formulario.")
+    '    ' Destruimos el formulario.
+    '    frmSeleccionFechas.Dispose()
+    '    vOrdenadoPorDescripcionAPU = 0
+    '    Me.TsLabelFormulario.Text = resManager.GetString("Usuario") & ": " & txtAvisoBdActiva.Trim() & " " & rmse.GetString("MsgEspera")
+    'End Sub
+
+    Private Sub OrdenadoPorNotasToolStripMenuItem_Click(sender As Object, e As EventArgs) Handles OrdenadoPorNotasToolStripMenuItem.Click
+        vTituloInforme = rmse.GetString("ListadoApuntesOrdenadoNotas") '3
+        TsLabelFormulario.Text = rmse.GetString("ListadoApuntesOrdenadoNotas")
+        ' Comprobamos si existe un identificador asociado.
+        If ((frmSeleccionFechas Is Nothing) OrElse (Not frmSeleccionFechas.IsHandleCreated)) Then
+            frmSeleccionFechas = New SeleccionFechas
+        End If
+        ' 3. Forzar la traducción y el tamaño correcto antes de medir la ventana
+        ActualizarTextosFormulario(frmSeleccionFechas)
+        ' Llamamos al formulario de manera modal.
+        vOrdenadoPorNotasAPU = 1
+        frmSeleccionFechas.ShowDialog()
+        'MessageBox.Show("Se ha cerrado el formulario.")
+        ' Destruimos el formulario.
+        frmSeleccionFechas.Dispose()
+        vOrdenadoPorNotasAPU = 0
         Me.TsLabelFormulario.Text = resManager.GetString("Usuario") & ": " & txtAvisoBdActiva.Trim() & " " & rmse.GetString("MsgEspera")
     End Sub
 
@@ -1265,6 +1305,48 @@ Public Class Principal
         Me.TsLabelFormulario.Text = resManager.GetString("Usuario") & ": " & txtAvisoBdActiva.Trim() & " " & rmse.GetString("MsgEspera")
     End Sub
 
+    Private Sub SoloIngresosOrdenadoPorDescripciónToolStripMenuItem_Click(sender As Object, e As EventArgs) Handles SoloIngresosOrdenadoPorDescripciónToolStripMenuItem.Click
+        vTituloInforme = rmse.GetString("ListadoApuntesSoloIngresosDescripcion") '6
+        TsLabelFormulario.Text = rmse.GetString("ListadoApuntesSoloIngresosDescripcion")
+        ' Comprobamos si existe un identificador asociado.
+        If ((frmSeleccionFechas Is Nothing) OrElse (Not frmSeleccionFechas.IsHandleCreated)) Then
+            frmSeleccionFechas = New SeleccionFechas
+        End If
+        ' 3. Forzar la traducción y el tamaño correcto antes de medir la ventana
+        ActualizarTextosFormulario(frmSeleccionFechas)
+        ' Llamamos al formulario de manera modal.
+        vSoloIngresosAPU = 1
+        vOrdenadoPorDescripcionAPU = 1
+        frmSeleccionFechas.ShowDialog()
+        'MessageBox.Show("Se ha cerrado el formulario.")
+        ' Destruimos el formulario.
+        frmSeleccionFechas.Dispose()
+        vSoloIngresosAPU = 0
+        vOrdenadoPorDescripcionAPU = 0
+        Me.TsLabelFormulario.Text = resManager.GetString("Usuario") & ": " & txtAvisoBdActiva.Trim() & " " & rmse.GetString("MsgEspera")
+    End Sub
+
+    Private Sub SoloIngresosOrdenadoPorNotasToolStripMenuItem_Click(sender As Object, e As EventArgs) Handles SoloIngresosOrdenadoPorNotasToolStripMenuItem.Click
+        vTituloInforme = rmse.GetString("ListadoApuntesSoloIngresosNotas") '6
+        TsLabelFormulario.Text = rmse.GetString("ListadoApuntesSoloIngresosNotas")
+        ' Comprobamos si existe un identificador asociado.
+        If ((frmSeleccionFechas Is Nothing) OrElse (Not frmSeleccionFechas.IsHandleCreated)) Then
+            frmSeleccionFechas = New SeleccionFechas
+        End If
+        ' 3. Forzar la traducción y el tamaño correcto antes de medir la ventana
+        ActualizarTextosFormulario(frmSeleccionFechas)
+        ' Llamamos al formulario de manera modal.
+        vSoloIngresosAPU = 1
+        vOrdenadoPorNotasAPU = 1
+        frmSeleccionFechas.ShowDialog()
+        'MessageBox.Show("Se ha cerrado el formulario.")
+        ' Destruimos el formulario.
+        frmSeleccionFechas.Dispose()
+        vSoloIngresosAPU = 0
+        vOrdenadoPorNotasAPU = 0
+        Me.TsLabelFormulario.Text = resManager.GetString("Usuario") & ": " & txtAvisoBdActiva.Trim() & " " & rmse.GetString("MsgEspera")
+    End Sub
+
     Private Sub SoloGastosOrdenadoPorFechasToolStripMenuItem_Click(sender As Object, e As EventArgs) Handles SoloGastosOrdenadoPorFechasToolStripMenuItem.Click
         vTituloInforme = rmse.GetString("ListadoApuntesSoloGastosFechas") '7
         TsLabelFormulario.Text = rmse.GetString("ListadoApuntesSoloGastosFechas")
@@ -1328,6 +1410,50 @@ Public Class Principal
         Me.TsLabelFormulario.Text = resManager.GetString("Usuario") & ": " & txtAvisoBdActiva.Trim() & " " & rmse.GetString("MsgEspera")
     End Sub
 
+    Private Sub SoloGastosOrdenadoPorDescripciónToolStripMenuItem_Click(sender As Object, e As EventArgs) Handles SoloGastosOrdenadoPorDescripciónToolStripMenuItem.Click
+        vTituloInforme = rmse.GetString("ListadoApuntesSoloGastosDescripcion") '9
+        TsLabelFormulario.Text = rmse.GetString("ListadoApuntesSoloGastosDescripcion")
+        ' Comprobamos si existe un identificador asociado.
+        If ((frmSeleccionFechas Is Nothing) OrElse (Not frmSeleccionFechas.IsHandleCreated)) Then
+            frmSeleccionFechas = New SeleccionFechas
+        End If
+        ' 3. Forzar la traducción y el tamaño correcto antes de medir la ventana
+        ActualizarTextosFormulario(frmSeleccionFechas)
+        ' Llamamos al formulario de manera modal.
+        vSoloGastosAPU = 1
+        vOrdenadoPorDescripcionAPU = 1
+        frmSeleccionFechas.ShowDialog()
+        'MessageBox.Show("Se ha cerrado el formulario.")
+        ' Destruimos el formulario.
+        frmSeleccionFechas.Dispose()
+        vSoloIngresosAPU = 0
+        vOrdenadoPorDescripcionAPU = 0
+        Me.TsLabelFormulario.Text = resManager.GetString("Usuario") & ": " & txtAvisoBdActiva.Trim() & " " & rmse.GetString("MsgEspera")
+    End Sub
+
+    Private Sub SoloGastosOrdenadoPorNotasToolStripMenuItem_Click(sender As Object, e As EventArgs) Handles SoloGastosOrdenadoPorNotasToolStripMenuItem.Click
+        vTituloInforme = rmse.GetString("ListadoApuntesSoloGastosNotas") '9
+        TsLabelFormulario.Text = rmse.GetString("ListadoApuntesSoloGastosNotas")
+        ' Comprobamos si existe un identificador asociado.
+        If ((frmSeleccionFechas Is Nothing) OrElse (Not frmSeleccionFechas.IsHandleCreated)) Then
+            frmSeleccionFechas = New SeleccionFechas
+        End If
+        ' 3. Forzar la traducción y el tamaño correcto antes de medir la ventana
+        ActualizarTextosFormulario(frmSeleccionFechas)
+        ' Llamamos al formulario de manera modal.
+        vSoloGastosAPU = 1
+        vOrdenadoPorNotasAPU = 1
+        frmSeleccionFechas.ShowDialog()
+        'MessageBox.Show("Se ha cerrado el formulario.")
+        ' Destruimos el formulario.
+        frmSeleccionFechas.Dispose()
+        vSoloIngresosAPU = 0
+        vOrdenadoPorNotasAPU = 0
+        Me.TsLabelFormulario.Text = resManager.GetString("Usuario") & ": " & txtAvisoBdActiva.Trim() & " " & rmse.GetString("MsgEspera")
+    End Sub
+
+    '******************************************************************************************
+    ' Informes Ordenados de Apuntes Periódicos
     Private Sub OrdenadoPorFechasToolStripMenuItem1_Click(sender As Object, e As EventArgs) Handles OrdenadoPorFechasToolStripMenuItem1.Click
         vTituloInforme = rmse.GetString("ListadoPeriodicosFechas") '10
         TsLabelFormulario.Text = rmse.GetString("ListadoPeriodicosFechas")
@@ -1366,7 +1492,7 @@ Public Class Principal
         Me.TsLabelFormulario.Text = resManager.GetString("Usuario") & ": " & txtAvisoBdActiva.Trim() & " " & rmse.GetString("MsgEspera")
     End Sub
 
-    Private Sub OrdenadoPorImportesToolStripMenuItem2_Click(sender As Object, e As EventArgs) Handles OrdenadoPorImportesToolStripMenuItem2.Click
+    Private Sub OrdenadoPorImportesToolStripMenuItem1_Click(sender As Object, e As EventArgs) Handles OrdenadoPorImportesToolStripMenuItem1.Click
         vTituloInforme = rmse.GetString("ListadoPeriodicosImportes") '12
         TsLabelFormulario.Text = rmse.GetString("ListadoPeriodicosImportes")
         ' Comprobamos si existe un identificador asociado.
@@ -1382,6 +1508,44 @@ Public Class Principal
         ' Destruimos el formulario.
         frmSeleccionFechas.Dispose()
         vOrdenadoPorImportesAPP = 0
+        Me.TsLabelFormulario.Text = resManager.GetString("Usuario") & ": " & txtAvisoBdActiva.Trim() & " " & rmse.GetString("MsgEspera")
+    End Sub
+
+    Private Sub OrdenadoPorDescripciónToolStripMenuItem1_Click(sender As Object, e As EventArgs) Handles OrdenadoPorDescripciónToolStripMenuItem1.Click
+        vTituloInforme = rmse.GetString("ListadoPeriodicosDescripcion") '12
+        TsLabelFormulario.Text = rmse.GetString("ListadoPeriodicosDescripcion")
+        ' Comprobamos si existe un identificador asociado.
+        If ((frmSeleccionFechas Is Nothing) OrElse (Not frmSeleccionFechas.IsHandleCreated)) Then
+            frmSeleccionFechas = New SeleccionFechas
+        End If
+        ' 3. Forzar la traducción y el tamaño correcto antes de medir la ventana
+        ActualizarTextosFormulario(frmSeleccionFechas)
+        ' Llamamos al formulario de manera modal.
+        vOrdenadoPorDescripcionAPP = 1
+        frmSeleccionFechas.ShowDialog()
+        'MessageBox.Show("Se ha cerrado el formulario.")
+        ' Destruimos el formulario.
+        frmSeleccionFechas.Dispose()
+        vOrdenadoPorDescripcionAPP = 0
+        Me.TsLabelFormulario.Text = resManager.GetString("Usuario") & ": " & txtAvisoBdActiva.Trim() & " " & rmse.GetString("MsgEspera")
+    End Sub
+
+    Private Sub OrdenadoPorNotasToolStripMenuItem1_Click(sender As Object, e As EventArgs) Handles OrdenadoPorNotasToolStripMenuItem1.Click
+        vTituloInforme = rmse.GetString("ListadoPeriodicosNotas") '12
+        TsLabelFormulario.Text = rmse.GetString("ListadoPeriodicosNotas")
+        ' Comprobamos si existe un identificador asociado.
+        If ((frmSeleccionFechas Is Nothing) OrElse (Not frmSeleccionFechas.IsHandleCreated)) Then
+            frmSeleccionFechas = New SeleccionFechas
+        End If
+        ' 3. Forzar la traducción y el tamaño correcto antes de medir la ventana
+        ActualizarTextosFormulario(frmSeleccionFechas)
+        ' Llamamos al formulario de manera modal.
+        vOrdenadoPorNotasAPP = 1
+        frmSeleccionFechas.ShowDialog()
+        'MessageBox.Show("Se ha cerrado el formulario.")
+        ' Destruimos el formulario.
+        frmSeleccionFechas.Dispose()
+        vOrdenadoPorNotasAPP = 0
         Me.TsLabelFormulario.Text = resManager.GetString("Usuario") & ": " & txtAvisoBdActiva.Trim() & " " & rmse.GetString("MsgEspera")
     End Sub
 
@@ -1448,6 +1612,48 @@ Public Class Principal
         Me.TsLabelFormulario.Text = resManager.GetString("Usuario") & ": " & txtAvisoBdActiva.Trim() & " " & rmse.GetString("MsgEspera")
     End Sub
 
+    Private Sub SoloIngresosOrdenadoPorDescripciónToolStripMenuItem1_Click(sender As Object, e As EventArgs) Handles SoloIngresosOrdenadoPorDescripciónToolStripMenuItem1.Click
+        vTituloInforme = rmse.GetString("ListadoPeriodicosSoloIngresosDescripcion") '15
+        TsLabelFormulario.Text = rmse.GetString("ListadoPeriodicosSoloIngresosDescripcion")
+        ' Comprobamos si existe un identificador asociado.
+        If ((frmSeleccionFechas Is Nothing) OrElse (Not frmSeleccionFechas.IsHandleCreated)) Then
+            frmSeleccionFechas = New SeleccionFechas
+        End If
+        ' 3. Forzar la traducción y el tamaño correcto antes de medir la ventana
+        ActualizarTextosFormulario(frmSeleccionFechas)
+        ' Llamamos al formulario de manera modal.
+        vSoloIngresosAPP = 1
+        vOrdenadoPorDescripcionAPP = 1
+        frmSeleccionFechas.ShowDialog()
+        'MessageBox.Show("Se ha cerrado el formulario.")
+        ' Destruimos el formulario.
+        frmSeleccionFechas.Dispose()
+        vSoloIngresosAPP = 0
+        vOrdenadoPorDescripcionAPP = 0
+        Me.TsLabelFormulario.Text = resManager.GetString("Usuario") & ": " & txtAvisoBdActiva.Trim() & " " & rmse.GetString("MsgEspera")
+    End Sub
+
+    Private Sub SoloIngresosOrdenadoPorNotasToolStripMenuItem1_Click(sender As Object, e As EventArgs) Handles SoloIngresosOrdenadoPorNotasToolStripMenuItem1.Click
+        vTituloInforme = rmse.GetString("ListadoPeriodicosSoloIngresosNotas") '15
+        TsLabelFormulario.Text = rmse.GetString("ListadoPeriodicosSoloIngresosNotas")
+        ' Comprobamos si existe un identificador asociado.
+        If ((frmSeleccionFechas Is Nothing) OrElse (Not frmSeleccionFechas.IsHandleCreated)) Then
+            frmSeleccionFechas = New SeleccionFechas
+        End If
+        ' 3. Forzar la traducción y el tamaño correcto antes de medir la ventana
+        ActualizarTextosFormulario(frmSeleccionFechas)
+        ' Llamamos al formulario de manera modal.
+        vSoloIngresosAPP = 1
+        vOrdenadoPorNotasAPP = 1
+        frmSeleccionFechas.ShowDialog()
+        'MessageBox.Show("Se ha cerrado el formulario.")
+        ' Destruimos el formulario.
+        frmSeleccionFechas.Dispose()
+        vSoloIngresosAPP = 0
+        vOrdenadoPorNotasAPP = 0
+        Me.TsLabelFormulario.Text = resManager.GetString("Usuario") & ": " & txtAvisoBdActiva.Trim() & " " & rmse.GetString("MsgEspera")
+    End Sub
+
     Private Sub SoloGastosOrdenadoPorFechasToolStripMenuItem1_Click(sender As Object, e As EventArgs) Handles SoloGastosOrdenadoPorFechasToolStripMenuItem1.Click
         vTituloInforme = rmse.GetString("ListadoPeriodicosSoloGastosFechas")  '16
         TsLabelFormulario.Text = rmse.GetString("ListadoPeriodicosSoloGastosFechas")
@@ -1508,6 +1714,48 @@ Public Class Principal
         frmSeleccionFechas.Dispose()
         vSoloIngresosAPP = 0
         vOrdenadoPorImportesAPP = 0
+        Me.TsLabelFormulario.Text = resManager.GetString("Usuario") & ": " & txtAvisoBdActiva.Trim() & " " & rmse.GetString("MsgEspera")
+    End Sub
+
+    Private Sub SoloGastosOrdenadoPorDescripciónToolStripMenuItem1_Click(sender As Object, e As EventArgs) Handles SoloGastosOrdenadoPorDescripciónToolStripMenuItem1.Click
+        vTituloInforme = rmse.GetString("ListadoPeriodicosSoloGastosDescripcion") '18
+        TsLabelFormulario.Text = rmse.GetString("ListadoPeriodicosSoloGastosDescripcion")
+        ' Comprobamos si existe un identificador asociado.
+        If ((frmSeleccionFechas Is Nothing) OrElse (Not frmSeleccionFechas.IsHandleCreated)) Then
+            frmSeleccionFechas = New SeleccionFechas
+        End If
+        ' 3. Forzar la traducción y el tamaño correcto antes de medir la ventana
+        ActualizarTextosFormulario(frmSeleccionFechas)
+        ' Llamamos al formulario de manera modal.
+        vSoloGastosAPP = 1
+        vOrdenadoPorDescripcionAPP = 1
+        frmSeleccionFechas.ShowDialog()
+        'MessageBox.Show("Se ha cerrado el formulario.")
+        ' Destruimos el formulario.
+        frmSeleccionFechas.Dispose()
+        vSoloGastosAPP = 0
+        vOrdenadoPorDescripcionAPP = 0
+        Me.TsLabelFormulario.Text = resManager.GetString("Usuario") & ": " & txtAvisoBdActiva.Trim() & " " & rmse.GetString("MsgEspera")
+    End Sub
+
+    Private Sub SoloGastosOrdenadoPorNotasToolStripMenuItem1_Click(sender As Object, e As EventArgs) Handles SoloGastosOrdenadoPorNotasToolStripMenuItem1.Click
+        vTituloInforme = rmse.GetString("ListadoPeriodicosSoloGastosNotas") '18
+        TsLabelFormulario.Text = rmse.GetString("ListadoPeriodicosSoloGastosNotas")
+        ' Comprobamos si existe un identificador asociado.
+        If ((frmSeleccionFechas Is Nothing) OrElse (Not frmSeleccionFechas.IsHandleCreated)) Then
+            frmSeleccionFechas = New SeleccionFechas
+        End If
+        ' 3. Forzar la traducción y el tamaño correcto antes de medir la ventana
+        ActualizarTextosFormulario(frmSeleccionFechas)
+        ' Llamamos al formulario de manera modal.
+        vSoloGastosAPP = 1
+        vOrdenadoPorNotasAPP = 1
+        frmSeleccionFechas.ShowDialog()
+        'MessageBox.Show("Se ha cerrado el formulario.")
+        ' Destruimos el formulario.
+        frmSeleccionFechas.Dispose()
+        vSoloGastosAPP = 0
+        vOrdenadoPorNotasAPP = 0
         Me.TsLabelFormulario.Text = resManager.GetString("Usuario") & ": " & txtAvisoBdActiva.Trim() & " " & rmse.GetString("MsgEspera")
     End Sub
 

@@ -76,9 +76,9 @@ Module Funciones
 	Public txtAvisoBdActiva As String = ""
 	Public vActivado, vAviso As Boolean
 
-    Public vOrdenadoPorFechasAPU, vOrdenadoPorConceptosAPU, vOrdenadoPorImportesAPU As Integer
+    Public vOrdenadoPorFechasAPU, vOrdenadoPorConceptosAPU, vOrdenadoPorImportesAPU, vOrdenadoPorDescripcionAPU, vOrdenadoPorNotasAPU As Integer
     Public vSoloIngresosAPU, vSoloGastosAPU, centroX, AnchoFrmPrincipal, posX, posY As Integer
-    Public vOrdenadoPorFechasAPP, vOrdenadoPorConceptosAPP, vOrdenadoPorImportesAPP As Integer
+    Public vOrdenadoPorFechasAPP, vOrdenadoPorConceptosAPP, vOrdenadoPorImportesAPP, vOrdenadoPorDescripcionAPP, vOrdenadoPorNotasAPP As Integer
     Public vSoloIngresosAPP, vSoloGastosAPP, vFecha1Enero, vFecha31Diciembre, vCantAños As Integer
     Public vRuta, vVersion, vNewVersion, vHayNuevaVersion, vNuevaVersion, vMoneda As String
     Public resManager As New ResourceManager("Contahogar.Recursos", Assembly.GetExecutingAssembly())

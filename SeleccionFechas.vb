@@ -54,7 +54,7 @@ Public Class SeleccionFechas
         ' =========================================================================
         ' 🌟 BLOQUE 1: INFORME DE APUNTES CONTABLES (INNER JOIN CON CONCEPTOS)
         ' =========================================================================
-        If vOrdenadoPorFechasAPU = 1 Or vOrdenadoPorConceptosAPU = 1 Or vOrdenadoPorImportesAPU = 1 Then
+        If vOrdenadoPorFechasAPU = 1 Or vOrdenadoPorConceptosAPU = 1 Or vOrdenadoPorImportesAPU = 1 Or vOrdenadoPorDescripcionAPU = 1 Or vOrdenadoPorNotasAPU = 1 Then
             ' Cruzamos apuntes con conceptos para extraer el CodigoCON legible en la segunda columna (Celdas(1))
             vtipoSql = "SELECT apuntes.FechaAPU, conceptos.CodigoCON, apuntes.DescripcionAPU, apuntes.ImporteAPU, apuntes.ImporteAPU, apuntes.NotasAPU, apuntes.CuentaAPU, apuntes.CodigoAPU " &
                        "FROM apuntes " &
@@ -84,19 +84,22 @@ Public Class SeleccionFechas
             ' Configuramos la ordenación alfabética real por el nombre del concepto
             If vOrdenadoPorFechasAPU = 1 Then
                 vtipoSql += " ORDER BY apuntes.FechaAPU ASC"
-            End If
-            If vOrdenadoPorConceptosAPU = 1 Then
-                vtipoSql += " ORDER BY conceptos.CodigoCON ASC, apuntes.FechaAPU ASC "
-            End If
-            If vOrdenadoPorImportesAPU = 1 Then
-                vtipoSql += " ORDER BY apuntes.ImporteAPU ASC, apuntes.FechaAPU ASC "
+            ElseIf vOrdenadoPorConceptosAPU = 1 Then
+                vtipoSql += " ORDER BY conceptos.CodigoCON ASC, apuntes.FechaAPU ASC"
+            ElseIf vOrdenadoPorImportesAPU = 1 Then
+                vtipoSql += " ORDER BY apuntes.ImporteAPU ASC, apuntes.FechaAPU ASC"
+            ElseIf vOrdenadoPorDescripcionAPU = 1 Then
+                vtipoSql += " ORDER BY apuntes.DescripcionAPU ASC, apuntes.FechaAPU ASC"
+            ElseIf vOrdenadoPorNotasAPU = 1 Then
+                'vtipoSql += " ORDER BY apuntes.NotasAPU ASC, apuntes.FechaAPU ASC"
+                vtipoSql += " ORDER BY IIf(IsNull(apuntes.NotasAPU) Or apuntes.NotasAPU='', 1, 0), apuntes.NotasAPU ASC"
             End If
         End If
 
         ' =========================================================================
         ' 🌟 BLOQUE 2: INFORME DE APUNTES PERIÓDICOS (INNER JOIN CON CONCEPTOS)
         ' =========================================================================
-        If vOrdenadoPorFechasAPP = 1 Or vOrdenadoPorConceptosAPP = 1 Or vOrdenadoPorImportesAPP = 1 Then
+        If vOrdenadoPorFechasAPP = 1 Or vOrdenadoPorConceptosAPP = 1 Or vOrdenadoPorImportesAPP = 1 Or vOrdenadoPorDescripcionAPP = 1 Or vOrdenadoPorNotasAPP = 1 Then
             ' Cruzamos apuper con conceptos para extraer el CodigoCON legible en la segunda columna (Celdas(1))
             vtipoSql = "SELECT apuper.FechaAPP, conceptos.CodigoCON, apuper.DescripcionAPP, apuper.ImporteAPP, apuper.ImporteAPP, apuper.NotasAPP, apuper.CuentaAPP, apuper.CodigoAPP " &
                        "FROM apuper " &
@@ -123,12 +126,14 @@ Public Class SeleccionFechas
             ' Configuramos la ordenación alfabética real por el nombre del concepto
             If vOrdenadoPorFechasAPP = 1 Then
                 vtipoSql += " ORDER BY apuper.FechaAPP ASC"
-            End If
-            If vOrdenadoPorConceptosAPP = 1 Then
+            ElseIf vOrdenadoPorConceptosAPP = 1 Then
                 vtipoSql += " ORDER BY conceptos.CodigoCON ASC, apuper.FechaAPP ASC"
-            End If
-            If vOrdenadoPorImportesAPP = 1 Then
+            ElseIf vOrdenadoPorImportesAPP = 1 Then
                 vtipoSql += " ORDER BY apuper.ImporteAPP ASC, apuper.FechaAPP ASC"
+            ElseIf vOrdenadoPorDescripcionAPP = 1 Then
+                vtipoSql += " ORDER BY apuper.DescripcionAPP ASC, apuper.FechaAPP ASC"
+            ElseIf vOrdenadoPorNotasAPP = 1 Then
+                vtipoSql += " ORDER BY IIf(IsNull(apuper.NotasAPP) Or apuper.NotasAPP='', 1, 0), apuper.NotasAPP ASC"
             End If
         End If
 

@@ -255,9 +255,6 @@
   <data name="OrdenadoPorConceptosToolStripMenuItem1.Text" xml:space="preserve">
     <value>Ordenat per Conceptes</value>
   </data>
-  <data name="OrdenadoPorImportesToolStripMenuItem2.Text" xml:space="preserve">
-    <value>Ordenat per Imports</value>
-  </data>
   <data name="SoloIngresosOrdenadoPorFechasToolStripMenuItem1.Text" xml:space="preserve">
     <value>Només Ingressos Ordenat per Dates</value>
   </data>
@@ -709,5 +706,77 @@ a la versió premium en qualsevol moment.</value>
   </data>
   <data name="BtnEstrella.ToolTipText" xml:space="preserve">
     <value>Valorar amb Estrelles Daurades ContaHogar 3.0 Premium</value>
+  </data>
+  <data name="OrdenadoPorNotasToolStripMenuItem.Text" xml:space="preserve">
+    <value>Ordenat per Notes</value>
+  </data>
+  <data name="SoloIngresosOrdenadoPorDescripciónToolStripMenuItem.Text" xml:space="preserve">
+    <value>Només Ingressos Ordenat per Descripció</value>
+  </data>
+  <data name="SoloIngresosOrdenadoPorNotasToolStripMenuItem.Text" xml:space="preserve">
+    <value>Només Ingressos Ordenat per Notes</value>
+  </data>
+  <data name="SoloGastosOrdenadoPorDescripciónToolStripMenuItem.Text" xml:space="preserve">
+    <value>Només Despeses Ordenat per Descripció</value>
+  </data>
+  <data name="SoloGastosOrdenadoPorNotasToolStripMenuItem.Text" xml:space="preserve">
+    <value>Només Despeses Ordenat per Notes</value>
+  </data>
+  <data name="OrdenadoPorImportesToolStripMenuItem1.Text" xml:space="preserve">
+    <value>Ordenat per Imports</value>
+  </data>
+  <data name="OrdenadoPorDescripciónToolStripMenuItem1.Text" xml:space="preserve">
+    <value>Ordenat per Descripció</value>
+  </data>
+  <data name="OrdenadoPorNotasToolStripMenuItem1.Text" xml:space="preserve">
+    <value>Ordenat per Notes</value>
+  </data>
+  <data name="SoloIngresosOrdenadoPorDescripciónToolStripMenuItem1.Text" xml:space="preserve">
+    <value>Només Ingressos Ordenat per Descripció</value>
+  </data>
+  <data name="SoloIngresosOrdenadoPorNotasToolStripMenuItem1.Text" xml:space="preserve">
+    <value>Només Ingressos Ordenat per Notes</value>
+  </data>
+  <data name="SoloGastosOrdenadoPorDescripciónToolStripMenuItem1.Text" xml:space="preserve">
+    <value>Només Despeses Ordenat per Descripció</value>
+  </data>
+  <data name="SoloGastosOrdenadoPorNotasToolStripMenuItem1.Text" xml:space="preserve">
+    <value>Només Despeses Ordenat per Notes</value>
+  </data>
+  <data name="ListadoApuntesOrdenadoDescripcion" xml:space="preserve">
+    <value>Llista de notes ordenat per descripció</value>
+  </data>
+  <data name="ListadoApuntesOrdenadoNotas" xml:space="preserve">
+    <value>Llista de notes ordenat per notes</value>
+  </data>
+  <data name="ListadoApuntesSoloIngresosDescripcion" xml:space="preserve">
+    <value>Llistat Apunts Només Ingressos Ordenat per Descripció</value>
+  </data>
+  <data name="ListadoApuntesSoloIngresosNotas" xml:space="preserve">
+    <value>Llistat Apunts Només Ingressos Ordenat per Notes</value>
+  </data>
+  <data name="ListadoApuntesSoloGastosDescripcion" xml:space="preserve">
+    <value>Llista de despeses només de notes ordenat per descripció</value>
+  </data>
+  <data name="ListadoApuntesSoloGastosNotas" xml:space="preserve">
+    <value>Llistat Apunts Només Despeses Ordenat per Notes</value>
+  </data>
+  <data name="ListadoPeriodicosDescripcion" xml:space="preserve">
+    <value>Llistat Apunts Periòdics Ordenat per Descripció</value>
+  </data>
+  <data name="ListadoPeriodicosNotas" xml:space="preserve">
+    <value>Llistat Apunts Periòdics Ordenat per Notes</value>
+  </data>
+  <data name="ListadoPeriodicosSoloGastosDescripcion" xml:space="preserve">
+    <value>Llistat Apunts Periòdics Només Despeses Ordenat per Descripció</value>
+  </data>
+  <data name="ListadoPeriodicosSoloGastosNotas" xml:space="preserve">
+    <value>Llistat Apunts Periòdics Només Despeses Ordenat per Notes</value>
+  </data>
+  <data name="ListadoPeriodicosSoloIngresosDescripcion" xml:space="preserve">
+    <value>Llistat Apunts Periòdics Només Ingressos Ordenat per Descripció</value>
+  </data>
+  <data name="ListadoPeriodicosSoloIngresosNotas" xml:space="preserve">
+    <value>Llistat Apunts Periòdics Només Ingressos Ordenat per Notes</value>
   </data>
 </root>

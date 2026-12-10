@@ -145,7 +145,7 @@
     <value>EVOLUCIÓ DELS BALANÇOS FINS ARA</value>
   </data>
   <data name="NoHayMovimientosEjercicoActual" xml:space="preserve">
-    <value>Atenció: L'element seleccionat no té moviments registrats en l'exercici fiscal actual</value>
+    <value>Atenció: L'element seleccionat no té moviments registrats en l'exercici actual</value>
   </data>
   <data name="DatosMostradosCero" xml:space="preserve">
     <value>abans de la data límit. Les dades es mostraran a zero, canvia la data per avaluar.</value>

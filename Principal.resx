@@ -381,64 +381,100 @@
     <value>Presupuestos</value>
   </data>
   <data name="OrdenadoPorFechasToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>353, 26</value>
+    <value>361, 26</value>
   </data>
   <data name="OrdenadoPorFechasToolStripMenuItem.Text" xml:space="preserve">
     <value>Ordenado por Fechas</value>
   </data>
   <data name="OrdenadoPorConceptosToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>353, 26</value>
+    <value>361, 26</value>
   </data>
   <data name="OrdenadoPorConceptosToolStripMenuItem.Text" xml:space="preserve">
     <value>Ordenado por Conceptos</value>
   </data>
   <data name="OrdenadoporImportesToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>353, 26</value>
+    <value>361, 26</value>
   </data>
   <data name="OrdenadoporImportesToolStripMenuItem.Text" xml:space="preserve">
     <value>Ordenado por Importes</value>
   </data>
+  <data name="OrdenadoPorDescripciónToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>361, 26</value>
+  </data>
+  <data name="OrdenadoPorDescripciónToolStripMenuItem.Text" xml:space="preserve">
+    <value>Ordenado por Descripción</value>
+  </data>
+  <data name="OrdenadoPorNotasToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>361, 26</value>
+  </data>
+  <data name="OrdenadoPorNotasToolStripMenuItem.Text" xml:space="preserve">
+    <value>Ordenado por Notas</value>
+  </data>
   <data name="ToolStripSeparator11.Size" type="System.Drawing.Size, System.Drawing">
-    <value>350, 6</value>
+    <value>358, 6</value>
   </data>
   <data name="SoloIngresosOrdenadoPorFechasToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>353, 26</value>
+    <value>361, 26</value>
   </data>
   <data name="SoloIngresosOrdenadoPorFechasToolStripMenuItem.Text" xml:space="preserve">
     <value>Solo Ingresos Ordenado por Fechas</value>
   </data>
   <data name="SoloIngresosOrdenadoPorConceptosToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>353, 26</value>
+    <value>361, 26</value>
   </data>
   <data name="SoloIngresosOrdenadoPorConceptosToolStripMenuItem.Text" xml:space="preserve">
     <value>Solo Ingresos Ordenado por Conceptos</value>
   </data>
   <data name="SoloIngresosOrdenadoPorImportesToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>353, 26</value>
+    <value>361, 26</value>
   </data>
   <data name="SoloIngresosOrdenadoPorImportesToolStripMenuItem.Text" xml:space="preserve">
     <value>Solo Ingresos Ordenado por Importes</value>
   </data>
+  <data name="SoloIngresosOrdenadoPorDescripciónToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>361, 26</value>
+  </data>
+  <data name="SoloIngresosOrdenadoPorDescripciónToolStripMenuItem.Text" xml:space="preserve">
+    <value>Solo Ingresos Ordenado por Descripción</value>
+  </data>
+  <data name="SoloIngresosOrdenadoPorNotasToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>361, 26</value>
+  </data>
+  <data name="SoloIngresosOrdenadoPorNotasToolStripMenuItem.Text" xml:space="preserve">
+    <value>Solo Ingresos Ordenado por Notas</value>
+  </data>
   <data name="ToolStripSeparator12.Size" type="System.Drawing.Size, System.Drawing">
-    <value>350, 6</value>
+    <value>358, 6</value>
   </data>
   <data name="SoloGastosOrdenadoPorFechasToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>353, 26</value>
+    <value>361, 26</value>
   </data>
   <data name="SoloGastosOrdenadoPorFechasToolStripMenuItem.Text" xml:space="preserve">
     <value>Solo Gastos Ordenado por Fechas</value>
   </data>
   <data name="SoloGastosOrdenadoPorConceptosToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>353, 26</value>
+    <value>361, 26</value>
   </data>
   <data name="SoloGastosOrdenadoPorConceptosToolStripMenuItem.Text" xml:space="preserve">
     <value>Solo Gastos Ordenado por Conceptos</value>
   </data>
   <data name="SoloGastosOrdenadoPorImportesToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>353, 26</value>
+    <value>361, 26</value>
   </data>
   <data name="SoloGastosOrdenadoPorImportesToolStripMenuItem.Text" xml:space="preserve">
     <value>Solo Gastos Ordenado por Importes</value>
+  </data>
+  <data name="SoloGastosOrdenadoPorDescripciónToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>361, 26</value>
+  </data>
+  <data name="SoloGastosOrdenadoPorDescripciónToolStripMenuItem.Text" xml:space="preserve">
+    <value>Solo Gastos Ordenado por Descripción</value>
+  </data>
+  <data name="SoloGastosOrdenadoPorNotasToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>361, 26</value>
+  </data>
+  <data name="SoloGastosOrdenadoPorNotasToolStripMenuItem.Text" xml:space="preserve">
+    <value>Solo Gastos Ordenado por Notas</value>
   </data>
   <data name="ListadosDeApuntesToolStripMenuItem.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
@@ -455,64 +491,100 @@
     <value>Listados de Apuntes</value>
   </data>
   <data name="OrdenadoPorFechasToolStripMenuItem1.Size" type="System.Drawing.Size, System.Drawing">
-    <value>353, 26</value>
+    <value>361, 26</value>
   </data>
   <data name="OrdenadoPorFechasToolStripMenuItem1.Text" xml:space="preserve">
     <value>Ordenado por Fechas</value>
   </data>
   <data name="OrdenadoPorConceptosToolStripMenuItem1.Size" type="System.Drawing.Size, System.Drawing">
-    <value>353, 26</value>
+    <value>361, 26</value>
   </data>
   <data name="OrdenadoPorConceptosToolStripMenuItem1.Text" xml:space="preserve">
     <value>Ordenado por Conceptos</value>
   </data>
-  <data name="OrdenadoPorImportesToolStripMenuItem2.Size" type="System.Drawing.Size, System.Drawing">
-    <value>353, 26</value>
+  <data name="OrdenadoPorImportesToolStripMenuItem1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>361, 26</value>
   </data>
-  <data name="OrdenadoPorImportesToolStripMenuItem2.Text" xml:space="preserve">
+  <data name="OrdenadoPorImportesToolStripMenuItem1.Text" xml:space="preserve">
     <value>Ordenado por Importes</value>
   </data>
+  <data name="OrdenadoPorDescripciónToolStripMenuItem1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>361, 26</value>
+  </data>
+  <data name="OrdenadoPorDescripciónToolStripMenuItem1.Text" xml:space="preserve">
+    <value>Ordenado por Descripción</value>
+  </data>
+  <data name="OrdenadoPorNotasToolStripMenuItem1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>361, 26</value>
+  </data>
+  <data name="OrdenadoPorNotasToolStripMenuItem1.Text" xml:space="preserve">
+    <value>Ordenado por Notas</value>
+  </data>
   <data name="ToolStripSeparator13.Size" type="System.Drawing.Size, System.Drawing">
-    <value>350, 6</value>
+    <value>358, 6</value>
   </data>
   <data name="SoloIngresosOrdenadoPorFechasToolStripMenuItem1.Size" type="System.Drawing.Size, System.Drawing">
-    <value>353, 26</value>
+    <value>361, 26</value>
   </data>
   <data name="SoloIngresosOrdenadoPorFechasToolStripMenuItem1.Text" xml:space="preserve">
     <value>Solo Ingresos Ordenado por Fechas</value>
   </data>
   <data name="SoloIngresosOrdenadoPorConceptosToolStripMenuItem1.Size" type="System.Drawing.Size, System.Drawing">
-    <value>353, 26</value>
+    <value>361, 26</value>
   </data>
   <data name="SoloIngresosOrdenadoPorConceptosToolStripMenuItem1.Text" xml:space="preserve">
     <value>Solo Ingresos Ordenado por Conceptos</value>
   </data>
   <data name="SoloIngresosOrdenadoPorImportesToolStripMenuItem1.Size" type="System.Drawing.Size, System.Drawing">
-    <value>353, 26</value>
+    <value>361, 26</value>
   </data>
   <data name="SoloIngresosOrdenadoPorImportesToolStripMenuItem1.Text" xml:space="preserve">
     <value>Solo Ingresos Ordenado por Importes</value>
   </data>
+  <data name="SoloIngresosOrdenadoPorDescripciónToolStripMenuItem1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>361, 26</value>
+  </data>
+  <data name="SoloIngresosOrdenadoPorDescripciónToolStripMenuItem1.Text" xml:space="preserve">
+    <value>Solo Ingresos Ordenado por Descripción</value>
+  </data>
+  <data name="SoloIngresosOrdenadoPorNotasToolStripMenuItem1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>361, 26</value>
+  </data>
+  <data name="SoloIngresosOrdenadoPorNotasToolStripMenuItem1.Text" xml:space="preserve">
+    <value>Solo Ingresos Ordenado por Notas</value>
+  </data>
   <data name="ToolStripSeparator14.Size" type="System.Drawing.Size, System.Drawing">
-    <value>350, 6</value>
+    <value>358, 6</value>
   </data>
   <data name="SoloGastosOrdenadoPorFechasToolStripMenuItem1.Size" type="System.Drawing.Size, System.Drawing">
-    <value>353, 26</value>
+    <value>361, 26</value>
   </data>
   <data name="SoloGastosOrdenadoPorFechasToolStripMenuItem1.Text" xml:space="preserve">
     <value>Solo Gastos Ordenado por Fechas</value>
   </data>
   <data name="SoloGastosOrdenadoPorConceptosToolStripMenuItem1.Size" type="System.Drawing.Size, System.Drawing">
-    <value>353, 26</value>
+    <value>361, 26</value>
   </data>
   <data name="SoloGastosOrdenadoPorConceptosToolStripMenuItem1.Text" xml:space="preserve">
     <value>Solo Gastos Ordenado por Conceptos</value>
   </data>
   <data name="SoloGastosOrdenadoPorImportesToolStripMenuItem1.Size" type="System.Drawing.Size, System.Drawing">
-    <value>353, 26</value>
+    <value>361, 26</value>
   </data>
   <data name="SoloGastosOrdenadoPorImportesToolStripMenuItem1.Text" xml:space="preserve">
     <value>Solo Gastos Ordenado por Importes</value>
+  </data>
+  <data name="SoloGastosOrdenadoPorDescripciónToolStripMenuItem1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>361, 26</value>
+  </data>
+  <data name="SoloGastosOrdenadoPorDescripciónToolStripMenuItem1.Text" xml:space="preserve">
+    <value>Solo Gastos Ordenado por Descripción</value>
+  </data>
+  <data name="SoloGastosOrdenadoPorNotasToolStripMenuItem1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>361, 26</value>
+  </data>
+  <data name="SoloGastosOrdenadoPorNotasToolStripMenuItem1.Text" xml:space="preserve">
+    <value>Solo Gastos Ordenado por Notas</value>
   </data>
   <data name="ListadosDeApuntesPeriodicosToolStripMenuItem.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
@@ -527,7 +599,7 @@
     <value>463, 26</value>
   </data>
   <data name="ListadosDeApuntesPeriodicosToolStripMenuItem.Text" xml:space="preserve">
-    <value>Listados de Apuntes Periódicos</value>
+    <value>Listado de Apuntes Periódicos</value>
   </data>
   <data name="ToolStripSeparator4.Size" type="System.Drawing.Size, System.Drawing">
     <value>460, 6</value>
@@ -8131,6 +8203,12 @@
   <data name="&gt;&gt;OrdenadoporImportesToolStripMenuItem.Type" xml:space="preserve">
     <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
+  <data name="&gt;&gt;OrdenadoPorNotasToolStripMenuItem.Name" xml:space="preserve">
+    <value>OrdenadoPorNotasToolStripMenuItem</value>
+  </data>
+  <data name="&gt;&gt;OrdenadoPorNotasToolStripMenuItem.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
   <data name="&gt;&gt;ToolStripSeparator11.Name" xml:space="preserve">
     <value>ToolStripSeparator11</value>
   </data>
@@ -8153,6 +8231,18 @@
     <value>SoloIngresosOrdenadoPorImportesToolStripMenuItem</value>
   </data>
   <data name="&gt;&gt;SoloIngresosOrdenadoPorImportesToolStripMenuItem.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;SoloIngresosOrdenadoPorDescripciónToolStripMenuItem.Name" xml:space="preserve">
+    <value>SoloIngresosOrdenadoPorDescripciónToolStripMenuItem</value>
+  </data>
+  <data name="&gt;&gt;SoloIngresosOrdenadoPorDescripciónToolStripMenuItem.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;SoloIngresosOrdenadoPorNotasToolStripMenuItem.Name" xml:space="preserve">
+    <value>SoloIngresosOrdenadoPorNotasToolStripMenuItem</value>
+  </data>
+  <data name="&gt;&gt;SoloIngresosOrdenadoPorNotasToolStripMenuItem.Type" xml:space="preserve">
     <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="&gt;&gt;ToolStripSeparator12.Name" xml:space="preserve">
@@ -8179,6 +8269,18 @@
   <data name="&gt;&gt;SoloGastosOrdenadoPorImportesToolStripMenuItem.Type" xml:space="preserve">
     <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
+  <data name="&gt;&gt;SoloGastosOrdenadoPorDescripciónToolStripMenuItem.Name" xml:space="preserve">
+    <value>SoloGastosOrdenadoPorDescripciónToolStripMenuItem</value>
+  </data>
+  <data name="&gt;&gt;SoloGastosOrdenadoPorDescripciónToolStripMenuItem.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;SoloGastosOrdenadoPorNotasToolStripMenuItem.Name" xml:space="preserve">
+    <value>SoloGastosOrdenadoPorNotasToolStripMenuItem</value>
+  </data>
+  <data name="&gt;&gt;SoloGastosOrdenadoPorNotasToolStripMenuItem.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
   <data name="&gt;&gt;ListadosDeApuntesPeriodicosToolStripMenuItem.Name" xml:space="preserve">
     <value>ListadosDeApuntesPeriodicosToolStripMenuItem</value>
   </data>
@@ -8197,10 +8299,22 @@
   <data name="&gt;&gt;OrdenadoPorConceptosToolStripMenuItem1.Type" xml:space="preserve">
     <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
-  <data name="&gt;&gt;OrdenadoPorImportesToolStripMenuItem2.Name" xml:space="preserve">
-    <value>OrdenadoPorImportesToolStripMenuItem2</value>
+  <data name="&gt;&gt;OrdenadoPorImportesToolStripMenuItem1.Name" xml:space="preserve">
+    <value>OrdenadoPorImportesToolStripMenuItem1</value>
   </data>
-  <data name="&gt;&gt;OrdenadoPorImportesToolStripMenuItem2.Type" xml:space="preserve">
+  <data name="&gt;&gt;OrdenadoPorImportesToolStripMenuItem1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;OrdenadoPorDescripciónToolStripMenuItem1.Name" xml:space="preserve">
+    <value>OrdenadoPorDescripciónToolStripMenuItem1</value>
+  </data>
+  <data name="&gt;&gt;OrdenadoPorDescripciónToolStripMenuItem1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;OrdenadoPorNotasToolStripMenuItem1.Name" xml:space="preserve">
+    <value>OrdenadoPorNotasToolStripMenuItem1</value>
+  </data>
+  <data name="&gt;&gt;OrdenadoPorNotasToolStripMenuItem1.Type" xml:space="preserve">
     <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="&gt;&gt;ToolStripSeparator13.Name" xml:space="preserve">
@@ -8227,6 +8341,18 @@
   <data name="&gt;&gt;SoloIngresosOrdenadoPorImportesToolStripMenuItem1.Type" xml:space="preserve">
     <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
+  <data name="&gt;&gt;SoloIngresosOrdenadoPorDescripciónToolStripMenuItem1.Name" xml:space="preserve">
+    <value>SoloIngresosOrdenadoPorDescripciónToolStripMenuItem1</value>
+  </data>
+  <data name="&gt;&gt;SoloIngresosOrdenadoPorDescripciónToolStripMenuItem1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;SoloIngresosOrdenadoPorNotasToolStripMenuItem1.Name" xml:space="preserve">
+    <value>SoloIngresosOrdenadoPorNotasToolStripMenuItem1</value>
+  </data>
+  <data name="&gt;&gt;SoloIngresosOrdenadoPorNotasToolStripMenuItem1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
   <data name="&gt;&gt;ToolStripSeparator14.Name" xml:space="preserve">
     <value>ToolStripSeparator14</value>
   </data>
@@ -8249,6 +8375,18 @@
     <value>SoloGastosOrdenadoPorImportesToolStripMenuItem1</value>
   </data>
   <data name="&gt;&gt;SoloGastosOrdenadoPorImportesToolStripMenuItem1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;SoloGastosOrdenadoPorDescripciónToolStripMenuItem1.Name" xml:space="preserve">
+    <value>SoloGastosOrdenadoPorDescripciónToolStripMenuItem1</value>
+  </data>
+  <data name="&gt;&gt;SoloGastosOrdenadoPorDescripciónToolStripMenuItem1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;SoloGastosOrdenadoPorNotasToolStripMenuItem1.Name" xml:space="preserve">
+    <value>SoloGastosOrdenadoPorNotasToolStripMenuItem1</value>
+  </data>
+  <data name="&gt;&gt;SoloGastosOrdenadoPorNotasToolStripMenuItem1.Type" xml:space="preserve">
     <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="&gt;&gt;ToolStripSeparator4.Name" xml:space="preserve">
@@ -8652,6 +8790,12 @@
   </data>
   <data name="&gt;&gt;ToolStripLabel5.Type" xml:space="preserve">
     <value>System.Windows.Forms.ToolStripLabel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;OrdenadoPorDescripciónToolStripMenuItem.Name" xml:space="preserve">
+    <value>OrdenadoPorDescripciónToolStripMenuItem</value>
+  </data>
+  <data name="&gt;&gt;OrdenadoPorDescripciónToolStripMenuItem.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="&gt;&gt;$this.Name" xml:space="preserve">
     <value>Principal</value>

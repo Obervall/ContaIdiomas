@@ -1,27 +1,27 @@
 ﻿<Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()>
 Partial Class Principal
-    Inherits System.Windows.Forms.Form
+	Inherits System.Windows.Forms.Form
 
-    'Form reemplaza a Dispose para limpiar la lista de componentes.
-    <System.Diagnostics.DebuggerNonUserCode()>
-    Protected Overrides Sub Dispose(ByVal disposing As Boolean)
-        Try
-            If disposing AndAlso components IsNot Nothing Then
-                components.Dispose()
-            End If
-        Finally
-            MyBase.Dispose(disposing)
-        End Try
-    End Sub
+	'Form reemplaza a Dispose para limpiar la lista de componentes.
+	<System.Diagnostics.DebuggerNonUserCode()>
+	Protected Overrides Sub Dispose(ByVal disposing As Boolean)
+		Try
+			If disposing AndAlso components IsNot Nothing Then
+				components.Dispose()
+			End If
+		Finally
+			MyBase.Dispose(disposing)
+		End Try
+	End Sub
 
-    'Requerido por el Diseñador de Windows Forms
-    Private components As System.ComponentModel.IContainer
+	'Requerido por el Diseñador de Windows Forms
+	Private components As System.ComponentModel.IContainer
 
-    'NOTA: el Diseñador de Windows Forms necesita el siguiente procedimiento
-    'Se puede modificar usando el Diseñador de Windows Forms.  
-    'No lo modifique con el editor de código.
-    <System.Diagnostics.DebuggerStepThrough()>
-    Private Sub InitializeComponent()
+	'NOTA: el Diseñador de Windows Forms necesita el siguiente procedimiento
+	'Se puede modificar usando el Diseñador de Windows Forms.  
+	'No lo modifique con el editor de código.
+	<System.Diagnostics.DebuggerStepThrough()>
+	Private Sub InitializeComponent()
 		Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(Principal))
 		Me.BarraDeMenu = New System.Windows.Forms.MenuStrip()
 		Me.ArchivoToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
@@ -50,26 +50,37 @@ Partial Class Principal
 		Me.OrdenadoPorFechasToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
 		Me.OrdenadoPorConceptosToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
 		Me.OrdenadoporImportesToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
+		Me.OrdenadoPorNotasToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
 		Me.ToolStripSeparator11 = New System.Windows.Forms.ToolStripSeparator()
 		Me.SoloIngresosOrdenadoPorFechasToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
 		Me.SoloIngresosOrdenadoPorConceptosToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
 		Me.SoloIngresosOrdenadoPorImportesToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
+		Me.SoloIngresosOrdenadoPorDescripciónToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
+		Me.SoloIngresosOrdenadoPorNotasToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
 		Me.ToolStripSeparator12 = New System.Windows.Forms.ToolStripSeparator()
 		Me.SoloGastosOrdenadoPorFechasToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
 		Me.SoloGastosOrdenadoPorConceptosToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
 		Me.SoloGastosOrdenadoPorImportesToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
+		Me.SoloGastosOrdenadoPorDescripciónToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
+		Me.SoloGastosOrdenadoPorNotasToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
 		Me.ListadosDeApuntesPeriodicosToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
 		Me.OrdenadoPorFechasToolStripMenuItem1 = New System.Windows.Forms.ToolStripMenuItem()
 		Me.OrdenadoPorConceptosToolStripMenuItem1 = New System.Windows.Forms.ToolStripMenuItem()
-		Me.OrdenadoPorImportesToolStripMenuItem2 = New System.Windows.Forms.ToolStripMenuItem()
+		Me.OrdenadoPorImportesToolStripMenuItem1 = New System.Windows.Forms.ToolStripMenuItem()
+		Me.OrdenadoPorDescripciónToolStripMenuItem1 = New System.Windows.Forms.ToolStripMenuItem()
+		Me.OrdenadoPorNotasToolStripMenuItem1 = New System.Windows.Forms.ToolStripMenuItem()
 		Me.ToolStripSeparator13 = New System.Windows.Forms.ToolStripSeparator()
 		Me.SoloIngresosOrdenadoPorFechasToolStripMenuItem1 = New System.Windows.Forms.ToolStripMenuItem()
 		Me.SoloIngresosOrdenadoPorConceptosToolStripMenuItem1 = New System.Windows.Forms.ToolStripMenuItem()
 		Me.SoloIngresosOrdenadoPorImportesToolStripMenuItem1 = New System.Windows.Forms.ToolStripMenuItem()
+		Me.SoloIngresosOrdenadoPorDescripciónToolStripMenuItem1 = New System.Windows.Forms.ToolStripMenuItem()
+		Me.SoloIngresosOrdenadoPorNotasToolStripMenuItem1 = New System.Windows.Forms.ToolStripMenuItem()
 		Me.ToolStripSeparator14 = New System.Windows.Forms.ToolStripSeparator()
 		Me.SoloGastosOrdenadoPorFechasToolStripMenuItem1 = New System.Windows.Forms.ToolStripMenuItem()
 		Me.SoloGastosOrdenadoPorConceptosToolStripMenuItem1 = New System.Windows.Forms.ToolStripMenuItem()
 		Me.SoloGastosOrdenadoPorImportesToolStripMenuItem1 = New System.Windows.Forms.ToolStripMenuItem()
+		Me.SoloGastosOrdenadoPorDescripciónToolStripMenuItem1 = New System.Windows.Forms.ToolStripMenuItem()
+		Me.SoloGastosOrdenadoPorNotasToolStripMenuItem1 = New System.Windows.Forms.ToolStripMenuItem()
 		Me.ToolStripSeparator4 = New System.Windows.Forms.ToolStripSeparator()
 		Me.GráficosDeIngresosPorConceptoToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
 		Me.GráficosDeGastosPorConceptoToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
@@ -143,6 +154,7 @@ Partial Class Principal
 		Me.ButtonActualizar = New System.Windows.Forms.Button()
 		Me.PictureBox1 = New System.Windows.Forms.PictureBox()
 		Me.BtnStore = New System.Windows.Forms.Button()
+		Me.OrdenadoPorDescripciónToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
 		Me.BarraDeMenu.SuspendLayout()
 		Me.BarraDeEstado.SuspendLayout()
 		Me.BarraDeHerramientas.SuspendLayout()
@@ -290,7 +302,7 @@ Partial Class Principal
 		'
 		'ListadosDeApuntesToolStripMenuItem
 		'
-		Me.ListadosDeApuntesToolStripMenuItem.DropDownItems.AddRange(New System.Windows.Forms.ToolStripItem() {Me.OrdenadoPorFechasToolStripMenuItem, Me.OrdenadoPorConceptosToolStripMenuItem, Me.OrdenadoporImportesToolStripMenuItem, Me.ToolStripSeparator11, Me.SoloIngresosOrdenadoPorFechasToolStripMenuItem, Me.SoloIngresosOrdenadoPorConceptosToolStripMenuItem, Me.SoloIngresosOrdenadoPorImportesToolStripMenuItem, Me.ToolStripSeparator12, Me.SoloGastosOrdenadoPorFechasToolStripMenuItem, Me.SoloGastosOrdenadoPorConceptosToolStripMenuItem, Me.SoloGastosOrdenadoPorImportesToolStripMenuItem})
+		Me.ListadosDeApuntesToolStripMenuItem.DropDownItems.AddRange(New System.Windows.Forms.ToolStripItem() {Me.OrdenadoPorFechasToolStripMenuItem, Me.OrdenadoPorConceptosToolStripMenuItem, Me.OrdenadoporImportesToolStripMenuItem, Me.OrdenadoPorDescripciónToolStripMenuItem, Me.OrdenadoPorNotasToolStripMenuItem, Me.ToolStripSeparator11, Me.SoloIngresosOrdenadoPorFechasToolStripMenuItem, Me.SoloIngresosOrdenadoPorConceptosToolStripMenuItem, Me.SoloIngresosOrdenadoPorImportesToolStripMenuItem, Me.SoloIngresosOrdenadoPorDescripciónToolStripMenuItem, Me.SoloIngresosOrdenadoPorNotasToolStripMenuItem, Me.ToolStripSeparator12, Me.SoloGastosOrdenadoPorFechasToolStripMenuItem, Me.SoloGastosOrdenadoPorConceptosToolStripMenuItem, Me.SoloGastosOrdenadoPorImportesToolStripMenuItem, Me.SoloGastosOrdenadoPorDescripciónToolStripMenuItem, Me.SoloGastosOrdenadoPorNotasToolStripMenuItem})
 		resources.ApplyResources(Me.ListadosDeApuntesToolStripMenuItem, "ListadosDeApuntesToolStripMenuItem")
 		Me.ListadosDeApuntesToolStripMenuItem.Name = "ListadosDeApuntesToolStripMenuItem"
 		'
@@ -308,6 +320,11 @@ Partial Class Principal
 		'
 		Me.OrdenadoporImportesToolStripMenuItem.Name = "OrdenadoporImportesToolStripMenuItem"
 		resources.ApplyResources(Me.OrdenadoporImportesToolStripMenuItem, "OrdenadoporImportesToolStripMenuItem")
+		'
+		'OrdenadoPorNotasToolStripMenuItem
+		'
+		Me.OrdenadoPorNotasToolStripMenuItem.Name = "OrdenadoPorNotasToolStripMenuItem"
+		resources.ApplyResources(Me.OrdenadoPorNotasToolStripMenuItem, "OrdenadoPorNotasToolStripMenuItem")
 		'
 		'ToolStripSeparator11
 		'
@@ -329,6 +346,16 @@ Partial Class Principal
 		Me.SoloIngresosOrdenadoPorImportesToolStripMenuItem.Name = "SoloIngresosOrdenadoPorImportesToolStripMenuItem"
 		resources.ApplyResources(Me.SoloIngresosOrdenadoPorImportesToolStripMenuItem, "SoloIngresosOrdenadoPorImportesToolStripMenuItem")
 		'
+		'SoloIngresosOrdenadoPorDescripciónToolStripMenuItem
+		'
+		Me.SoloIngresosOrdenadoPorDescripciónToolStripMenuItem.Name = "SoloIngresosOrdenadoPorDescripciónToolStripMenuItem"
+		resources.ApplyResources(Me.SoloIngresosOrdenadoPorDescripciónToolStripMenuItem, "SoloIngresosOrdenadoPorDescripciónToolStripMenuItem")
+		'
+		'SoloIngresosOrdenadoPorNotasToolStripMenuItem
+		'
+		Me.SoloIngresosOrdenadoPorNotasToolStripMenuItem.Name = "SoloIngresosOrdenadoPorNotasToolStripMenuItem"
+		resources.ApplyResources(Me.SoloIngresosOrdenadoPorNotasToolStripMenuItem, "SoloIngresosOrdenadoPorNotasToolStripMenuItem")
+		'
 		'ToolStripSeparator12
 		'
 		Me.ToolStripSeparator12.Name = "ToolStripSeparator12"
@@ -349,9 +376,19 @@ Partial Class Principal
 		Me.SoloGastosOrdenadoPorImportesToolStripMenuItem.Name = "SoloGastosOrdenadoPorImportesToolStripMenuItem"
 		resources.ApplyResources(Me.SoloGastosOrdenadoPorImportesToolStripMenuItem, "SoloGastosOrdenadoPorImportesToolStripMenuItem")
 		'
+		'SoloGastosOrdenadoPorDescripciónToolStripMenuItem
+		'
+		Me.SoloGastosOrdenadoPorDescripciónToolStripMenuItem.Name = "SoloGastosOrdenadoPorDescripciónToolStripMenuItem"
+		resources.ApplyResources(Me.SoloGastosOrdenadoPorDescripciónToolStripMenuItem, "SoloGastosOrdenadoPorDescripciónToolStripMenuItem")
+		'
+		'SoloGastosOrdenadoPorNotasToolStripMenuItem
+		'
+		Me.SoloGastosOrdenadoPorNotasToolStripMenuItem.Name = "SoloGastosOrdenadoPorNotasToolStripMenuItem"
+		resources.ApplyResources(Me.SoloGastosOrdenadoPorNotasToolStripMenuItem, "SoloGastosOrdenadoPorNotasToolStripMenuItem")
+		'
 		'ListadosDeApuntesPeriodicosToolStripMenuItem
 		'
-		Me.ListadosDeApuntesPeriodicosToolStripMenuItem.DropDownItems.AddRange(New System.Windows.Forms.ToolStripItem() {Me.OrdenadoPorFechasToolStripMenuItem1, Me.OrdenadoPorConceptosToolStripMenuItem1, Me.OrdenadoPorImportesToolStripMenuItem2, Me.ToolStripSeparator13, Me.SoloIngresosOrdenadoPorFechasToolStripMenuItem1, Me.SoloIngresosOrdenadoPorConceptosToolStripMenuItem1, Me.SoloIngresosOrdenadoPorImportesToolStripMenuItem1, Me.ToolStripSeparator14, Me.SoloGastosOrdenadoPorFechasToolStripMenuItem1, Me.SoloGastosOrdenadoPorConceptosToolStripMenuItem1, Me.SoloGastosOrdenadoPorImportesToolStripMenuItem1})
+		Me.ListadosDeApuntesPeriodicosToolStripMenuItem.DropDownItems.AddRange(New System.Windows.Forms.ToolStripItem() {Me.OrdenadoPorFechasToolStripMenuItem1, Me.OrdenadoPorConceptosToolStripMenuItem1, Me.OrdenadoPorImportesToolStripMenuItem1, Me.OrdenadoPorDescripciónToolStripMenuItem1, Me.OrdenadoPorNotasToolStripMenuItem1, Me.ToolStripSeparator13, Me.SoloIngresosOrdenadoPorFechasToolStripMenuItem1, Me.SoloIngresosOrdenadoPorConceptosToolStripMenuItem1, Me.SoloIngresosOrdenadoPorImportesToolStripMenuItem1, Me.SoloIngresosOrdenadoPorDescripciónToolStripMenuItem1, Me.SoloIngresosOrdenadoPorNotasToolStripMenuItem1, Me.ToolStripSeparator14, Me.SoloGastosOrdenadoPorFechasToolStripMenuItem1, Me.SoloGastosOrdenadoPorConceptosToolStripMenuItem1, Me.SoloGastosOrdenadoPorImportesToolStripMenuItem1, Me.SoloGastosOrdenadoPorDescripciónToolStripMenuItem1, Me.SoloGastosOrdenadoPorNotasToolStripMenuItem1})
 		resources.ApplyResources(Me.ListadosDeApuntesPeriodicosToolStripMenuItem, "ListadosDeApuntesPeriodicosToolStripMenuItem")
 		Me.ListadosDeApuntesPeriodicosToolStripMenuItem.Name = "ListadosDeApuntesPeriodicosToolStripMenuItem"
 		'
@@ -365,10 +402,20 @@ Partial Class Principal
 		Me.OrdenadoPorConceptosToolStripMenuItem1.Name = "OrdenadoPorConceptosToolStripMenuItem1"
 		resources.ApplyResources(Me.OrdenadoPorConceptosToolStripMenuItem1, "OrdenadoPorConceptosToolStripMenuItem1")
 		'
-		'OrdenadoPorImportesToolStripMenuItem2
+		'OrdenadoPorImportesToolStripMenuItem1
 		'
-		Me.OrdenadoPorImportesToolStripMenuItem2.Name = "OrdenadoPorImportesToolStripMenuItem2"
-		resources.ApplyResources(Me.OrdenadoPorImportesToolStripMenuItem2, "OrdenadoPorImportesToolStripMenuItem2")
+		Me.OrdenadoPorImportesToolStripMenuItem1.Name = "OrdenadoPorImportesToolStripMenuItem1"
+		resources.ApplyResources(Me.OrdenadoPorImportesToolStripMenuItem1, "OrdenadoPorImportesToolStripMenuItem1")
+		'
+		'OrdenadoPorDescripciónToolStripMenuItem1
+		'
+		Me.OrdenadoPorDescripciónToolStripMenuItem1.Name = "OrdenadoPorDescripciónToolStripMenuItem1"
+		resources.ApplyResources(Me.OrdenadoPorDescripciónToolStripMenuItem1, "OrdenadoPorDescripciónToolStripMenuItem1")
+		'
+		'OrdenadoPorNotasToolStripMenuItem1
+		'
+		Me.OrdenadoPorNotasToolStripMenuItem1.Name = "OrdenadoPorNotasToolStripMenuItem1"
+		resources.ApplyResources(Me.OrdenadoPorNotasToolStripMenuItem1, "OrdenadoPorNotasToolStripMenuItem1")
 		'
 		'ToolStripSeparator13
 		'
@@ -390,6 +437,16 @@ Partial Class Principal
 		Me.SoloIngresosOrdenadoPorImportesToolStripMenuItem1.Name = "SoloIngresosOrdenadoPorImportesToolStripMenuItem1"
 		resources.ApplyResources(Me.SoloIngresosOrdenadoPorImportesToolStripMenuItem1, "SoloIngresosOrdenadoPorImportesToolStripMenuItem1")
 		'
+		'SoloIngresosOrdenadoPorDescripciónToolStripMenuItem1
+		'
+		Me.SoloIngresosOrdenadoPorDescripciónToolStripMenuItem1.Name = "SoloIngresosOrdenadoPorDescripciónToolStripMenuItem1"
+		resources.ApplyResources(Me.SoloIngresosOrdenadoPorDescripciónToolStripMenuItem1, "SoloIngresosOrdenadoPorDescripciónToolStripMenuItem1")
+		'
+		'SoloIngresosOrdenadoPorNotasToolStripMenuItem1
+		'
+		Me.SoloIngresosOrdenadoPorNotasToolStripMenuItem1.Name = "SoloIngresosOrdenadoPorNotasToolStripMenuItem1"
+		resources.ApplyResources(Me.SoloIngresosOrdenadoPorNotasToolStripMenuItem1, "SoloIngresosOrdenadoPorNotasToolStripMenuItem1")
+		'
 		'ToolStripSeparator14
 		'
 		Me.ToolStripSeparator14.Name = "ToolStripSeparator14"
@@ -409,6 +466,16 @@ Partial Class Principal
 		'
 		Me.SoloGastosOrdenadoPorImportesToolStripMenuItem1.Name = "SoloGastosOrdenadoPorImportesToolStripMenuItem1"
 		resources.ApplyResources(Me.SoloGastosOrdenadoPorImportesToolStripMenuItem1, "SoloGastosOrdenadoPorImportesToolStripMenuItem1")
+		'
+		'SoloGastosOrdenadoPorDescripciónToolStripMenuItem1
+		'
+		Me.SoloGastosOrdenadoPorDescripciónToolStripMenuItem1.Name = "SoloGastosOrdenadoPorDescripciónToolStripMenuItem1"
+		resources.ApplyResources(Me.SoloGastosOrdenadoPorDescripciónToolStripMenuItem1, "SoloGastosOrdenadoPorDescripciónToolStripMenuItem1")
+		'
+		'SoloGastosOrdenadoPorNotasToolStripMenuItem1
+		'
+		Me.SoloGastosOrdenadoPorNotasToolStripMenuItem1.Name = "SoloGastosOrdenadoPorNotasToolStripMenuItem1"
+		resources.ApplyResources(Me.SoloGastosOrdenadoPorNotasToolStripMenuItem1, "SoloGastosOrdenadoPorNotasToolStripMenuItem1")
 		'
 		'ToolStripSeparator4
 		'
@@ -810,6 +877,11 @@ Partial Class Principal
 		Me.BtnStore.Name = "BtnStore"
 		Me.BtnStore.UseVisualStyleBackColor = True
 		'
+		'OrdenadoPorDescripciónToolStripMenuItem
+		'
+		Me.OrdenadoPorDescripciónToolStripMenuItem.Name = "OrdenadoPorDescripciónToolStripMenuItem"
+		resources.ApplyResources(Me.OrdenadoPorDescripciónToolStripMenuItem, "OrdenadoPorDescripciónToolStripMenuItem")
+		'
 		'Principal
 		'
 		Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.None
@@ -836,20 +908,20 @@ Partial Class Principal
 	End Sub
 
 	Friend WithEvents BarraDeMenu As Windows.Forms.MenuStrip
-    Friend WithEvents ArchivoToolStripMenuItem As Windows.Forms.ToolStripMenuItem
-    Friend WithEvents BarraDeEstado As Windows.Forms.StatusStrip
-    Friend WithEvents CambiarEjercicioActivoToolStripMenuItem As Windows.Forms.ToolStripMenuItem
-    Friend WithEvents PreferenciasToolStripMenuItem As Windows.Forms.ToolStripMenuItem
-    Friend WithEvents VerToolStripMenuItem As Windows.Forms.ToolStripMenuItem
-    Friend WithEvents BarraDeHerramientasMenu As Windows.Forms.ToolStripMenuItem
-    Friend WithEvents BarraDeEstadoMenu As Windows.Forms.ToolStripMenuItem
-    Friend WithEvents SalirToolStripMenuItem As Windows.Forms.ToolStripSeparator
-    Friend WithEvents SalirMenu As Windows.Forms.ToolStripMenuItem
-    Friend WithEvents MantenimientosToolStripMenuItem As Windows.Forms.ToolStripMenuItem
-    Friend WithEvents ConceptosContablesToolStripMenuItem As Windows.Forms.ToolStripMenuItem
-    Friend WithEvents CuentasToolStripMenuItem As Windows.Forms.ToolStripMenuItem
-    Friend WithEvents ApuntesToolStripMenuItem As Windows.Forms.ToolStripMenuItem
-    Friend WithEvents VerApuntesToolStripMenuItem As Windows.Forms.ToolStripMenuItem
+	Friend WithEvents ArchivoToolStripMenuItem As Windows.Forms.ToolStripMenuItem
+	Friend WithEvents BarraDeEstado As Windows.Forms.StatusStrip
+	Friend WithEvents CambiarEjercicioActivoToolStripMenuItem As Windows.Forms.ToolStripMenuItem
+	Friend WithEvents PreferenciasToolStripMenuItem As Windows.Forms.ToolStripMenuItem
+	Friend WithEvents VerToolStripMenuItem As Windows.Forms.ToolStripMenuItem
+	Friend WithEvents BarraDeHerramientasMenu As Windows.Forms.ToolStripMenuItem
+	Friend WithEvents BarraDeEstadoMenu As Windows.Forms.ToolStripMenuItem
+	Friend WithEvents SalirToolStripMenuItem As Windows.Forms.ToolStripSeparator
+	Friend WithEvents SalirMenu As Windows.Forms.ToolStripMenuItem
+	Friend WithEvents MantenimientosToolStripMenuItem As Windows.Forms.ToolStripMenuItem
+	Friend WithEvents ConceptosContablesToolStripMenuItem As Windows.Forms.ToolStripMenuItem
+	Friend WithEvents CuentasToolStripMenuItem As Windows.Forms.ToolStripMenuItem
+	Friend WithEvents ApuntesToolStripMenuItem As Windows.Forms.ToolStripMenuItem
+	Friend WithEvents VerApuntesToolStripMenuItem As Windows.Forms.ToolStripMenuItem
 	Friend WithEvents ToolStripSeparator1 As Windows.Forms.ToolStripSeparator
 	Friend WithEvents ApuntesPeriodicosToolStripMenuItem As Windows.Forms.ToolStripMenuItem
 	Friend WithEvents PresupuestosToolStripMenuItem As Windows.Forms.ToolStripMenuItem
@@ -882,72 +954,71 @@ Partial Class Principal
 	Friend WithEvents ToolStripSeparator6 As Windows.Forms.ToolStripSeparator
 	Friend WithEvents ToolStripLabel6 As Windows.Forms.ToolStripLabel
 	Friend WithEvents BtnPresupuestos As Windows.Forms.ToolStripButton
-    Friend WithEvents BtnDesviacionPresupuestos As Windows.Forms.ToolStripButton
-    Friend WithEvents ToolStripLabel7 As Windows.Forms.ToolStripLabel
-    Friend WithEvents ToolStripLabel8 As Windows.Forms.ToolStripLabel
-    Friend WithEvents BtnCopiaSeguridad As Windows.Forms.ToolStripButton
-    Friend WithEvents BtnRestaurarCopia As Windows.Forms.ToolStripButton
-    Friend WithEvents BtnCalculadora As Windows.Forms.ToolStripButton
-    Friend WithEvents ToolStripLabel10 As Windows.Forms.ToolStripLabel
-    Friend WithEvents BtnAyuda As Windows.Forms.ToolStripButton
-    Friend WithEvents BtnAcercade As Windows.Forms.ToolStripButton
-    Friend WithEvents BtnSalir As Windows.Forms.ToolStripButton
-    Friend WithEvents OrdenadoPorFechasToolStripMenuItem As Windows.Forms.ToolStripMenuItem
-    Friend WithEvents OrdenadoPorConceptosToolStripMenuItem As Windows.Forms.ToolStripMenuItem
-    Friend WithEvents OrdenadoporImportesToolStripMenuItem As Windows.Forms.ToolStripMenuItem
-    Friend WithEvents ToolStripSeparator11 As Windows.Forms.ToolStripSeparator
-    Friend WithEvents SoloIngresosOrdenadoPorFechasToolStripMenuItem As Windows.Forms.ToolStripMenuItem
-    Friend WithEvents SoloIngresosOrdenadoPorConceptosToolStripMenuItem As Windows.Forms.ToolStripMenuItem
-    Friend WithEvents SoloIngresosOrdenadoPorImportesToolStripMenuItem As Windows.Forms.ToolStripMenuItem
-    Friend WithEvents ToolStripSeparator12 As Windows.Forms.ToolStripSeparator
-    Friend WithEvents SoloGastosOrdenadoPorFechasToolStripMenuItem As Windows.Forms.ToolStripMenuItem
-    Friend WithEvents SoloGastosOrdenadoPorConceptosToolStripMenuItem As Windows.Forms.ToolStripMenuItem
-    Friend WithEvents SoloGastosOrdenadoPorImportesToolStripMenuItem As Windows.Forms.ToolStripMenuItem
-    Friend WithEvents OrdenadoPorFechasToolStripMenuItem1 As Windows.Forms.ToolStripMenuItem
-    Friend WithEvents OrdenadoPorConceptosToolStripMenuItem1 As Windows.Forms.ToolStripMenuItem
-    Friend WithEvents OrdenadoPorImportesToolStripMenuItem2 As Windows.Forms.ToolStripMenuItem
-    Friend WithEvents ToolStripSeparator13 As Windows.Forms.ToolStripSeparator
-    Friend WithEvents SoloIngresosOrdenadoPorFechasToolStripMenuItem1 As Windows.Forms.ToolStripMenuItem
-    Friend WithEvents SoloIngresosOrdenadoPorConceptosToolStripMenuItem1 As Windows.Forms.ToolStripMenuItem
-    Friend WithEvents SoloIngresosOrdenadoPorImportesToolStripMenuItem1 As Windows.Forms.ToolStripMenuItem
-    Friend WithEvents ToolStripSeparator14 As Windows.Forms.ToolStripSeparator
-    Friend WithEvents SoloGastosOrdenadoPorFechasToolStripMenuItem1 As Windows.Forms.ToolStripMenuItem
-    Friend WithEvents SoloGastosOrdenadoPorConceptosToolStripMenuItem1 As Windows.Forms.ToolStripMenuItem
-    Friend WithEvents SoloGastosOrdenadoPorImportesToolStripMenuItem1 As Windows.Forms.ToolStripMenuItem
-    Friend WithEvents TsLabelFormulario As Windows.Forms.ToolStripStatusLabel
-    Friend WithEvents TiposDeCuentasToolStripMenuItem As Windows.Forms.ToolStripMenuItem
-    Friend WithEvents BtnTipoCuentas As Windows.Forms.ToolStripButton
-    Friend WithEvents ReiniciarBaseDeDatosToolStripMenuItem As Windows.Forms.ToolStripMenuItem
-    Friend WithEvents BtnIniciarBaseDatos As Windows.Forms.ToolStripButton
-    Friend WithEvents ToolStripLabel13 As Windows.Forms.ToolStripLabel
-    Friend WithEvents ToolStripSeparator16 As Windows.Forms.ToolStripSeparator
-    Friend WithEvents CompactarBaseDeDatosToolStripMenuItem As Windows.Forms.ToolStripMenuItem
-    Friend WithEvents BtnCompactarBaseDatos As Windows.Forms.ToolStripButton
-    Friend WithEvents ToolStripSeparator19 As Windows.Forms.ToolStripSeparator
-    Friend WithEvents ToolStripTextBox1 As Windows.Forms.ToolStripTextBox
-    Friend WithEvents VactualVDisponible As Windows.Forms.ToolStripMenuItem
-    Friend WithEvents HistorialDeVersionesToolStripMenuItem As Windows.Forms.ToolStripMenuItem
-    Friend WithEvents ToolStripSeparator21 As Windows.Forms.ToolStripSeparator
-    Friend WithEvents BtnHistorialVersiones As Windows.Forms.ToolStripButton
-    Friend WithEvents BtnCambiarEjercicioActivo As Windows.Forms.ToolStripButton
-    Friend WithEvents BtnPreferencias As Windows.Forms.ToolStripButton
-    Friend WithEvents ToolStripLabel16 As Windows.Forms.ToolStripLabel
-    Friend WithEvents ToolStripLabel12 As Windows.Forms.ToolStripLabel
-    Friend WithEvents ToolStripSeparator9 As Windows.Forms.ToolStripSeparator
-    Friend WithEvents ToolStripLabel4 As Windows.Forms.ToolStripLabel
-    Friend WithEvents ToolStripLabel5 As Windows.Forms.ToolStripLabel
-    Friend WithEvents ToolStripLabel11 As Windows.Forms.ToolStripLabel
-    Friend WithEvents ToolStripLabel14 As Windows.Forms.ToolStripLabel
-    Friend WithEvents ToolStripLabel9 As Windows.Forms.ToolStripLabel
-    Friend WithEvents ToolStripLabel17 As Windows.Forms.ToolStripLabel
-    Friend WithEvents ToolStripLabel15 As Windows.Forms.ToolStripLabel
-    Friend WithEvents BarraYMenuConColores As Windows.Forms.ToolStripMenuItem
-    Friend WithEvents BtnImportarContaHogar As Windows.Forms.ToolStripButton
-    Friend WithEvents ImportaAntiguoContahogarToolStripMenuItem As Windows.Forms.ToolStripMenuItem
-    Friend WithEvents LblNotificacion As Windows.Forms.Label
-    Friend WithEvents ButtonActualizar As Windows.Forms.Button
-    Friend WithEvents PictureBox1 As Windows.Forms.PictureBox
-    Friend WithEvents LogoBuhoVisibleToolStripMenuItem As Windows.Forms.ToolStripMenuItem
+	Friend WithEvents BtnDesviacionPresupuestos As Windows.Forms.ToolStripButton
+	Friend WithEvents ToolStripLabel7 As Windows.Forms.ToolStripLabel
+	Friend WithEvents ToolStripLabel8 As Windows.Forms.ToolStripLabel
+	Friend WithEvents BtnCopiaSeguridad As Windows.Forms.ToolStripButton
+	Friend WithEvents BtnRestaurarCopia As Windows.Forms.ToolStripButton
+	Friend WithEvents BtnCalculadora As Windows.Forms.ToolStripButton
+	Friend WithEvents ToolStripLabel10 As Windows.Forms.ToolStripLabel
+	Friend WithEvents BtnAyuda As Windows.Forms.ToolStripButton
+	Friend WithEvents BtnAcercade As Windows.Forms.ToolStripButton
+	Friend WithEvents BtnSalir As Windows.Forms.ToolStripButton
+	Friend WithEvents OrdenadoPorFechasToolStripMenuItem As Windows.Forms.ToolStripMenuItem
+	Friend WithEvents OrdenadoPorConceptosToolStripMenuItem As Windows.Forms.ToolStripMenuItem
+	Friend WithEvents OrdenadoporImportesToolStripMenuItem As Windows.Forms.ToolStripMenuItem
+	Friend WithEvents ToolStripSeparator11 As Windows.Forms.ToolStripSeparator
+	Friend WithEvents SoloIngresosOrdenadoPorFechasToolStripMenuItem As Windows.Forms.ToolStripMenuItem
+	Friend WithEvents SoloIngresosOrdenadoPorConceptosToolStripMenuItem As Windows.Forms.ToolStripMenuItem
+	Friend WithEvents SoloIngresosOrdenadoPorImportesToolStripMenuItem As Windows.Forms.ToolStripMenuItem
+	Friend WithEvents ToolStripSeparator12 As Windows.Forms.ToolStripSeparator
+	Friend WithEvents SoloGastosOrdenadoPorFechasToolStripMenuItem As Windows.Forms.ToolStripMenuItem
+	Friend WithEvents SoloGastosOrdenadoPorImportesToolStripMenuItem As Windows.Forms.ToolStripMenuItem
+	Friend WithEvents OrdenadoPorFechasToolStripMenuItem1 As Windows.Forms.ToolStripMenuItem
+	Friend WithEvents OrdenadoPorConceptosToolStripMenuItem1 As Windows.Forms.ToolStripMenuItem
+	Friend WithEvents OrdenadoPorImportesToolStripMenuItem1 As Windows.Forms.ToolStripMenuItem
+	Friend WithEvents ToolStripSeparator13 As Windows.Forms.ToolStripSeparator
+	Friend WithEvents SoloIngresosOrdenadoPorFechasToolStripMenuItem1 As Windows.Forms.ToolStripMenuItem
+	Friend WithEvents SoloIngresosOrdenadoPorConceptosToolStripMenuItem1 As Windows.Forms.ToolStripMenuItem
+	Friend WithEvents SoloIngresosOrdenadoPorImportesToolStripMenuItem1 As Windows.Forms.ToolStripMenuItem
+	Friend WithEvents ToolStripSeparator14 As Windows.Forms.ToolStripSeparator
+	Friend WithEvents SoloGastosOrdenadoPorFechasToolStripMenuItem1 As Windows.Forms.ToolStripMenuItem
+	Friend WithEvents SoloGastosOrdenadoPorConceptosToolStripMenuItem1 As Windows.Forms.ToolStripMenuItem
+	Friend WithEvents SoloGastosOrdenadoPorImportesToolStripMenuItem1 As Windows.Forms.ToolStripMenuItem
+	Friend WithEvents TsLabelFormulario As Windows.Forms.ToolStripStatusLabel
+	Friend WithEvents TiposDeCuentasToolStripMenuItem As Windows.Forms.ToolStripMenuItem
+	Friend WithEvents BtnTipoCuentas As Windows.Forms.ToolStripButton
+	Friend WithEvents ReiniciarBaseDeDatosToolStripMenuItem As Windows.Forms.ToolStripMenuItem
+	Friend WithEvents BtnIniciarBaseDatos As Windows.Forms.ToolStripButton
+	Friend WithEvents ToolStripLabel13 As Windows.Forms.ToolStripLabel
+	Friend WithEvents ToolStripSeparator16 As Windows.Forms.ToolStripSeparator
+	Friend WithEvents CompactarBaseDeDatosToolStripMenuItem As Windows.Forms.ToolStripMenuItem
+	Friend WithEvents BtnCompactarBaseDatos As Windows.Forms.ToolStripButton
+	Friend WithEvents ToolStripSeparator19 As Windows.Forms.ToolStripSeparator
+	Friend WithEvents ToolStripTextBox1 As Windows.Forms.ToolStripTextBox
+	Friend WithEvents VactualVDisponible As Windows.Forms.ToolStripMenuItem
+	Friend WithEvents HistorialDeVersionesToolStripMenuItem As Windows.Forms.ToolStripMenuItem
+	Friend WithEvents ToolStripSeparator21 As Windows.Forms.ToolStripSeparator
+	Friend WithEvents BtnHistorialVersiones As Windows.Forms.ToolStripButton
+	Friend WithEvents BtnCambiarEjercicioActivo As Windows.Forms.ToolStripButton
+	Friend WithEvents BtnPreferencias As Windows.Forms.ToolStripButton
+	Friend WithEvents ToolStripLabel16 As Windows.Forms.ToolStripLabel
+	Friend WithEvents ToolStripLabel12 As Windows.Forms.ToolStripLabel
+	Friend WithEvents ToolStripSeparator9 As Windows.Forms.ToolStripSeparator
+	Friend WithEvents ToolStripLabel4 As Windows.Forms.ToolStripLabel
+	Friend WithEvents ToolStripLabel5 As Windows.Forms.ToolStripLabel
+	Friend WithEvents ToolStripLabel11 As Windows.Forms.ToolStripLabel
+	Friend WithEvents ToolStripLabel14 As Windows.Forms.ToolStripLabel
+	Friend WithEvents ToolStripLabel9 As Windows.Forms.ToolStripLabel
+	Friend WithEvents ToolStripLabel17 As Windows.Forms.ToolStripLabel
+	Friend WithEvents ToolStripLabel15 As Windows.Forms.ToolStripLabel
+	Friend WithEvents BarraYMenuConColores As Windows.Forms.ToolStripMenuItem
+	Friend WithEvents BtnImportarContaHogar As Windows.Forms.ToolStripButton
+	Friend WithEvents ImportaAntiguoContahogarToolStripMenuItem As Windows.Forms.ToolStripMenuItem
+	Friend WithEvents LblNotificacion As Windows.Forms.Label
+	Friend WithEvents ButtonActualizar As Windows.Forms.Button
+	Friend WithEvents PictureBox1 As Windows.Forms.PictureBox
+	Friend WithEvents LogoBuhoVisibleToolStripMenuItem As Windows.Forms.ToolStripMenuItem
 	Friend WithEvents MnuEvolucionCuentas As Windows.Forms.ToolStripMenuItem
 	Friend WithEvents MnuEvolucionConceptos As Windows.Forms.ToolStripMenuItem
 	Friend WithEvents ToolStripSeparator4 As Windows.Forms.ToolStripSeparator
@@ -955,4 +1026,17 @@ Partial Class Principal
 	Friend WithEvents ValorarToolStripMenuItem As Windows.Forms.ToolStripMenuItem
 	Friend WithEvents BtnEstrella As Windows.Forms.ToolStripButton
 	Friend WithEvents ToolStripSeparator5 As Windows.Forms.ToolStripSeparator
+	Friend WithEvents OrdenadoPorNotasToolStripMenuItem As Windows.Forms.ToolStripMenuItem
+	Friend WithEvents SoloIngresosOrdenadoPorDescripciónToolStripMenuItem As Windows.Forms.ToolStripMenuItem
+	Friend WithEvents SoloIngresosOrdenadoPorNotasToolStripMenuItem As Windows.Forms.ToolStripMenuItem
+	Friend WithEvents SoloGastosOrdenadoPorDescripciónToolStripMenuItem As Windows.Forms.ToolStripMenuItem
+	Friend WithEvents SoloGastosOrdenadoPorNotasToolStripMenuItem As Windows.Forms.ToolStripMenuItem
+	Friend WithEvents OrdenadoPorDescripciónToolStripMenuItem1 As Windows.Forms.ToolStripMenuItem
+	Friend WithEvents OrdenadoPorNotasToolStripMenuItem1 As Windows.Forms.ToolStripMenuItem
+	Friend WithEvents SoloIngresosOrdenadoPorDescripciónToolStripMenuItem1 As Windows.Forms.ToolStripMenuItem
+	Friend WithEvents SoloIngresosOrdenadoPorNotasToolStripMenuItem1 As Windows.Forms.ToolStripMenuItem
+	Friend WithEvents SoloGastosOrdenadoPorDescripciónToolStripMenuItem1 As Windows.Forms.ToolStripMenuItem
+	Friend WithEvents SoloGastosOrdenadoPorNotasToolStripMenuItem1 As Windows.Forms.ToolStripMenuItem
+	Friend WithEvents SoloGastosOrdenadoPorConceptosToolStripMenuItem As Windows.Forms.ToolStripMenuItem
+	Friend WithEvents OrdenadoPorDescripciónToolStripMenuItem As Windows.Forms.ToolStripMenuItem
 End Class

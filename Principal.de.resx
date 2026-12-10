@@ -531,9 +531,6 @@
   <data name="OrdenadoPorImportesToolStripMenuItem2.Size" type="System.Drawing.Size, System.Drawing">
     <value>356, 26</value>
   </data>
-  <data name="OrdenadoPorImportesToolStripMenuItem2.Text" xml:space="preserve">
-    <value>Nach Betrag</value>
-  </data>
   <data name="ToolStripSeparator13.Size" type="System.Drawing.Size, System.Drawing">
     <value>353, 6</value>
   </data>
@@ -8049,5 +8046,77 @@ jederzeit zur Premium-Version wechseln.</value>
   </data>
   <data name="BtnEstrella.ToolTipText" xml:space="preserve">
     <value>ContaHogar 3.0 Premium mit Sternen bewerten</value>
+  </data>
+  <data name="OrdenadoPorNotasToolStripMenuItem.Text" xml:space="preserve">
+    <value>Nach Anmerkungen sortiert</value>
+  </data>
+  <data name="SoloIngresosOrdenadoPorDescripciónToolStripMenuItem.Text" xml:space="preserve">
+    <value>Einkommen nur nach Beschreibung sortiert</value>
+  </data>
+  <data name="SoloIngresosOrdenadoPorNotasToolStripMenuItem.Text" xml:space="preserve">
+    <value>Einkommen nur nach Noten sortiert</value>
+  </data>
+  <data name="SoloGastosOrdenadoPorDescripciónToolStripMenuItem.Text" xml:space="preserve">
+    <value>Nur Ausgaben nach Beschreibung sortiert</value>
+  </data>
+  <data name="SoloGastosOrdenadoPorNotasToolStripMenuItem.Text" xml:space="preserve">
+    <value>Nur nach Notizen sortierte Ausgaben</value>
+  </data>
+  <data name="OrdenadoPorImportesToolStripMenuItem1.Text" xml:space="preserve">
+    <value>Nach Betrag</value>
+  </data>
+  <data name="OrdenadoPorDescripciónToolStripMenuItem1.Text" xml:space="preserve">
+    <value>Nach Beschreibung sortiert</value>
+  </data>
+  <data name="OrdenadoPorNotasToolStripMenuItem1.Text" xml:space="preserve">
+    <value>Nach Anmerkungen sortiert</value>
+  </data>
+  <data name="SoloIngresosOrdenadoPorDescripciónToolStripMenuItem1.Text" xml:space="preserve">
+    <value>Einkommen nur nach Beschreibung sortiert</value>
+  </data>
+  <data name="SoloIngresosOrdenadoPorNotasToolStripMenuItem1.Text" xml:space="preserve">
+    <value>Einkommen nur nach Noten sortiert</value>
+  </data>
+  <data name="SoloGastosOrdenadoPorDescripciónToolStripMenuItem1.Text" xml:space="preserve">
+    <value>Nur Ausgaben nach Beschreibung sortiert</value>
+  </data>
+  <data name="SoloGastosOrdenadoPorNotasToolStripMenuItem1.Text" xml:space="preserve">
+    <value>Nur nach Notizen sortierte Ausgaben</value>
+  </data>
+  <data name="ListadoApuntesOrdenadoDescripcion" xml:space="preserve">
+    <value>Liste der nach Beschreibung sortierten Notizen</value>
+  </data>
+  <data name="ListadoApuntesOrdenadoNotas" xml:space="preserve">
+    <value>Liste der nach Notizen sortierten Notizen</value>
+  </data>
+  <data name="ListadoApuntesSoloIngresosDescripcion" xml:space="preserve">
+    <value>Liste Anmerkungen Nur Einkünfte nach Beschreibung sortiert</value>
+  </data>
+  <data name="ListadoApuntesSoloIngresosNotas" xml:space="preserve">
+    <value>Listen Sie nur Notizen, Einkünfte nach Noten sortiert</value>
+  </data>
+  <data name="ListadoApuntesSoloGastosDescripcion" xml:space="preserve">
+    <value>Liste der nur Notizen Ausgaben nach Beschreibung sortiert</value>
+  </data>
+  <data name="ListadoApuntesSoloGastosNotas" xml:space="preserve">
+    <value>Liste der nur nach Notizen sortierten Ausgaben</value>
+  </data>
+  <data name="ListadoPeriodicosDescripcion" xml:space="preserve">
+    <value>Liste der periodischen Notizen nach Beschreibung sortiert</value>
+  </data>
+  <data name="ListadoPeriodicosNotas" xml:space="preserve">
+    <value>Liste der nach Notizen geordneten periodischen Notizen</value>
+  </data>
+  <data name="ListadoPeriodicosSoloGastosDescripcion" xml:space="preserve">
+    <value>Liste der nur periodischen Wechsel Ausgaben nach Beschreibung sortiert</value>
+  </data>
+  <data name="ListadoPeriodicosSoloGastosNotas" xml:space="preserve">
+    <value>Liste der nur periodischen Notizen, nach Noten sortiert</value>
+  </data>
+  <data name="ListadoPeriodicosSoloIngresosDescripcion" xml:space="preserve">
+    <value>Liste der nur periodischen Noten nach Beschreibung sortiert</value>
+  </data>
+  <data name="ListadoPeriodicosSoloIngresosNotas" xml:space="preserve">
+    <value>Liste der nur periodischen Wechseleinkünfte, sortiert nach Banknoten</value>
   </data>
 </root>

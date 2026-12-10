@@ -474,9 +474,6 @@
   <data name="OrdenadoPorImportesToolStripMenuItem2.Size" type="System.Drawing.Size, System.Drawing">
     <value>319, 26</value>
   </data>
-  <data name="OrdenadoPorImportesToolStripMenuItem2.Text" xml:space="preserve">
-    <value>By amount</value>
-  </data>
   <data name="ToolStripSeparator13.Size" type="System.Drawing.Size, System.Drawing">
     <value>316, 6</value>
   </data>
@@ -8031,5 +8028,77 @@ to Premium at any time.</value>
   </data>
   <data name="BtnEstrella.ToolTipText" xml:space="preserve">
     <value>Give ContaHogar 3.0 Premium a star rating</value>
+  </data>
+  <data name="OrdenadoPorNotasToolStripMenuItem.Text" xml:space="preserve">
+    <value>Sorted by Notes</value>
+  </data>
+  <data name="SoloIngresosOrdenadoPorDescripciónToolStripMenuItem.Text" xml:space="preserve">
+    <value>Income Only Sorted by Description</value>
+  </data>
+  <data name="SoloIngresosOrdenadoPorNotasToolStripMenuItem.Text" xml:space="preserve">
+    <value>Income Only Sorted by Notes</value>
+  </data>
+  <data name="SoloGastosOrdenadoPorDescripciónToolStripMenuItem.Text" xml:space="preserve">
+    <value>Only Expenses Sorted by Description</value>
+  </data>
+  <data name="SoloGastosOrdenadoPorNotasToolStripMenuItem.Text" xml:space="preserve">
+    <value>Only Expenses Sorted by Notes</value>
+  </data>
+  <data name="OrdenadoPorImportesToolStripMenuItem1.Text" xml:space="preserve">
+    <value>By amount</value>
+  </data>
+  <data name="OrdenadoPorDescripciónToolStripMenuItem1.Text" xml:space="preserve">
+    <value>Sorted by Description</value>
+  </data>
+  <data name="OrdenadoPorNotasToolStripMenuItem1.Text" xml:space="preserve">
+    <value>Sorted by Notes</value>
+  </data>
+  <data name="SoloIngresosOrdenadoPorDescripciónToolStripMenuItem1.Text" xml:space="preserve">
+    <value>Income Only Sorted by Description</value>
+  </data>
+  <data name="SoloIngresosOrdenadoPorNotasToolStripMenuItem1.Text" xml:space="preserve">
+    <value>Income Only Sorted by Notes</value>
+  </data>
+  <data name="SoloGastosOrdenadoPorDescripciónToolStripMenuItem1.Text" xml:space="preserve">
+    <value>Only Expenses Sorted by Description</value>
+  </data>
+  <data name="SoloGastosOrdenadoPorNotasToolStripMenuItem1.Text" xml:space="preserve">
+    <value>Only Expenses Sorted by Notes</value>
+  </data>
+  <data name="ListadoApuntesOrdenadoDescripcion" xml:space="preserve">
+    <value>List of Notes Sorted by Description</value>
+  </data>
+  <data name="ListadoApuntesOrdenadoNotas" xml:space="preserve">
+    <value>List of Notes Sorted by Notes</value>
+  </data>
+  <data name="ListadoApuntesSoloIngresosDescripcion" xml:space="preserve">
+    <value>List Notes Only Income Sorted by Description</value>
+  </data>
+  <data name="ListadoApuntesSoloIngresosNotas" xml:space="preserve">
+    <value>List Notes Only Income Sorted by Notes</value>
+  </data>
+  <data name="ListadoApuntesSoloGastosDescripcion" xml:space="preserve">
+    <value>List of Notes Only Expenses Sorted by Description</value>
+  </data>
+  <data name="ListadoApuntesSoloGastosNotas" xml:space="preserve">
+    <value>List of Notes Only Expenses Sorted by Notes</value>
+  </data>
+  <data name="ListadoPeriodicosDescripcion" xml:space="preserve">
+    <value>List of Periodic Notes Sorted by Description</value>
+  </data>
+  <data name="ListadoPeriodicosNotas" xml:space="preserve">
+    <value>List of Periodic Notes Ordered by Notes</value>
+  </data>
+  <data name="ListadoPeriodicosSoloGastosDescripcion" xml:space="preserve">
+    <value>List of Periodic Notes Only Expenses Sorted by Description</value>
+  </data>
+  <data name="ListadoPeriodicosSoloGastosNotas" xml:space="preserve">
+    <value>List of Periodic Notes Only Expenses Sorted by Notes</value>
+  </data>
+  <data name="ListadoPeriodicosSoloIngresosDescripcion" xml:space="preserve">
+    <value>List of Periodic Notes Only Income Sorted by Description</value>
+  </data>
+  <data name="ListadoPeriodicosSoloIngresosNotas" xml:space="preserve">
+    <value>List of Periodic Notes Only Income Sorted by Notes</value>
   </data>
 </root>
