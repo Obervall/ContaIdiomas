@@ -495,10 +495,12 @@ Public Class TipoInformeApuntes
         Contador = 0
         frmImprimirForm.LblNumeroPagina.Text = "0"
 
-        'Para ver la plantilla de impresión
-        'frmImprimirForm.Show()
+		'Para ver la plantilla de impresión
+		'frmImprimirForm.Show()
 
-        If My.Settings.Previsualizar = True Then
+		PrintDocument1.DocumentName = frmImprimirForm.LblTitulo.Text
+
+		If My.Settings.Previsualizar = True Then
             'Te deja ver un preview del reporte antes de imprimir
             PrintPreviewDialog1.Document = PrintDocument1
             PrintPreviewDialog1.WindowState = FormWindowState.Maximized

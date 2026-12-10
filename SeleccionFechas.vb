@@ -147,6 +147,8 @@ Public Class SeleccionFechas
         Contador = 0
         frmImprimirForm.LblNumeroPagina.Text = "0"
 
+        PrintDocument1.DocumentName = vTituloInforme
+
         If My.Settings.Previsualizar = True Then
             'Te deja ver un preview del reporte antes de imprimir
             PrintPreviewDialog1.Document = PrintDocument1

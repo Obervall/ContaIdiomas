@@ -794,6 +794,12 @@ Public Class CuentasBancarias
         Contador = 0
         frmImprimirForm.LblNumeroPagina.Text = "0"
 
+        If BtnSinFiltroTipoCuenta.Enabled = True Then
+            PrintDocument1.DocumentName = rmse.GetString("ListadoCuentasBancariasFiltrado") & " " & CmbTipoCuenta.Text
+        Else
+            PrintDocument1.DocumentName = rmse.GetString("ListadoCuentasBancarias")
+        End If
+
         If My.Settings.Previsualizar = True Then
             PrintPreviewDialog1.Document = PrintDocument1
             PrintPreviewDialog1.WindowState = FormWindowState.Maximized

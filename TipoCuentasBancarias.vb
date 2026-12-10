@@ -550,6 +550,8 @@ Public Class TipoCuentaBancaria
         'Para ver la plantilla de impresión
         'frmImprimirForm.Show()
 
+        PrintDocument1.DocumentName = rmse.GetString("TituloReporte")
+
         ' 2. Lanza el proceso de impresión (esto activa automáticamente el evento PrintPage)
         If My.Settings.Previsualizar = True Then
             'Te deja ver un preview del reporte antes de imprimir

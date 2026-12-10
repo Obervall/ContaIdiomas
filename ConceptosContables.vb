@@ -687,6 +687,7 @@ Public Class ConceptosContables
         PrintDocument1.DefaultPageSettings = New System.Drawing.Printing.PageSettings(PrintDocument1.PrinterSettings)
         Application.DoEvents() ' Fuerza a Windows a vaciar la caché visual y aplicar el idioma actual
 
+        PrintDocument1.DocumentName = resManager.GetString("TituloReporteConceptos")
 
         If My.Settings.Previsualizar = True Then
             PrintPreviewDialog1.Document = PrintDocument1

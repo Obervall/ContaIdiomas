@@ -833,6 +833,8 @@ Public Class Presupuestos
         Contador = 0
         frmImprimirForm.LblNumeroPagina.Text = "0"
 
+        PrintDocument1.DocumentName = If(BtnFiltroConcepto.Enabled = False, rmse.GetString("InformeFiltrado") & " " & vAñoEjercicio, rmse.GetString("InformeSinFiltrar") & " " & vAñoEjercicio)
+
         If My.Settings.Previsualizar = True Then
             PrintPreviewDialog1.Document = PrintDocument1
             PrintPreviewDialog1.WindowState = FormWindowState.Maximized

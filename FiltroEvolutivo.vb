@@ -212,6 +212,9 @@ Public Class FiltroEvolutivo
         Contador = 0
         frmImprimirForm.LblNumeroPagina.Text = "0"
 
+        vTituloInforme = If(Me.TipoInforme = "CUENTAS", rmse.GetString("EvolucionSaldosPorCuentaMay"), rmse.GetString("EvolucionSaldosPorConceptoMay"))
+        PrintDocument1.DocumentName = vTituloInforme
+
         ' 3. Configuración de flujos según las preferencias de tus usuarios (My.Settings)
         If My.Settings.Previsualizar = True Then
             PrintPreviewDialog1.Document = PrintDocument1
