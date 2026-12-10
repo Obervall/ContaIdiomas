@@ -169,7 +169,7 @@
     <value>Perché ha Assegnato</value>
   </data>
   <data name="SeguroEliminar" xml:space="preserve">
-    <value>Sei sicuro di voler eliminare il Tipo di Conto Bancario?</value>
+    <value>Sei sicuro di voler eliminare il Tipo di Conto Bancario</value>
   </data>
   <data name="SeleccionarTipo" xml:space="preserve">
     <value>Seleziona un tipo di account dall'elenco.</value>

@@ -638,7 +638,7 @@ They are not removed from the database</value>
     <value>Information</value>
   </data>
   <data name="ActualizarVersion" xml:space="preserve">
-    <value>Do you want to upgrade to the Version</value>
+    <value>Do you want to update to Version</value>
   </data>
   <data name="GuardarCopiaSeguridad" xml:space="preserve">
     <value>Do you want to save a Database Backup?</value>

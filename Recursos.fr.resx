@@ -620,7 +620,7 @@ Ils ne sont pas supprimés de la base de données</value>
     <value>Informations</value>
   </data>
   <data name="ActualizarVersion" xml:space="preserve">
-    <value>Souhaitez-vous passer à la version</value>
+    <value>Souhaitez-vous mettre à jour vers la version</value>
   </data>
   <data name="GuardarCopiaSeguridad" xml:space="preserve">
     <value>Voulez-vous enregistrer une sauvegarde de base de données ?</value>

@@ -169,7 +169,7 @@
     <value>Weil es zugewiesen ist</value>
   </data>
   <data name="SeguroEliminar" xml:space="preserve">
-    <value>Sind Sie sicher, dass Sie den Kontotyp löschen möchten?</value>
+    <value>Sind Sie sicher, dass Sie den Kontotyp löschen möchten</value>
   </data>
   <data name="SeleccionarTipo" xml:space="preserve">
     <value>Bitte wählen Sie einen Kontotyp aus der Liste aus.</value>

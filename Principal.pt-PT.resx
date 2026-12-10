@@ -225,7 +225,7 @@
   <data name="OrdenadoPorConceptosToolStripMenuItem.Text" xml:space="preserve">
     <value>Por categoria</value>
   </data>
-  <data name="OrdenadoporImportesToolStripMenuItem.Text" xml:space="preserve">
+  <data name="OrdenadoPorImportesToolStripMenuItem.Text" xml:space="preserve">
     <value>Por montante</value>
   </data>
   <data name="SoloIngresosOrdenadoPorFechasToolStripMenuItem.Text" xml:space="preserve">
@@ -644,7 +644,7 @@ para realizar o processo de importação</value>
     <value>Esta base de dados já usa a nova estrutura relacional. A importação foi cancelada para proteger os dados.</value>
   </data>
   <data name="ImportaciónRelacionalCompletada" xml:space="preserve">
-    <value>Importação concluída! As categorias, as contas e o histórico de movimentos estão agora na nova base de dados.</value>
+    <value>Importação concluída! As categorias, as contas e o histórico de movimentos foram integrados na nova base de dados.</value>
   </data>
   <data name="ActualizacionCompletada" xml:space="preserve">
     <value>Atualização concluída</value>
@@ -708,75 +708,78 @@ para a versão Premium a qualquer momento.</value>
     <value>Avaliar o ContaHogar 3.0 Premium com estrelas</value>
   </data>
   <data name="OrdenadoPorNotasToolStripMenuItem.Text" xml:space="preserve">
-    <value>Ordenado por Notas</value>
+    <value>Por notas</value>
   </data>
   <data name="SoloIngresosOrdenadoPorDescripciónToolStripMenuItem.Text" xml:space="preserve">
-    <value>Rendimento Apenas Ordenado por Descrição</value>
+    <value>Só receitas – por descrição</value>
   </data>
   <data name="SoloIngresosOrdenadoPorNotasToolStripMenuItem.Text" xml:space="preserve">
-    <value>Rendimento apenas ordenado por notas</value>
+    <value>Só receitas – por notas</value>
   </data>
   <data name="SoloGastosOrdenadoPorDescripciónToolStripMenuItem.Text" xml:space="preserve">
-    <value>Apenas despesas ordenadas por descrição</value>
+    <value>Só despesas – por descrição</value>
   </data>
   <data name="SoloGastosOrdenadoPorNotasToolStripMenuItem.Text" xml:space="preserve">
-    <value>Apenas despesas ordenadas por notas</value>
+    <value>Só despesas – por notas</value>
   </data>
   <data name="OrdenadoPorImportesToolStripMenuItem1.Text" xml:space="preserve">
     <value>Por montante</value>
   </data>
   <data name="OrdenadoPorDescripciónToolStripMenuItem1.Text" xml:space="preserve">
-    <value>Ordenado por Descrição</value>
+    <value>Por descrição</value>
   </data>
   <data name="OrdenadoPorNotasToolStripMenuItem1.Text" xml:space="preserve">
-    <value>Ordenado por Notas</value>
+    <value>Por notas</value>
   </data>
   <data name="SoloIngresosOrdenadoPorDescripciónToolStripMenuItem1.Text" xml:space="preserve">
-    <value>Rendimento Apenas Ordenado por Descrição</value>
+    <value>Só receitas – por descrição</value>
   </data>
   <data name="SoloIngresosOrdenadoPorNotasToolStripMenuItem1.Text" xml:space="preserve">
-    <value>Rendimento apenas ordenado por notas</value>
+    <value>Só receitas – por notas</value>
   </data>
   <data name="SoloGastosOrdenadoPorDescripciónToolStripMenuItem1.Text" xml:space="preserve">
-    <value>Apenas despesas ordenadas por descrição</value>
+    <value>Só despesas – por descrição</value>
   </data>
   <data name="SoloGastosOrdenadoPorNotasToolStripMenuItem1.Text" xml:space="preserve">
-    <value>Apenas despesas ordenadas por notas</value>
+    <value>Só despesas – por notas</value>
   </data>
   <data name="ListadoApuntesOrdenadoDescripcion" xml:space="preserve">
-    <value>Lista de notas ordenadas por descrição</value>
+    <value>Movimentos por descrição</value>
   </data>
   <data name="ListadoApuntesOrdenadoNotas" xml:space="preserve">
-    <value>Lista de Notas Ordenadas por Notas</value>
+    <value>Movimentos por notas</value>
   </data>
   <data name="ListadoApuntesSoloIngresosDescripcion" xml:space="preserve">
-    <value>Notas da lista Apenas rendimentos ordenados por descrição</value>
+    <value>Movimentos por descrição – Só receitas</value>
   </data>
   <data name="ListadoApuntesSoloIngresosNotas" xml:space="preserve">
-    <value>Apenas Notas da Lista Rendimento Ordenado por Notas</value>
+    <value>Movimentos por notas – Só receitas</value>
   </data>
   <data name="ListadoApuntesSoloGastosDescripcion" xml:space="preserve">
-    <value>Lista de Notas Apenas Despesas Ordenadas por Descrição</value>
+    <value>Movimentos por descrição – Só despesas</value>
   </data>
   <data name="ListadoApuntesSoloGastosNotas" xml:space="preserve">
-    <value>Lista de Despesas Apenas de Notas Ordenadas por Notas</value>
+    <value>Movimentos por notas – Só despesas</value>
   </data>
   <data name="ListadoPeriodicosDescripcion" xml:space="preserve">
-    <value>Lista de notas periódicas ordenadas por descrição</value>
+    <value>Movimentos recorrentes por descrição</value>
   </data>
   <data name="ListadoPeriodicosNotas" xml:space="preserve">
-    <value>Lista de notas periódicas ordenadas por notas</value>
+    <value>Movimentos recorrentes por notas</value>
   </data>
   <data name="ListadoPeriodicosSoloGastosDescripcion" xml:space="preserve">
-    <value>Lista de Notas Periódicas Apenas Despesas Ordenadas por Descrição</value>
+    <value>Movimentos recorrentes por descrição – Só despesas</value>
   </data>
   <data name="ListadoPeriodicosSoloGastosNotas" xml:space="preserve">
-    <value>Lista de Notas Periódicas Apenas Despesas Ordenadas por Notas</value>
+    <value>Movimentos recorrentes por notas – Só despesas</value>
   </data>
   <data name="ListadoPeriodicosSoloIngresosDescripcion" xml:space="preserve">
-    <value>Lista de notas periódicas Apenas rendimentos ordenados por descrição</value>
+    <value>Movimentos recorrentes por descrição – Só receitas</value>
   </data>
   <data name="ListadoPeriodicosSoloIngresosNotas" xml:space="preserve">
-    <value>Lista de Notas Periódicas Apenas Rendimento Ordenado por Notas</value>
+    <value>Movimentos recorrentes por notas – Só receitas</value>
+  </data>
+  <data name="OrdenadoPorDescripciónToolStripMenuItem.Text" xml:space="preserve">
+    <value>Por descrição</value>
   </data>
 </root>

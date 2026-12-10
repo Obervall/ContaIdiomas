@@ -7376,7 +7376,7 @@
   <data name="OrdenadoPorConceptosToolStripMenuItem.Text" xml:space="preserve">
     <value>Ordenado por Conceptos</value>
   </data>
-  <data name="OrdenadoporImportesToolStripMenuItem.Text" xml:space="preserve">
+  <data name="OrdenadoPorImportesToolStripMenuItem.Text" xml:space="preserve">
     <value>Ordenado por Importes</value>
   </data>
   <data name="SoloIngresosOrdenadoPorFechasToolStripMenuItem.Text" xml:space="preserve">
@@ -7911,5 +7911,8 @@ a la versión premium en cualquier momento.</value>
   </data>
   <data name="SoloGastosOrdenadoPorNotasToolStripMenuItem1.Text" xml:space="preserve">
     <value>Solo Gastos Ordenado por Notas</value>
+  </data>
+  <data name="OrdenadoPorDescripciónToolStripMenuItem.Text" xml:space="preserve">
+    <value>Ordenado por Descripción</value>
   </data>
 </root>

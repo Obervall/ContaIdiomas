@@ -225,7 +225,7 @@
   <data name="OrdenadoPorConceptosToolStripMenuItem.Text" xml:space="preserve">
     <value>Ordenat per Conceptes</value>
   </data>
-  <data name="OrdenadoporImportesToolStripMenuItem.Text" xml:space="preserve">
+  <data name="OrdenadoPorImportesToolStripMenuItem.Text" xml:space="preserve">
     <value>Ordenat per Imports</value>
   </data>
   <data name="SoloIngresosOrdenadoPorFechasToolStripMenuItem.Text" xml:space="preserve">
@@ -744,10 +744,10 @@ a la versió premium en qualsevol moment.</value>
     <value>Només Despeses Ordenat per Notes</value>
   </data>
   <data name="ListadoApuntesOrdenadoDescripcion" xml:space="preserve">
-    <value>Llista de notes ordenat per descripció</value>
+    <value>Llistat Apunts Ordenat per Descripció</value>
   </data>
   <data name="ListadoApuntesOrdenadoNotas" xml:space="preserve">
-    <value>Llista de notes ordenat per notes</value>
+    <value>Llistat Apunts Ordenat per Notes</value>
   </data>
   <data name="ListadoApuntesSoloIngresosDescripcion" xml:space="preserve">
     <value>Llistat Apunts Només Ingressos Ordenat per Descripció</value>
@@ -756,7 +756,7 @@ a la versió premium en qualsevol moment.</value>
     <value>Llistat Apunts Només Ingressos Ordenat per Notes</value>
   </data>
   <data name="ListadoApuntesSoloGastosDescripcion" xml:space="preserve">
-    <value>Llista de despeses només de notes ordenat per descripció</value>
+    <value>Llistat Apunts Només Despeses Ordenat per Descripció</value>
   </data>
   <data name="ListadoApuntesSoloGastosNotas" xml:space="preserve">
     <value>Llistat Apunts Només Despeses Ordenat per Notes</value>
@@ -778,5 +778,8 @@ a la versió premium en qualsevol moment.</value>
   </data>
   <data name="ListadoPeriodicosSoloIngresosNotas" xml:space="preserve">
     <value>Llistat Apunts Periòdics Només Ingressos Ordenat per Notes</value>
+  </data>
+  <data name="OrdenadoPorDescripciónToolStripMenuItem.Text" xml:space="preserve">
+    <value>Ordenat per Descripció</value>
   </data>
 </root>

@@ -49,7 +49,8 @@ Partial Class Principal
 		Me.ListadosDeApuntesToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
 		Me.OrdenadoPorFechasToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
 		Me.OrdenadoPorConceptosToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
-		Me.OrdenadoporImportesToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
+		Me.OrdenadoPorImportesToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
+		Me.OrdenadoPorDescripciónToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
 		Me.OrdenadoPorNotasToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
 		Me.ToolStripSeparator11 = New System.Windows.Forms.ToolStripSeparator()
 		Me.SoloIngresosOrdenadoPorFechasToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
@@ -154,7 +155,6 @@ Partial Class Principal
 		Me.ButtonActualizar = New System.Windows.Forms.Button()
 		Me.PictureBox1 = New System.Windows.Forms.PictureBox()
 		Me.BtnStore = New System.Windows.Forms.Button()
-		Me.OrdenadoPorDescripciónToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
 		Me.BarraDeMenu.SuspendLayout()
 		Me.BarraDeEstado.SuspendLayout()
 		Me.BarraDeHerramientas.SuspendLayout()
@@ -302,7 +302,7 @@ Partial Class Principal
 		'
 		'ListadosDeApuntesToolStripMenuItem
 		'
-		Me.ListadosDeApuntesToolStripMenuItem.DropDownItems.AddRange(New System.Windows.Forms.ToolStripItem() {Me.OrdenadoPorFechasToolStripMenuItem, Me.OrdenadoPorConceptosToolStripMenuItem, Me.OrdenadoporImportesToolStripMenuItem, Me.OrdenadoPorDescripciónToolStripMenuItem, Me.OrdenadoPorNotasToolStripMenuItem, Me.ToolStripSeparator11, Me.SoloIngresosOrdenadoPorFechasToolStripMenuItem, Me.SoloIngresosOrdenadoPorConceptosToolStripMenuItem, Me.SoloIngresosOrdenadoPorImportesToolStripMenuItem, Me.SoloIngresosOrdenadoPorDescripciónToolStripMenuItem, Me.SoloIngresosOrdenadoPorNotasToolStripMenuItem, Me.ToolStripSeparator12, Me.SoloGastosOrdenadoPorFechasToolStripMenuItem, Me.SoloGastosOrdenadoPorConceptosToolStripMenuItem, Me.SoloGastosOrdenadoPorImportesToolStripMenuItem, Me.SoloGastosOrdenadoPorDescripciónToolStripMenuItem, Me.SoloGastosOrdenadoPorNotasToolStripMenuItem})
+		Me.ListadosDeApuntesToolStripMenuItem.DropDownItems.AddRange(New System.Windows.Forms.ToolStripItem() {Me.OrdenadoPorFechasToolStripMenuItem, Me.OrdenadoPorConceptosToolStripMenuItem, Me.OrdenadoPorImportesToolStripMenuItem, Me.OrdenadoPorDescripciónToolStripMenuItem, Me.OrdenadoPorNotasToolStripMenuItem, Me.ToolStripSeparator11, Me.SoloIngresosOrdenadoPorFechasToolStripMenuItem, Me.SoloIngresosOrdenadoPorConceptosToolStripMenuItem, Me.SoloIngresosOrdenadoPorImportesToolStripMenuItem, Me.SoloIngresosOrdenadoPorDescripciónToolStripMenuItem, Me.SoloIngresosOrdenadoPorNotasToolStripMenuItem, Me.ToolStripSeparator12, Me.SoloGastosOrdenadoPorFechasToolStripMenuItem, Me.SoloGastosOrdenadoPorConceptosToolStripMenuItem, Me.SoloGastosOrdenadoPorImportesToolStripMenuItem, Me.SoloGastosOrdenadoPorDescripciónToolStripMenuItem, Me.SoloGastosOrdenadoPorNotasToolStripMenuItem})
 		resources.ApplyResources(Me.ListadosDeApuntesToolStripMenuItem, "ListadosDeApuntesToolStripMenuItem")
 		Me.ListadosDeApuntesToolStripMenuItem.Name = "ListadosDeApuntesToolStripMenuItem"
 		'
@@ -316,10 +316,15 @@ Partial Class Principal
 		Me.OrdenadoPorConceptosToolStripMenuItem.Name = "OrdenadoPorConceptosToolStripMenuItem"
 		resources.ApplyResources(Me.OrdenadoPorConceptosToolStripMenuItem, "OrdenadoPorConceptosToolStripMenuItem")
 		'
-		'OrdenadoporImportesToolStripMenuItem
+		'OrdenadoPorImportesToolStripMenuItem
 		'
-		Me.OrdenadoporImportesToolStripMenuItem.Name = "OrdenadoporImportesToolStripMenuItem"
-		resources.ApplyResources(Me.OrdenadoporImportesToolStripMenuItem, "OrdenadoporImportesToolStripMenuItem")
+		Me.OrdenadoPorImportesToolStripMenuItem.Name = "OrdenadoPorImportesToolStripMenuItem"
+		resources.ApplyResources(Me.OrdenadoPorImportesToolStripMenuItem, "OrdenadoPorImportesToolStripMenuItem")
+		'
+		'OrdenadoPorDescripciónToolStripMenuItem
+		'
+		Me.OrdenadoPorDescripciónToolStripMenuItem.Name = "OrdenadoPorDescripciónToolStripMenuItem"
+		resources.ApplyResources(Me.OrdenadoPorDescripciónToolStripMenuItem, "OrdenadoPorDescripciónToolStripMenuItem")
 		'
 		'OrdenadoPorNotasToolStripMenuItem
 		'
@@ -877,11 +882,6 @@ Partial Class Principal
 		Me.BtnStore.Name = "BtnStore"
 		Me.BtnStore.UseVisualStyleBackColor = True
 		'
-		'OrdenadoPorDescripciónToolStripMenuItem
-		'
-		Me.OrdenadoPorDescripciónToolStripMenuItem.Name = "OrdenadoPorDescripciónToolStripMenuItem"
-		resources.ApplyResources(Me.OrdenadoPorDescripciónToolStripMenuItem, "OrdenadoPorDescripciónToolStripMenuItem")
-		'
 		'Principal
 		'
 		Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.None
@@ -966,7 +966,7 @@ Partial Class Principal
 	Friend WithEvents BtnSalir As Windows.Forms.ToolStripButton
 	Friend WithEvents OrdenadoPorFechasToolStripMenuItem As Windows.Forms.ToolStripMenuItem
 	Friend WithEvents OrdenadoPorConceptosToolStripMenuItem As Windows.Forms.ToolStripMenuItem
-	Friend WithEvents OrdenadoporImportesToolStripMenuItem As Windows.Forms.ToolStripMenuItem
+	Friend WithEvents OrdenadoPorImportesToolStripMenuItem As Windows.Forms.ToolStripMenuItem
 	Friend WithEvents ToolStripSeparator11 As Windows.Forms.ToolStripSeparator
 	Friend WithEvents SoloIngresosOrdenadoPorFechasToolStripMenuItem As Windows.Forms.ToolStripMenuItem
 	Friend WithEvents SoloIngresosOrdenadoPorConceptosToolStripMenuItem As Windows.Forms.ToolStripMenuItem

@@ -91,10 +91,10 @@ Public Class SeleccionFechas
             ElseIf vOrdenadoPorDescripcionAPU = 1 Then
                 vtipoSql += " ORDER BY apuntes.DescripcionAPU ASC, apuntes.FechaAPU ASC"
             ElseIf vOrdenadoPorNotasAPU = 1 Then
-                'vtipoSql += " ORDER BY apuntes.NotasAPU ASC, apuntes.FechaAPU ASC"
                 vtipoSql += " ORDER BY IIf(IsNull(apuntes.NotasAPU) Or apuntes.NotasAPU='', 1, 0), apuntes.NotasAPU ASC"
             End If
         End If
+
 
         ' =========================================================================
         ' 🌟 BLOQUE 2: INFORME DE APUNTES PERIÓDICOS (INNER JOIN CON CONCEPTOS)
@@ -189,7 +189,6 @@ Public Class SeleccionFechas
 
         'Imprimimos el encabezado los datos que están antes del datagridview
         '*******************************************************************
-        'e.Graphics.DrawString(frmImprimirForm.LblUsuario.Text, FuenteNegrita, Brushes.Black, frmImprimirForm.LblUsuario.Left, frmImprimirForm.LblUsuario.Top)
         e.Graphics.DrawString(frmImprimirForm.LblFecha.Text, FuenteNegrita, Brushes.Black, frmImprimirForm.LblFecha.Right, frmImprimirForm.LblFecha.Top)
         e.Graphics.DrawString(frmImprimirForm.LblTitulo.Text, FuenteTitulo, Brushes.Black, frmImprimirForm.LblTitulo.Left, frmImprimirForm.LblTitulo.Top)
         Dim newImage As Image = frmImprimirForm.PictureBox1.Image : e.Graphics.DrawImage(newImage, frmImprimirForm.PictureBox1.Left, frmImprimirForm.PictureBox1.Top, frmImprimirForm.PictureBox1.Width, frmImprimirForm.PictureBox1.Height)
@@ -212,9 +211,18 @@ Public Class SeleccionFechas
         Dim startY As Integer = frmImprimirForm.Punto1.Top 'Tomamos la posicion vertical de la letra 'Punto1'
 
         Do While PrintLine < frmImprimirForm.DgvApuntes.Rows.Count
-            If startY + frmImprimirForm.Punto1.Height > e.MarginBounds.Bottom Then
-                'Esta parte se activa solo si 'startY' que es la posicion vertical almacenada supera el borde inferior de la pagina
-                'Este se reinicia con cada pagina necesitada
+            ' Comprobamos si toca imprimir nota en esta fila para reservar el doble de altura
+            Dim textoNotasPapel As String = ""
+            Dim alturaFila As Integer = frmImprimirForm.Punto1.Height
+
+            If (vOrdenadoPorNotasAPU = 1 OrElse vOrdenadoPorNotasAPP = 1) Then
+                textoNotasPapel = If(frmImprimirForm.DgvApuntes.Rows(PrintLine).Cells(5).Value?.ToString(), "").Trim()
+                If Not String.IsNullOrEmpty(textoNotasPapel) Then
+                    alturaFila = frmImprimirForm.Punto1.Height + frmImprimirForm.LblFecha.Height
+                End If
+            End If
+
+            If startY + alturaFila > e.MarginBounds.Bottom Then
                 e.HasMorePages = True
                 Exit Do
             End If
@@ -308,29 +316,41 @@ Public Class SeleccionFechas
             ' Si deseamos repetir la parte final del reporte en cada pagina, debemos quitar en contador
             '' Imprimimos los valores que salen despues del datagridview al final del reporte
 
+            ' Si estamos en el informe ordenado por Notas y la fila tiene texto en Notas (Celda 5)
+            If (vOrdenadoPorNotasAPU = 1 OrElse vOrdenadoPorNotasAPP = 1) Then
+                'Dim textoNotasPapel As String = If(frmImprimirForm.DgvApuntes.Rows(PrintLine).Cells(5).Value?.ToString(), "").Trim()
+                If Not String.IsNullOrEmpty(textoNotasPapel) Then
+                    startY += frmImprimirForm.LblFecha.Height
+                    Dim fuenteNota As New Font("Microsoft Sans Serif", 8, FontStyle.Italic)
+                    e.Graphics.DrawString(resManager.GetString("Notas") & ": " & textoNotasPapel, fuenteNota, Brushes.DimGray, frmImprimirForm.Punto3.Left, startY)
+                End If
+            End If
             startY += frmImprimirForm.LblFecha.Height
             PrintLine += 1
             Contador += 1
         Loop
-        'Con el contador solamente imprimimos la parte final del reporte si ha alcanzado el total de registros
-        'Si deseamos repetir la parte final del reporte en cada pagina, debemos quitar en contador
-        'Imprimimos los valores que salen despues del datagridview al final del reporte
+        ' Con el contador solamente imprimimos la parte final del reporte si ha alcanzado el total de registros
         If Contador >= frmImprimirForm.DgvApuntes.Rows.Count Then
-            e.Graphics.DrawString(frmImprimirForm.LineaFondo.Text, FuenteDetalles, Brushes.Black, frmImprimirForm.LineaFondo.Left, startY)
-            e.Graphics.DrawString(frmImprimirForm.LblTotal.Text, FuenteSubrayada, Brushes.Black, frmImprimirForm.Punto5.Right + 50, startY + 15, sf)
+            ' Comprobamos si la línea de cierre y el TOTAL caben antes del margen inferior (35 px de margen)
+            If startY + 35 > e.MarginBounds.Bottom Then
+                e.HasMorePages = True
+            Else
+                e.Graphics.DrawString(frmImprimirForm.LineaFondo.Text, FuenteDetalles, Brushes.Black, frmImprimirForm.LineaFondo.Left, startY)
+                e.Graphics.DrawString(frmImprimirForm.LblTotal.Text, FuenteSubrayada, Brushes.Black, frmImprimirForm.Punto5.Right + 50, startY + 15, sf)
 
-            'Para volver a dejar a 0, cuando se imprime desde la Vista Previa
-            PrintLine = 0
-            Contador = 0
+                ' Para volver a dejar a 0, cuando se imprime desde la Vista Previa
+                PrintLine = 0
+                Contador = 0
+            End If
         End If
 
-        'Si deseamos poner un contador de páginas
-        'Esta parte siempre va a salir en todas las paginas
+        ' Pie de página: dibujamos el número de página 35 px por debajo del límite del cuerpo del listado
+        Dim posYPagina As Integer = e.MarginBounds.Bottom + 35
         frmImprimirForm.LblNumeroPagina.Text = CInt(frmImprimirForm.LblNumeroPagina.Text) + 1
-        e.Graphics.DrawString(resManager.GetString("Pagina"), FuenteDetalles, Brushes.Black, frmImprimirForm.Label2.Left, e.MarginBounds.Bottom)
-        e.Graphics.DrawString(frmImprimirForm.LblNumeroPagina.Text, FuenteDetalles, Brushes.Black, frmImprimirForm.LblNumeroPagina.Left, e.MarginBounds.Bottom)
+        e.Graphics.DrawString(resManager.GetString("Pagina"), FuenteDetalles, Brushes.Black, frmImprimirForm.Label2.Left, posYPagina)
+        e.Graphics.DrawString(frmImprimirForm.LblNumeroPagina.Text, FuenteDetalles, Brushes.Black, frmImprimirForm.LblNumeroPagina.Left, posYPagina)
 
-        'Para volver a dejar a 0 las páginas, cuando se imprime desde la Vista Previa
+        ' Para volver a dejar a 0 las páginas, cuando se imprime desde la Vista Previa
         If Contador = 0 Then
             frmImprimirForm.LblNumeroPagina.Text = "0"
         End If

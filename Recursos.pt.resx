@@ -620,7 +620,7 @@ Eles não são removidos do banco de dados</value>
     <value>Informações</value>
   </data>
   <data name="ActualizarVersion" xml:space="preserve">
-    <value>Você deseja atualizar para a Versão</value>
+    <value>Pretende atualizar para a Versão</value>
   </data>
   <data name="GuardarCopiaSeguridad" xml:space="preserve">
     <value>Você quer salvar um Backup do Banco de Dados?</value>

@@ -172,7 +172,7 @@
     <value>in Bankkonten</value>
   </data>
   <data name="SeguroEliminar" xml:space="preserve">
-    <value>Sind Sie sicher, dass Sie den Kontotyp löschen möchten?</value>
+    <value>Sind Sie sicher, dass Sie den Kontotyp löschen möchten</value>
   </data>
   <data name="ConfirmarBorrado" xml:space="preserve">
     <value>Löschung bestätigen</value>

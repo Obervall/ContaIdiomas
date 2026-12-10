@@ -638,7 +638,7 @@ Sie werden nicht aus der Datenbank entfernt</value>
     <value>Informationen</value>
   </data>
   <data name="ActualizarVersion" xml:space="preserve">
-    <value>Möchten Sie auf die Version upgraden?</value>
+    <value>Möchten Sie auf die Version aktualisieren</value>
   </data>
   <data name="GuardarCopiaSeguridad" xml:space="preserve">
     <value>Möchten Sie ein Datenbank-Backup speichern?</value>

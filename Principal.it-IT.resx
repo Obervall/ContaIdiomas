@@ -225,7 +225,7 @@
   <data name="OrdenadoPorConceptosToolStripMenuItem.Text" xml:space="preserve">
     <value>Per categoria</value>
   </data>
-  <data name="OrdenadoporImportesToolStripMenuItem.Text" xml:space="preserve">
+  <data name="OrdenadoPorImportesToolStripMenuItem.Text" xml:space="preserve">
     <value>Per importo</value>
   </data>
   <data name="SoloIngresosOrdenadoPorFechasToolStripMenuItem.Text" xml:space="preserve">
@@ -644,7 +644,7 @@ per eseguire il processo di importazione</value>
     <value>Questo database usa già la nuova struttura relazionale. L’importazione è stata annullata per proteggere i dati.</value>
   </data>
   <data name="ImportaciónRelacionalCompletada" xml:space="preserve">
-    <value>Importazione completata! Categorie, conti e movimenti storici sono ora nel nuovo database.</value>
+    <value>Importazione completata! Categorie, conti e movimenti storici sono stati integrati nel nuovo database.</value>
   </data>
   <data name="ActualizacionCompletada" xml:space="preserve">
     <value>Aggiornamento completato</value>
@@ -708,75 +708,78 @@ alla versione Premium in qualsiasi momento.</value>
     <value>Valuta ContaHogar 3.0 Premium con le stelle</value>
   </data>
   <data name="OrdenadoPorNotasToolStripMenuItem.Text" xml:space="preserve">
-    <value>Ordinato per note</value>
+    <value>Per note</value>
   </data>
   <data name="SoloIngresosOrdenadoPorDescripciónToolStripMenuItem.Text" xml:space="preserve">
-    <value>Reddito solo ordinato per descrizione</value>
+    <value>Solo entrate – per descrizione</value>
   </data>
   <data name="SoloIngresosOrdenadoPorNotasToolStripMenuItem.Text" xml:space="preserve">
-    <value>Reddito ordinato solo per note</value>
+    <value>Solo entrate – per note</value>
   </data>
   <data name="SoloGastosOrdenadoPorDescripciónToolStripMenuItem.Text" xml:space="preserve">
-    <value>Solo spese ordinate per descrizione</value>
+    <value>Solo uscite – per descrizione</value>
   </data>
   <data name="SoloGastosOrdenadoPorNotasToolStripMenuItem.Text" xml:space="preserve">
-    <value>Solo spese ordinate per note</value>
+    <value>Solo uscite – per note</value>
   </data>
   <data name="OrdenadoPorImportesToolStripMenuItem1.Text" xml:space="preserve">
     <value>Per importo</value>
   </data>
   <data name="OrdenadoPorDescripciónToolStripMenuItem1.Text" xml:space="preserve">
-    <value>Ordinato per descrizione</value>
+    <value>Per descrizione</value>
   </data>
   <data name="OrdenadoPorNotasToolStripMenuItem1.Text" xml:space="preserve">
-    <value>Ordinato per note</value>
+    <value>Per note</value>
   </data>
   <data name="SoloIngresosOrdenadoPorDescripciónToolStripMenuItem1.Text" xml:space="preserve">
-    <value>Reddito solo ordinato per descrizione</value>
+    <value>Solo entrate – per descrizione</value>
   </data>
   <data name="SoloIngresosOrdenadoPorNotasToolStripMenuItem1.Text" xml:space="preserve">
-    <value>Reddito ordinato solo per note</value>
+    <value>Solo entrate – per note</value>
   </data>
   <data name="SoloGastosOrdenadoPorDescripciónToolStripMenuItem1.Text" xml:space="preserve">
-    <value>Solo spese ordinate per descrizione</value>
+    <value>Solo uscite – per descrizione</value>
   </data>
   <data name="SoloGastosOrdenadoPorNotasToolStripMenuItem1.Text" xml:space="preserve">
-    <value>Solo spese ordinate per note</value>
+    <value>Solo uscite – per note</value>
   </data>
   <data name="ListadoApuntesOrdenadoDescripcion" xml:space="preserve">
-    <value>Elenco delle note ordinate per descrizione</value>
+    <value>Movimenti per descrizione</value>
   </data>
   <data name="ListadoApuntesOrdenadoNotas" xml:space="preserve">
-    <value>Elenco delle note ordinate per note</value>
+    <value>Movimenti per note</value>
   </data>
   <data name="ListadoApuntesSoloIngresosDescripcion" xml:space="preserve">
-    <value>Note sull'elenco Solo reddito ordinato per descrizione</value>
+    <value>Movimenti per descrizione – Solo entrate</value>
   </data>
   <data name="ListadoApuntesSoloIngresosNotas" xml:space="preserve">
-    <value>Note di elenco Solo Reddito ordinato per note</value>
+    <value>Movimenti per note – Solo entrate</value>
   </data>
   <data name="ListadoApuntesSoloGastosDescripcion" xml:space="preserve">
-    <value>Elenco delle spese solo per note ordinato per descrizione</value>
+    <value>Movimenti per descrizione – Solo uscite</value>
   </data>
   <data name="ListadoApuntesSoloGastosNotas" xml:space="preserve">
-    <value>Elenco delle Spese Solo per Note Ordinato per Note</value>
+    <value>Movimenti per note – Solo uscite</value>
   </data>
   <data name="ListadoPeriodicosDescripcion" xml:space="preserve">
-    <value>Elenco delle note periodiche ordinate per descrizione</value>
+    <value>Movimenti ricorrenti per descrizione</value>
   </data>
   <data name="ListadoPeriodicosNotas" xml:space="preserve">
-    <value>Elenco delle Note periodiche ordinate per Note</value>
+    <value>Movimenti ricorrenti per note</value>
   </data>
   <data name="ListadoPeriodicosSoloGastosDescripcion" xml:space="preserve">
-    <value>Elenco delle note periodiche Solo spese ordinate per descrizione</value>
+    <value>Movimenti ricorrenti per descrizione – Solo uscite</value>
   </data>
   <data name="ListadoPeriodicosSoloGastosNotas" xml:space="preserve">
-    <value>Elenco delle Note periodiche Solo Spese ordinate per Note</value>
+    <value>Movimenti ricorrenti per note – Solo uscite</value>
   </data>
   <data name="ListadoPeriodicosSoloIngresosDescripcion" xml:space="preserve">
-    <value>Elenco delle note periodiche Solo reddito ordinato per descrizione</value>
+    <value>Movimenti ricorrenti per descrizione – Solo entrate</value>
   </data>
   <data name="ListadoPeriodicosSoloIngresosNotas" xml:space="preserve">
-    <value>Elenco delle Note periodiche Solo Reddito ordinato per Note</value>
+    <value>Movimenti ricorrenti per note – Solo entrate</value>
+  </data>
+  <data name="OrdenadoPorDescripciónToolStripMenuItem.Text" xml:space="preserve">
+    <value>Per descrizione</value>
   </data>
 </root>
