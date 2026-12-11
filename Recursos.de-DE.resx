@@ -1208,4 +1208,10 @@ Geben Sie einen anderen ein.</value>
   <data name="ConceptoActualizado" xml:space="preserve">
     <value>Aktualisiertes Kategorie</value>
   </data>
+  <data name="MsgFiltrarSoloNotas" xml:space="preserve">
+    <value>Möchten Sie nur Buchungen anzeigen, die Text unter Notizen enthalten? (Klicken Sie auf „Nein“, um alle Buchungen einzubeziehen)</value>
+  </data>
+  <data name="SoloConNotas" xml:space="preserve">
+    <value>Nur mit Notizen</value>
+  </data>
 </root>

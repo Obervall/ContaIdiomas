@@ -1208,4 +1208,10 @@ Introduce uno diferente.</value>
   <data name="ConceptoActualizado" xml:space="preserve">
     <value>Concepto Actualizado</value>
   </data>
+  <data name="MsgFiltrarSoloNotas" xml:space="preserve">
+    <value>¿Desea mostrar únicamente los apuntes que tengan texto en Notas? (Pulse 'No' para incluir todos los apuntes)</value>
+  </data>
+  <data name="SoloConNotas" xml:space="preserve">
+    <value>Solo con notas</value>
+  </data>
 </root>

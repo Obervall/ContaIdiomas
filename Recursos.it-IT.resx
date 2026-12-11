@@ -1208,4 +1208,10 @@ Inseriscine un altro.</value>
   <data name="ConceptoActualizado" xml:space="preserve">
     <value>Categoria aggiornato</value>
   </data>
+  <data name="MsgFiltrarSoloNotas" xml:space="preserve">
+    <value>Vuoi visualizzare solo i movimenti che contengono testo in Note? (Fai clic su 'No' per includere tutti i movimenti)</value>
+  </data>
+  <data name="SoloConNotas" xml:space="preserve">
+    <value>Solo con note</value>
+  </data>
 </root>

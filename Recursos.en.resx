@@ -1208,4 +1208,10 @@ Enter a different one.</value>
   <data name="ConceptoActualizado" xml:space="preserve">
     <value>Updated Category</value>
   </data>
+  <data name="MsgFiltrarSoloNotas" xml:space="preserve">
+    <value>Do you want to display only entries that contain text in Notes? (Click 'No' to include all entries)</value>
+  </data>
+  <data name="SoloConNotas" xml:space="preserve">
+    <value>With notes only</value>
+  </data>
 </root>

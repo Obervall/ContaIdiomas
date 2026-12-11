@@ -2188,6 +2188,15 @@ Friend Class Recursos
     End Property
     
     '''<summary>
+    '''  Busca una cadena traducida similar a ¿Desea mostrar únicamente los apuntes que tengan texto en Notas? (Pulse &apos;No&apos; para incluir todos los apuntes).
+    '''</summary>
+    Friend Shared ReadOnly Property MsgFiltrarSoloNotas() As String
+        Get
+            Return ResourceManager.GetString("MsgFiltrarSoloNotas", resourceCulture)
+        End Get
+    End Property
+    
+    '''<summary>
     '''  Busca una cadena traducida similar a Operación completada. Se han eliminado {0} registros físicos de la Base de Datos.
     '''</summary>
     Friend Shared ReadOnly Property MsgLoteEliminadoExito() As String
@@ -2745,6 +2754,15 @@ Friend Class Recursos
     Friend Shared ReadOnly Property SoloAdmitePunto() As String
         Get
             Return ResourceManager.GetString("SoloAdmitePunto", resourceCulture)
+        End Get
+    End Property
+    
+    '''<summary>
+    '''  Busca una cadena traducida similar a Solo con notas.
+    '''</summary>
+    Friend Shared ReadOnly Property SoloConNotas() As String
+        Get
+            Return ResourceManager.GetString("SoloConNotas", resourceCulture)
         End Get
     End Property
     

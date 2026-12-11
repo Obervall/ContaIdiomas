@@ -1208,4 +1208,10 @@ Entrez un autre.</value>
   <data name="ConceptoActualizado" xml:space="preserve">
     <value>Catégorie mis à jour</value>
   </data>
+  <data name="MsgFiltrarSoloNotas" xml:space="preserve">
+    <value>Souhaitez-vous afficher uniquement les écritures contenant du texte dans Notes ? (Cliquez sur « Non » pour inclure toutes les écritures)</value>
+  </data>
+  <data name="SoloConNotas" xml:space="preserve">
+    <value>Avec notes uniquement</value>
+  </data>
 </root>

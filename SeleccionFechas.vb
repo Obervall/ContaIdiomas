@@ -91,7 +91,24 @@ Public Class SeleccionFechas
             ElseIf vOrdenadoPorDescripcionAPU = 1 Then
                 vtipoSql += " ORDER BY apuntes.DescripcionAPU ASC, apuntes.FechaAPU ASC"
             ElseIf vOrdenadoPorNotasAPU = 1 Then
-                vtipoSql += " ORDER BY IIf(IsNull(apuntes.NotasAPU) Or apuntes.NotasAPU='', 1, 0), apuntes.NotasAPU ASC"
+                Dim respNotas As DialogResult = MessageBox.Show(
+                    resManager.GetString("MsgFiltrarSoloNotas"),
+                    vTituloInforme,
+                    MessageBoxButtons.YesNo,
+                    MessageBoxIcon.Question
+                )
+
+                If respNotas = DialogResult.Yes Then
+                    ' Opción 1: Solo los apuntes que tienen texto en Notas
+                    vtipoSql += " And (Not IsNull(apuntes.NotasAPU) And Trim(apuntes.NotasAPU) <> '') "
+                    vtipoSql += " ORDER BY apuntes.NotasAPU ASC, apuntes.FechaAPU ASC "
+
+                    ' Añadimos el distintivo al título del informe y al nombre del documento PDF
+                    vTituloInforme &= " (" & resManager.GetString("SoloConNotas") & ")"
+                Else
+                    ' Opción 2: Todos los apuntes (primero con notas A-Z, luego sin notas por Fecha)
+                    vtipoSql += " ORDER BY IIf(IsNull(apuntes.NotasAPU) Or Trim(apuntes.NotasAPU)='', 1, 0), apuntes.NotasAPU ASC, apuntes.FechaAPU ASC "
+                End If
             End If
         End If
 
@@ -133,7 +150,22 @@ Public Class SeleccionFechas
             ElseIf vOrdenadoPorDescripcionAPP = 1 Then
                 vtipoSql += " ORDER BY apuper.DescripcionAPP ASC, apuper.FechaAPP ASC"
             ElseIf vOrdenadoPorNotasAPP = 1 Then
-                vtipoSql += " ORDER BY IIf(IsNull(apuper.NotasAPP) Or apuper.NotasAPP='', 1, 0), apuper.NotasAPP ASC"
+                Dim respNotas As DialogResult = MessageBox.Show(
+            resManager.GetString("MsgFiltrarSoloNotas"),
+            vTituloInforme,
+            MessageBoxButtons.YesNo,
+            MessageBoxIcon.Question
+        )
+
+                If respNotas = DialogResult.Yes Then
+                    vtipoSql += " And (Not IsNull(apuper.NotasAPP) And Trim(apuper.NotasAPP) <> '') "
+                    vtipoSql += " ORDER BY apuper.NotasAPP ASC, apuper.FechaAPP ASC "
+
+                    ' Añadimos el distintivo al título del informe y al nombre del documento PDF
+                    vTituloInforme &= " (" & resManager.GetString("SoloConNotas") & ")"
+                Else
+                    vtipoSql += " ORDER BY IIf(IsNull(apuper.NotasAPP) Or Trim(apuper.NotasAPP)='', 1, 0), apuper.NotasAPP ASC, apuper.FechaAPP ASC "
+                End If
             End If
         End If
 
