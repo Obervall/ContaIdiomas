@@ -319,7 +319,12 @@ Public Class Principal
         End If
 
         My.Settings.Version = "3.5.2"
-        My.Settings.Save()
+		My.Settings.Save()
+
+        ' *************** IMPORTANTE: MODO DEBUG vs RELEASE ***********************
+        ' Mientras se MODIFICA el código, para que no busque en PCloud, hay que trabajar con DEBUG, no con RELEASE.
+        ' En RELEASE busca actualización en PCloud.
+        ' Para Compilar para MSIX o MSI, hay que compilar en RELEASE.
 
         ' Dejar en False para que no muestre el mensaje de Softonic al arrancar, en True mostrará el mensaje de Softonic
         vEsVersionDemoSoftonic = False
