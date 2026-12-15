@@ -21,14 +21,17 @@ Public Class NuevoConceptoContable
         TL(4) = New ToolTip
         TL(4).SetToolTip(Me.TxtNombre, rmse.GetString("MsgNombre"))
 
-        ' 1. Configuramos primero el estilo del ComboBox
-        CmbTipoConcepto.DropDownStyle = ComboBoxStyle.DropDownList
+		' 1. Configuramos primero el estilo del ComboBox
+		CmbTipoConcepto.DropDownStyle = ComboBoxStyle.DropDownList
+		CmbClasificacion.DropDownStyle = ComboBoxStyle.DropDownList
 
         ' 2. LLENAMOS EL COMBO PRIMERO (Así tendrá elementos antes de seleccionar el índice 0)
         ActualizarIdiomaComboConcepto(Me.CmbTipoConcepto, False)
+        ActualizarIdiomaComboClasificacion(Me.CmbClasificacion)
 
         ' 3. Ahora que ya tiene filas, seleccionamos de forma segura la primera
         CmbTipoConcepto.SelectedIndex = 0
+        CmbClasificacion.SelectedIndex = 0
         CmbTipoConcepto.Select()
 
         Try
@@ -68,6 +71,20 @@ Public Class NuevoConceptoContable
             ' Previene caídas en el arranque si la base de datos está ocupada
         End Try
 
+    End Sub
+
+    Private Sub CmbTipoConcepto_SelectedIndexChanged(sender As Object, e As EventArgs) Handles CmbTipoConcepto.SelectedIndexChanged
+        ' Ajusta el índice según el orden en que llenas CmbTipoConcepto (ej. si 0 = GASTO y 1 = INGRESO)
+        Dim esGasto As Boolean = (CmbTipoConcepto.SelectedIndex = 0)
+
+        CmbClasificacion.Enabled = esGasto
+        LblClasificacion.Enabled = esGasto ' Opcional: atenúa también la etiqueta visualmente
+
+        If esGasto Then
+            If CmbClasificacion.SelectedIndex < 0 Then CmbClasificacion.SelectedIndex = 0
+        Else
+            CmbClasificacion.SelectedIndex = -1 ' Deja el combo vacío visualmente al ser Ingreso
+        End If
     End Sub
 
     Private Sub TxtNombre_TextChanged(sender As Object, e As EventArgs) Handles TxtNombre.TextChanged

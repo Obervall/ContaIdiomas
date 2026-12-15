@@ -36,11 +36,15 @@ Partial Class EditarConceptoContable
 		Me.BtnCancelar = New System.Windows.Forms.Button()
 		Me.BtnAceptar = New System.Windows.Forms.Button()
 		Me.BtnEliminar = New System.Windows.Forms.Button()
+		Me.Label1 = New System.Windows.Forms.Label()
+		Me.CmbClasificacion = New System.Windows.Forms.ComboBox()
 		Me.GroupBox1.SuspendLayout()
 		Me.SuspendLayout()
 		'
 		'GroupBox1
 		'
+		Me.GroupBox1.Controls.Add(Me.Label1)
+		Me.GroupBox1.Controls.Add(Me.CmbClasificacion)
 		Me.GroupBox1.Controls.Add(Me.TxtTipoConcepto)
 		Me.GroupBox1.Controls.Add(Me.LblEditando)
 		Me.GroupBox1.Controls.Add(Me.TxtDescripcion)
@@ -119,6 +123,20 @@ Partial Class EditarConceptoContable
 		Me.BtnEliminar.Name = "BtnEliminar"
 		Me.BtnEliminar.UseVisualStyleBackColor = True
 		'
+		'Label1
+		'
+		resources.ApplyResources(Me.Label1, "Label1")
+		Me.Label1.Name = "Label1"
+		'
+		'CmbClasificacion
+		'
+		Me.CmbClasificacion.AutoCompleteMode = System.Windows.Forms.AutoCompleteMode.Suggest
+		Me.CmbClasificacion.AutoCompleteSource = System.Windows.Forms.AutoCompleteSource.ListItems
+		Me.CmbClasificacion.FormattingEnabled = True
+		Me.CmbClasificacion.Items.AddRange(New Object() {resources.GetString("CmbClasificacion.Items"), resources.GetString("CmbClasificacion.Items1")})
+		resources.ApplyResources(Me.CmbClasificacion, "CmbClasificacion")
+		Me.CmbClasificacion.Name = "CmbClasificacion"
+		'
 		'EditarConceptoContable
 		'
 		resources.ApplyResources(Me, "$this")
@@ -150,4 +168,6 @@ Partial Class EditarConceptoContable
     Friend WithEvents LblEditando As Windows.Forms.Label
     Friend WithEvents BtnEliminar As Windows.Forms.Button
     Friend WithEvents TxtTipoConcepto As Windows.Forms.TextBox
+	Friend WithEvents Label1 As Windows.Forms.Label
+	Friend WithEvents CmbClasificacion As Windows.Forms.ComboBox
 End Class

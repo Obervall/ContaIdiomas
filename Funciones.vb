@@ -206,7 +206,10 @@ Module Funciones
                     ':::Abrimos la conexión
                     conexion1.Open()
                     If conexion1.State <> 0 Then
-                        vregData1 = 1
+						vregData1 = 1
+						' Paraañadir el campo NaturalezaCON en la tabla conceptos si no existe.
+						' Para ello, llamamos a la función que verifica y actualiza el esquema de la base de datos
+						VerificarYActualizarEsquemaBD()
                     End If
                     ':::Si se estableció conexión correctamente dirá "Conectado"
                     'MessageBox.Show("Se ha conectado a " & conexion1.ConnectionString)
@@ -1481,6 +1484,28 @@ Module Funciones
         End Try
     End Sub
 
+    Public Sub ActualizarIdiomaComboClasificacion(ByVal combo As ComboBox)
+        Try
+            ' Guardamos la posición que tenía seleccionada el usuario
+            Dim posicionActual As Integer = combo.SelectedIndex
+
+            ' Limpiamos los elementos e insertamos las traducciones oficiales desde ResX
+            combo.Items.Clear()
+            combo.Items.Add(If(resManager.GetString("ClasificacionEsencial"), "Esencial").ToUpper()) ' Posición 0 -> ESENCIAL
+            combo.Items.Add(If(resManager.GetString("ClasificacionOpcional"), "Opcional").ToUpper()) ' Posición 1 -> OPCIONAL
+            combo.Items.Add(If(resManager.GetString("ClasificacionDeuda"), "Deuda").ToUpper())       ' Posición 2 -> DEUDA
+            ' Restauramos la posición del usuario de forma segura
+            If posicionActual >= 0 AndAlso posicionActual < combo.Items.Count Then
+                combo.SelectedIndex = posicionActual
+            Else
+                combo.SelectedIndex = 0
+            End If
+        Catch ex As Exception
+            ' Evita errores si las Keys aún no están dadas de alta en el diseño del formulario
+        End Try
+    End Sub
+
+
     ''' <summary>
     ''' Llena, traduce y ordena alfabéticamente el ListBox1 manteniendo las cabeceras estéticas por grupos (Gasto/Ingreso)
     ''' </summary>
@@ -1799,96 +1824,9 @@ Module Funciones
         Return ""
     End Function
 
-    Public Sub LlenarTempApuConceptos(Dgv As String)
-        Dim filas As DataGridViewRowCollection = Nothing
-        If Dgv = "CONCEPTOS_APUNTES_PERIODICOS" Then
-            filas = frmApuntesPeriodicos.DgvApuper.Rows
-        ElseIf Dgv = "CONCEPTOS_APUNTES_CONTABLES" Then
-            filas = frmApuntesContables.DgvApuntes.Rows
-        End If
-        If filas IsNot Nothing Then
-            For Each fila As DataGridViewRow In filas
-                vImporteConcepto = ConvertirDecimalSeguro(fila.Cells(3).Value)
-                If vNombreConcepto <> fila.Cells(1).Value.ToString Then
-                    vNombreConcepto = fila.Cells(1).Value.ToString
-                    vImporteConcepto = 0
-                    vImporteConcepto = ConvertirDecimalSeguro(fila.Cells(3).Value)
-                    ' 1. Diseñamos la estructura parametrizada limpia para la tabla temporal
-                    vAñadir = "INSERT INTO tempapu (ConceptoAPU, SumaImporteAPU) VALUES (?, ?)"
-                    cmdMdb1cr.CommandText = vAñadir
-
-                    ' 2. Inyectamos los parámetros en el orden exacto de los comodines '?'
-                    cmdMdb1cr.Parameters.Clear()
-
-                    ' El concepto se limpia de apóstrofes automáticamente de forma nativa
-                    cmdMdb1cr.Parameters.AddWithValue("@ConceptoAPU", vNombreConcepto)
-
-                    ' Importe blindado en formato Moneda nativo de Access usando tu función global
-                    Dim paramImpTemp As OleDb.OleDbParameter = cmdMdb1cr.Parameters.Add("@SumaImporteAPU", OleDb.OleDbType.Currency)
-                    paramImpTemp.Value = Math.Round(ConvertirDecimalSeguro(vImporteConcepto), 2)
-                    cmdMdb1cr.CommandText = vAñadir
-                    Try
-                        cmdMdb1cr.ExecuteNonQuery()
-                        'MsgBox("Registro1, Grabado Correctamente")
-                    Catch ex As Exception
-                        MsgBox(resManager.GetString("ErrorGrabarTemporal"))
-                        MsgBox(ex.ToString)
-                    End Try
-                Else
-                    cmdMdb1cr.CommandType = CommandType.Text
-                    cmdMdb1cr.CommandText = "Select * FROM tempapu WHERE tempapu.ConceptoAPU = '" & vNombreConcepto & "' "
-                    Try
-                        drMdb1 = cmdMdb1cr.ExecuteReader()
-                        If drMdb1.HasRows Then
-                            While drMdb1.Read()
-                                vExistenteImporteConcepto = drMdb1.GetValue(1)
-                            End While
-                        Else
-                            'MsgBox("No existen registros en " + cmdMdb1cr.CommandText)
-                        End If
-                        drMdb1.Close()
-                    Catch ex As Exception
-                        MsgBox(resManager.GetString("ErrorGrabarTemporal"))
-                        MsgBox(ex.ToString)
-                    End Try
-                    ' 1. Convertimos los dos importes a Decimal de forma segura (multiidioma)
-                    Dim importeConcepto As Decimal = 0.0D
-                    Dim existenteImporte As Decimal = 0.0D
-
-                    ' Convertimos el primer importe (vImporteConcepto) de forma segura
-                    importeConcepto = ConvertirDecimalSeguro(vImporteConcepto)
-
-                    ' Convertimos el segundo importe (vExistenteImporteConcepto) de forma segura
-                    existenteImporte = ConvertirDecimalSeguro(vExistenteImporteConcepto)
-
-                    ' 2. Realizamos la suma matemática exacta
-                    Dim sumaFinal As Decimal = Math.Round(importeConcepto + existenteImporte, 2)
-                    vNewImporteConcepto = sumaFinal
-                    ' 3. Preparamos la consulta SQL para Access
-                    Dim vAñadir2 As String = "UPDATE tempapu SET SumaImporteAPU = ? WHERE ConceptoAPU = ?"
-                    cmdMdb1cr.CommandText = vAñadir2
-                    cmdMdb1cr.Parameters.Clear()
-                    ' 4. CORRECCIÓN: Definimos los tipos de parámetros exactos para evitar conflictos de precisión con Access
-                    ' Primero el Importe (SumaImporteAPU) indicando que es un Double/Decimal de base de datos
-                    Dim pSuma As New OleDbParameter("@SumaImporte", OleDbType.Double)
-                    pSuma.Value = Convert.ToDouble(sumaFinal)
-                    cmdMdb1cr.Parameters.Add(pSuma)
-                    ' Segundo el Concepto (ConceptoAPU)
-                    Dim pConcepto As New OleDbParameter("@Concepto", OleDbType.VarChar)
-                    pConcepto.Value = vNombreConcepto.ToString()
-                    cmdMdb1cr.Parameters.Add(pConcepto)
-                    ' 5. CORRECCIÓN CRÍTICA: Los UPDATE se ejecutan con ExecuteNonQuery, NO con ExecuteReader
-                    Try
-                        cmdMdb1cr.ExecuteNonQuery()
-                        'MsgBox("Registro2, Grabado Correctamente")
-                    Catch ex As Exception
-                        MsgBox(resManager.GetString("ErrorGrabarTemporal") & vbCrLf & ex.Message)
-                    End Try
-                End If
-            Next
-        End If
-    End Sub
-
+    ' =========================================================================
+    ' 🌟 1. GRÁFICO DE CUENTAS (INGRESOS Y GASTOS POR CUENTA)
+    ' =========================================================================
     Public Sub LlenarTempApuCuentas(Dgv As String)
         Dim filas As DataGridViewRowCollection = Nothing
         If Dgv = "CUENTAS_APUNTES_PERIODICOS" Then
@@ -1897,502 +1835,200 @@ Module Funciones
             filas = frmApuntesContables.DgvApuntes.Rows
         End If
 
-        If filas IsNot Nothing Then
-            For Each fila As DataGridViewRow In filas
-                If fila.Cells(3).Value <> 0 Then
-                    vImporteConcepto = fila.Cells(3).Value
-                    If vNombreConcepto <> fila.Cells(6).Value.ToString Then
-                        vNombreConcepto = fila.Cells(6).Value.ToString
-                        vImporteConcepto = ""
-                        vImporteConcepto = fila.Cells(3).Value
-                        ' 1. Diseñamos la estructura parametrizada limpia para la tabla temporal
-                        vAñadir = "INSERT INTO tempapu (ConceptoAPU, SumaImporteAPU) VALUES (?, ?)"
-                        cmdMdb1cr.CommandText = vAñadir
+        If filas Is Nothing Then Exit Sub
 
-                        ' 2. Inyectamos los parámetros en el orden exacto de los comodines '?'
-                        cmdMdb1cr.Parameters.Clear()
+        Dim ingresosPorCuenta As New Dictionary(Of String, Decimal)(StringComparer.OrdinalIgnoreCase)
+        Dim gastosPorCuenta As New Dictionary(Of String, Decimal)(StringComparer.OrdinalIgnoreCase)
 
-                        ' El concepto se limpia de apóstrofes automáticamente de forma nativa
-                        cmdMdb1cr.Parameters.AddWithValue("@ConceptoAPU", vNombreConcepto)
+        For Each fila As DataGridViewRow In filas
+            If fila.IsNewRow OrElse fila.Cells(3).Value Is Nothing OrElse fila.Cells(6).Value Is Nothing Then Continue For
 
-                        ' Importe blindado en formato Moneda nativo de Access usando tu función global
-                        Dim paramImpTemp As OleDb.OleDbParameter = cmdMdb1cr.Parameters.Add("@SumaImporteAPU", OleDb.OleDbType.Currency)
-                        paramImpTemp.Value = Math.Round(ConvertirDecimalSeguro(vImporteConcepto), 2)
-                        cmdMdb1cr.CommandText = vAñadir
-                        Try
-                            cmdMdb1cr.ExecuteNonQuery()
-                        Catch ex As Exception
-                            MsgBox(resManager.GetString("ErrorGrabarTemporal"))
-                            MsgBox(ex.ToString)
-                        End Try
-                        ' 1. Diseñamos la estructura parametrizada limpia para la fila espejo
-                        vAñadir = "INSERT INTO tempapu (ConceptoAPU, SumaImporteAPU) VALUES (?, 0)"
-                        cmdMdb1cr.CommandText = vAñadir
+            Dim importe As Decimal = ConvertirDecimalSeguro(fila.Cells(3).Value)
+            If importe = 0D Then Continue For
 
-                        ' 2. Inyectamos los parámetros en el orden exacto (solo el concepto, el 0 va fijo en el SQL)
-                        cmdMdb1cr.Parameters.Clear()
-                        cmdMdb1cr.Parameters.AddWithValue("@ConceptoAPU", vNombreConcepto)
-                        cmdMdb1cr.CommandText = vAñadir
-                        Try
-                            cmdMdb1cr.ExecuteNonQuery()
-                        Catch ex As Exception
-                            MsgBox(resManager.GetString("ErrorGrabarTemporal"))
-                            MsgBox(ex.ToString)
-                        End Try
-                    Else ' Si el Concepto existe y hay importe diferente a cero, si es positivo o negativo se suma
-                        cmdMdb1cr.CommandType = CommandType.Text
+            Dim cuenta As String = fila.Cells(6).Value.ToString().Trim()
+            If Not ingresosPorCuenta.ContainsKey(cuenta) Then
+                ingresosPorCuenta(cuenta) = 0D
+                gastosPorCuenta(cuenta) = 0D
+            End If
 
-                        ' 1. Convertimos el importe a Decimal de forma segura (multiidioma)
-                        Dim importeDecimal As Decimal = 0.0D
+            If importe > 0D Then
+                ingresosPorCuenta(cuenta) += importe
+            Else
+                gastosPorCuenta(cuenta) += importe
+            End If
+        Next
 
-                        importeDecimal = ConvertirDecimalSeguro(vImporteConcepto)
-
-                        ' 2. Limpiamos los parámetros previos del comando
-                        cmdMdb1cr.Parameters.Clear()
-
-                        ' 3. Evaluamos de forma exacta usando el número decimal puro
-                        If importeDecimal > 0 Then
-                            ' Consulta usando parámetros (?) para evitar fallos por comillas o caracteres raros
-                            cmdMdb1cr.CommandText = "SELECT * FROM tempapu WHERE tempapu.ConceptoAPU = ? And tempapu.SumaImporteAPU > 0"
-
-                            ' Añadimos el parámetro que sustituye al primer "?"
-                            cmdMdb1cr.Parameters.AddWithValue("@Concepto", vNombreConcepto.ToString())
-
-                        ElseIf importeDecimal < 0 Then
-                            cmdMdb1cr.CommandText = "SELECT * FROM tempapu WHERE tempapu.ConceptoAPU = ? And tempapu.SumaImporteAPU < 0"
-
-                            ' Añadimos el parámetro que sustituye al primer "?"
-                            cmdMdb1cr.Parameters.AddWithValue("@Concepto", vNombreConcepto.ToString())
-                        End If
-
-                        Try
-                            drMdb1 = cmdMdb1cr.ExecuteReader()
-                            If drMdb1.HasRows Then 'Significa que existe con las condiciones
-                                While drMdb1.Read()
-                                    vExistenteImporteConcepto = drMdb1.GetValue(1)
-                                End While
-                                drMdb1.Close()
-                                ' 1. Convertimos ambos importes a variables decimales exactas
-                                Dim importe1 As Decimal = 0.0D
-                                Dim importe2 As Decimal = 0.0D
-
-                                ' Conversión segura del primer importe
-                                importe1 = ConvertirDecimalSeguro(vImporteConcepto)
-
-                                ' Conversión segura del segundo importe
-                                importe2 = ConvertirDecimalSeguro(vExistenteImporteConcepto)
-
-                                ' 2. Sumamos los números reales de forma exacta
-                                vNewImporteConcepto = importe1 + importe2
-
-                                If importe1 > 0 Then
-                                    ' 1. Estructura parametrizada para Ingresos (> 0)
-                                    vAñadir2 = "UPDATE tempapu SET SumaImporteAPU = ? WHERE tempapu.ConceptoAPU = ? And tempapu.SumaImporteAPU > 0"
-                                    cmdMdb1cr.CommandText = vAñadir2
-
-                                    ' 2. Inyectamos los parámetros en el orden exacto de los '?'
-                                    cmdMdb1cr.Parameters.Clear()
-                                    Dim paramSuma1 As OleDb.OleDbParameter = cmdMdb1cr.Parameters.Add("@SumaImporteAPU", OleDb.OleDbType.Currency)
-                                    paramSuma1.Value = Math.Round(ConvertirDecimalSeguro(vNewImporteConcepto), 2)
-                                    cmdMdb1cr.Parameters.AddWithValue("@ConceptoAPU", vNombreConcepto)
-
-                                ElseIf importe1 < 0 Then
-                                    ' 3. Estructura parametrizada para Gastos (< 0)
-                                    vAñadir2 = "UPDATE tempapu SET SumaImporteAPU = ? WHERE tempapu.ConceptoAPU = ? And tempapu.SumaImporteAPU < 0"
-                                    cmdMdb1cr.CommandText = vAñadir2
-
-                                    ' 4. Inyectamos los parámetros en el orden exacto de los '?'
-                                    cmdMdb1cr.Parameters.Clear()
-                                    Dim paramSuma2 As OleDb.OleDbParameter = cmdMdb1cr.Parameters.Add("@SumaImporteAPU", OleDb.OleDbType.Currency)
-                                    paramSuma2.Value = Math.Round(ConvertirDecimalSeguro(vNewImporteConcepto), 2)
-                                    cmdMdb1cr.Parameters.AddWithValue("@ConceptoAPU", vNombreConcepto)
-                                End If
-                                cmdMdb1cr.CommandText = vAñadir2
-                                Try
-                                    cmdMdb1cr.ExecuteNonQuery()
-                                Catch ex As Exception
-                                    MsgBox(resManager.GetString("ErrorGrabarTemporal"))
-                                    MsgBox(ex.ToString)
-                                End Try
-                            Else   'NO existe, lo añadimos al cero
-                                'MsgBox("No existen registros en " & cmdMdb1cr.CommandText)
-                                cmdMdb1cr.CommandText = "SELECT * FROM tempapu WHERE tempapu.ConceptoAPU = '" & vNombreConcepto & "' "
-                                cmdMdb1cr.CommandText += "And tempapu.SumaImporteAPU = 0 "
-                                drMdb1.Close() ' Nos aseguramos de cerrar el DataReader antes de abrir uno nuevo
-                                drMdb1 = cmdMdb1cr.ExecuteReader()
-                                If drMdb1.HasRows Then 'Significa que existe con las condiciones
-                                    While drMdb1.Read()
-                                        vExistenteImporteConcepto = drMdb1.GetValue(1)
-                                    End While
-                                    drMdb1.Close()
-
-                                    ' 1. Convertimos ambos importes a variables decimales exactas usando tu función
-                                    Dim importe1 As Decimal = ConvertirDecimalSeguro(vImporteConcepto)
-                                    Dim importe2 As Decimal = ConvertirDecimalSeguro(vExistenteImporteConcepto)
-
-                                    ' 2. Sumamos los números reales de forma matemática y exacta
-                                    Dim vNewImporteConceptoDecimal As Decimal = importe1 + importe2
-
-                                    ' 3. Consulta parametrizada blindada contra idiomas y comillas
-                                    vAñadir2 = "UPDATE tempapu SET SumaImporteAPU = ? " &
-                                               "WHERE tempapu.ConceptoAPU = ? AND tempapu.SumaImporteAPU = 0"
-
-                                    cmdMdb1cr.CommandText = vAñadir2
-
-                                    ' Limpiamos y asignamos parámetros en el orden EXACTO del SQL
-                                    cmdMdb1cr.Parameters.Clear()
-                                    cmdMdb1cr.Parameters.AddWithValue("@SumaImporteAPU", vNewImporteConceptoDecimal) ' Envía el Decimal puro
-                                    cmdMdb1cr.Parameters.AddWithValue("@ConceptoAPU", vNombreConcepto)              ' Soporta comillas/acentos
-
-                                    Try
-                                        cmdMdb1cr.ExecuteNonQuery()
-                                    Catch ex As Exception
-                                        MessageBox.Show(resManager.GetString("ErrorGrabarTemporal"), "Error", MessageBoxButtons.OK, MessageBoxIcon.Error)
-                                        MessageBox.Show(ex.Message, "Detalle Técnico", MessageBoxButtons.OK, MessageBoxIcon.Warning)
-                                    End Try
-                                End If
-                                drMdb1.Close()
-                            End If
-                        Catch ex As Exception
-                            MsgBox(resManager.GetString("ErrorGrabarTemporal"))
-                            MsgBox(ex.ToString)
-                        End Try
-                    End If
-                End If
-            Next
-        End If
+        For Each cuenta As String In ingresosPorCuenta.Keys
+            InsertarFilaTempApu(cuenta, Math.Round(ingresosPorCuenta(cuenta), 2))
+            InsertarFilaTempApu(cuenta, Math.Round(gastosPorCuenta(cuenta), 2))
+        Next
     End Sub
 
-    Public Sub LlenarTempApuFechas(Dgv As String)
+    ' =========================================================================
+    ' 🌟 2. GRÁFICO DE CONCEPTOS (TOTAL POR CONCEPTO)
+    ' =========================================================================
+    Public Sub LlenarTempApuConceptos(Dgv As String)
         Dim filas As DataGridViewRowCollection = Nothing
-        Dim vFechaConcepto As DateTime = DateTime.MinValue ' Inicialización segura
-
-        If Dgv = "FECHAS_APUNTES_PERIODICOS" Then
+        If Dgv = "CONCEPTOS_APUNTES_PERIODICOS" Then
             filas = frmApuntesPeriodicos.DgvApuper.Rows
-        ElseIf Dgv = "FECHAS_APUNTES_CONTABLES" Then
+        ElseIf Dgv = "CONCEPTOS_APUNTES_CONTABLES" Then
             filas = frmApuntesContables.DgvApuntes.Rows
         End If
 
-        If filas IsNot Nothing Then
-            For Each fila As DataGridViewRow In filas
-                ' Omitir la fila nueva en blanco automática del DataGridView para evitar nulos
-                If fila.IsNewRow Then Continue For
+        If filas Is Nothing Then Exit Sub
 
-                ' Validación de que la celda del importe no esté vacía
-                If fila.Cells(3).Value IsNot Nothing AndAlso IsNumeric(fila.Cells(3).Value) AndAlso ConvertirDecimalSeguro(fila.Cells(3).Value) <> 0 Then
+        Dim totalesPorConcepto As New Dictionary(Of String, Decimal)(StringComparer.OrdinalIgnoreCase)
 
-                    ' Conversión segura del importe de la celda
-                    Dim importeFila As Decimal = ConvertirDecimalSeguro(fila.Cells(3).Value)
-                    vImporteConcepto = importeFila
+        For Each fila As DataGridViewRow In filas
+            If fila.IsNewRow OrElse fila.Cells(1).Value Is Nothing OrElse fila.Cells(3).Value Is Nothing Then Continue For
 
-                    ' Conversión segura de la fecha de la celda
-                    Dim fechaFila As DateTime = Convert.ToDateTime(fila.Cells(0).Value)
+            Dim importe As Decimal = ConvertirDecimalSeguro(fila.Cells(3).Value)
+            If importe = 0D Then Continue For
 
-                    ' Formateamos la fecha al estándar universal que Access entiende siempre (#aaaa-mm-dd#)
-                    'Dim fechaFormatoAccess As String = "#" & fechaFila.ToString("yyyy-MM-dd") & "#"
+            Dim concepto As String = fila.Cells(1).Value.ToString().Trim()
+            If Not totalesPorConcepto.ContainsKey(concepto) Then
+                totalesPorConcepto(concepto) = 0D
+            End If
 
-                    If vFechaConcepto <> fechaFila Then
-                        vFechaConcepto = fechaFila
-                        vImporteConcepto = importeFila
+            totalesPorConcepto(concepto) += importe
+        Next
 
-                        ' Primer INSERT
-                        ' 1. Diseñamos la estructura parametrizada limpia para la tabla de impresión
-                        vAñadir = "INSERT INTO tmpprint (FechaTMP, ConceptoTMP, DescripcionTMP, CuentaTMP, NotasTMP, ImporteTMP, SaldoTMP) " &
-                              "VALUES (?, '', '', '', '', ?, 0)"
-                        cmdMdb1cr.CommandText = vAñadir
-
-                        ' 2. Inyectamos los parámetros en el orden exacto de los comodines '?'
-                        cmdMdb1cr.Parameters.Clear()
-
-                        ' Fecha pura en binario (Inmune a cualquier idioma de Windows)
-                        ' NOTA: Pásale aquí tu variable de tipo Date real (ej: miView(x)("Fecha") o vDate) en vez de fechaFormatoAccess
-                        cmdMdb1cr.Parameters.AddWithValue("@FechaTMP", fechaFila)
-
-                        ' Importe blindado en formato Moneda nativo de Access usando tu función global
-                        Dim paramImpPrint As OleDb.OleDbParameter = cmdMdb1cr.Parameters.Add("@ImporteTMP", OleDb.OleDbType.Currency)
-                        paramImpPrint.Value = Math.Round(ConvertirDecimalSeguro(vImporteConcepto), 2)
-                        cmdMdb1cr.CommandText = vAñadir
-                        Try
-                            cmdMdb1cr.ExecuteNonQuery()
-                        Catch ex As Exception
-                            MsgBox(resManager.GetString("ErrorGrabarTemporal") & vbCrLf & ex.Message)
-                        End Try
-
-                        ' Segundo INSERT
-                        ' 1. Diseñamos la estructura parametrizada limpia para la inicialización
-                        vAñadir = "INSERT INTO tmpprint (FechaTMP, ConceptoTMP, DescripcionTMP, CuentaTMP, NotasTMP, ImporteTMP, SaldoTMP) " &
-                              "VALUES (?, '', '', '', '', 0, 0)"
-                        cmdMdb1cr.CommandText = vAñadir
-
-                        ' 2. Inyectamos únicamente el parámetro de la fecha (los ceros van fijos en el SQL)
-                        cmdMdb1cr.Parameters.Clear()
-
-                        ' Pasamos el objeto Date puro (asegúrate de que fechaFila sea tu variable Date de esa fila)
-                        cmdMdb1cr.Parameters.AddWithValue("@FechaTMP", fechaFila)
-                        cmdMdb1cr.CommandText = vAñadir
-                        Try
-                            cmdMdb1cr.ExecuteNonQuery()
-                        Catch ex As Exception
-                            MsgBox(resManager.GetString("ErrorGrabarTemporal") & vbCrLf & ex.Message)
-                        End Try
-
-                    Else ' Si la fecha ya existe, sumamos o acumulamos el importe
-                        cmdMdb1cr.CommandType = CommandType.Text
-
-                        ' Construimos el SELECT filtrando por signo
-                        cmdMdb1cr.CommandText = "SELECT ImporteTMP FROM tmpprint WHERE FechaTMP = ?"
-                        If vImporteConcepto > 0 Then
-                            cmdMdb1cr.CommandText += " AND ImporteTMP > 0"
-                        Else
-                            cmdMdb1cr.CommandText += " AND ImporteTMP < 0"
-                        End If
-
-                        Try
-                            Dim existeRegistro As Boolean = False
-                            Dim importeExistente As Decimal = 0
-
-                            ' Usamos el Reader para capturar el valor
-                            drMdb1 = cmdMdb1cr.ExecuteReader()
-                            If drMdb1.HasRows Then
-                                existeRegistro = True
-                                If drMdb1.Read() Then
-                                    ' Conversión segura a Decimal del valor existente
-                                    Decimal.TryParse(drMdb1.GetValue(0).ToString(), importeExistente)
-                                End If
-                            End If
-                            drMdb1.Close() ' Es vital cerrarlo inmediatamente aquí
-
-                            If existeRegistro Then
-                                ' Calculamos el nuevo importe sumando ambos valores numéricos
-                                Dim vNewImporteConcepto As Decimal = vImporteConcepto + importeExistente
-
-                                ' Preparamos el UPDATE
-                                ' 1. Construimos la consulta base usando comodines '?'
-                                vAñadir2 = "UPDATE tmpprint SET ImporteTMP = ? WHERE FechaTMP = ?"
-
-                                ' 2. Añadimos la condición dinámica al texto SQL sin mezclar variables
-                                If vImporteConcepto > 0 Then
-                                    vAñadir2 += " AND ImporteTMP > 0"
-                                Else
-                                    vAñadir2 += " AND ImporteTMP < 0"
-                                End If
-                                cmdMdb1cr.CommandText = vAñadir2
-
-                                ' 3. Inyectamos los parámetros en el orden SECUENCIAL EXACTO de los '?'
-                                cmdMdb1cr.Parameters.Clear()
-
-                                ' Primer '?': El importe de la actualización (SET) blindado como Currency
-                                Dim paramImpPrint As OleDb.OleDbParameter = cmdMdb1cr.Parameters.Add("@ImporteTMP", OleDb.OleDbType.Currency)
-                                paramImpPrint.Value = Math.Round(ConvertirDecimalSeguro(vNewImporteConcepto), 2)
-
-                                ' Segundo '?': La fecha del filtro (WHERE). 
-                                ' NOTA: Pásale aquí tu variable de tipo Date real (ej: fechaFila o DateTimePicker) en lugar de fechaFormatoAccess
-                                cmdMdb1cr.Parameters.AddWithValue("@FechaTMP", fechaFila)
-                                cmdMdb1cr.CommandText = vAñadir2
-                                Try
-                                    cmdMdb1cr.ExecuteNonQuery()
-                                Catch ex As Exception
-                                    MsgBox(resManager.GetString("ErrorGrabarTemporal") & vbCrLf & ex.Message)
-                                End Try
-                            Else ' NO existe registro con ese signo, buscamos el que tiene importe = 0
-                                cmdMdb1cr.CommandText = "SELECT ImporteTMP FROM tmpprint WHERE FechaTMP = ? AND ImporteTMP = 0"
-
-                                ' 2. ¡OBLIGATORIO!: Limpiamos parámetros previos e inyectamos el nuevo
-                                cmdMdb1cr.Parameters.Clear()
-                                cmdMdb1cr.Parameters.AddWithValue("@FechaTMP", fechaFila) ' Usamos la fecha de la fila actual
-
-                                Dim existeCero As Boolean = False
-                                Dim importeCeroExistente As Decimal = 0
-
-                                drMdb1 = cmdMdb1cr.ExecuteReader()
-                                If drMdb1.HasRows Then
-                                    existeCero = True
-                                    If drMdb1.Read() Then
-                                        Decimal.TryParse(drMdb1.GetValue(0).ToString(), importeCeroExistente)
-                                    End If
-                                End If
-                                drMdb1.Close()
-
-                                If existeCero Then
-                                    Dim vNewImporteConcepto As Decimal = vImporteConcepto + importeCeroExistente
-
-                                    ' 1. Diseñamos la estructura parametrizada limpia para la actualización
-                                    vAñadir2 = "UPDATE tmpprint SET ImporteTMP = ? WHERE FechaTMP = ? AND ImporteTMP = 0"
-                                    cmdMdb1cr.CommandText = vAñadir2
-
-                                    ' 2. Inyectamos los parámetros en el orden SECUENCIAL EXACTO de los comodines '?'
-                                    cmdMdb1cr.Parameters.Clear()
-
-                                    ' Primer '?': El importe de la actualización (SET) blindado como Currency
-                                    Dim paramImpPrint As OleDb.OleDbParameter = cmdMdb1cr.Parameters.Add("@ImporteTMP", OleDb.OleDbType.Currency)
-                                    paramImpPrint.Value = Math.Round(ConvertirDecimalSeguro(vNewImporteConcepto), 2)
-
-                                    ' Segundo '?': La fecha del filtro (WHERE) como objeto Date puro
-                                    ' (Recuerda apuntar a tu variable Date real de ese bucle, por ejemplo, fechaFila)
-                                    cmdMdb1cr.Parameters.AddWithValue("@FechaTMP", fechaFila)
-                                    cmdMdb1cr.CommandText = vAñadir2
-                                    Try
-                                        cmdMdb1cr.ExecuteNonQuery()
-                                    Catch ex As Exception
-                                        MsgBox(resManager.GetString("ErrorGrabarTemporal") & vbCrLf & ex.Message)
-                                    End Try
-                                End If
-                            End If
-                        Catch ex As Exception
-                            If drMdb1 IsNot Nothing AndAlso Not drMdb1.IsClosed Then drMdb1.Close()
-                            MsgBox(resManager.GetString("ErrorGrabarTemporal") & vbCrLf & ex.Message)
-                        End Try
-                    End If
-                End If
-            Next
-        End If
+        For Each kvp As KeyValuePair(Of String, Decimal) In totalesPorConcepto
+            Dim totalRedondeado As Decimal = Math.Round(kvp.Value, 2)
+            If totalRedondeado <> 0D Then
+                InsertarFilaTempApu(kvp.Key, totalRedondeado)
+            End If
+        Next
     End Sub
 
+    ' =========================================================================
+    ' 🌟 3. GRÁFICO DE MESES (INGRESOS Y GASTOS POR AÑO-MES)
+    ' =========================================================================
     Public Sub LlenarTempApuMeses(Dgv As String)
         Dim filas As DataGridViewRowCollection = Nothing
-
         If Dgv = "MESES_APUNTES_PERIODICOS" Then
             filas = frmApuntesPeriodicos.DgvApuper.Rows
         ElseIf Dgv = "MESES_APUNTES_CONTABLES" Then
             filas = frmApuntesContables.DgvApuntes.Rows
         End If
 
-        If filas IsNot Nothing Then
-            For Each fila As DataGridViewRow In filas
-                ' Evitamos procesar la fila nueva vacía automática de .NET
-                If fila.IsNewRow Then Continue For
+        If filas Is Nothing Then Exit Sub
 
-                ' Forzamos la lectura limpia del importe de la celda actual usando tu función del módulo
-                Dim importeCeldaSeguro As Decimal = ConvertirDecimalSeguro(fila.Cells(3).Value)
+        Dim ingresosPorMes As New Dictionary(Of String, Decimal)(StringComparer.OrdinalIgnoreCase)
+        Dim gastosPorMes As New Dictionary(Of String, Decimal)(StringComparer.OrdinalIgnoreCase)
 
-                ' Si el importe es 0, no hay nada que acumular en este mes
-                If importeCeldaSeguro <> 0 Then
-                    vImporteConcepto = importeCeldaSeguro
+        For Each fila As DataGridViewRow In filas
+            If fila.IsNewRow OrElse fila.Cells(0).Value Is Nothing OrElse fila.Cells(3).Value Is Nothing Then Continue For
 
-                    ' Extraemos de forma genérica el Año-Mes de la celda de fecha
-                    Dim fechaReal As DateTime = Convert.ToDateTime(fila.Cells(0).Value)
-                    Dim claveMesAño As String = fechaReal.ToString("yy") & "-" & fechaReal.Month.ToString("D2")
+            Dim importe As Decimal = ConvertirDecimalSeguro(fila.Cells(3).Value)
+            If importe = 0D Then Continue For
 
-                    If vNombreConcepto <> claveMesAño Then
-                        vNombreConcepto = claveMesAño
+            Dim fechaReal As DateTime
+            If Not DateTime.TryParse(fila.Cells(0).Value.ToString(), fechaReal) Then Continue For
 
-                        ' Inserción 1: Del importe real (Parametrizada y segura)
-                        vAñadir = "INSERT INTO tempapu(ConceptoAPU, SumaImporteAPU) VALUES (?, ?)"
-                        cmdMdb1cr.CommandText = vAñadir
-                        cmdMdb1cr.Parameters.Clear()
-                        cmdMdb1cr.Parameters.AddWithValue("@ConceptoAPU", vNombreConcepto)
-                        Dim paramInsert As OleDb.OleDbParameter = cmdMdb1cr.Parameters.Add("@SumaImporteAPU", OleDb.OleDbType.Currency)
-                        paramInsert.Value = Math.Round(ConvertirDecimalSeguro(vImporteConcepto), 2)
-                        Try
-                            cmdMdb1cr.ExecuteNonQuery()
-                        Catch ex As Exception
-                            MessageBox.Show(ex.Message, resManager.GetString("ErrorInsertReal"), MessageBoxButtons.OK, MessageBoxIcon.Error)
-                        End Try
+            Dim claveMesAño As String = fechaReal.ToString("yy") & "-" & fechaReal.Month.ToString("D2")
 
-                        ' Inserción 2: De la fila espejo a cero (Parametrizada y segura)
-                        vAñadir = "INSERT INTO tempapu(ConceptoAPU, SumaImporteAPU) VALUES (?, 0)"
-                        cmdMdb1cr.CommandText = vAñadir
-                        cmdMdb1cr.Parameters.Clear()
-                        cmdMdb1cr.Parameters.AddWithValue("@ConceptoAPU", vNombreConcepto)
-                        Try
-                            cmdMdb1cr.ExecuteNonQuery()
-                        Catch ex As Exception
-                            MessageBox.Show(ex.Message, resManager.GetString("ErrorInsertarCero"), MessageBoxButtons.OK, MessageBoxIcon.Error)
-                        End Try
-                    Else
-                        ' Si ya existe el registro del mes actual en tempapu, actualizamos acumulando el importe
-                        cmdMdb1cr.CommandType = CommandType.Text
+            If Not ingresosPorMes.ContainsKey(claveMesAño) Then
+                ingresosPorMes(claveMesAño) = 0D
+                gastosPorMes(claveMesAño) = 0D
+            End If
 
-                        ' Evaluamos la cantidad real con céntimos incluidos y preparamos la query exacta
-                        If importeCeldaSeguro > 0 Then
-                            cmdMdb1cr.CommandText = "SELECT * FROM tempapu WHERE tempapu.ConceptoAPU = ? And tempapu.SumaImporteAPU > 0"
-                        Else
-                            cmdMdb1cr.CommandText = "SELECT * FROM tempapu WHERE tempapu.ConceptoAPU = ? And tempapu.SumaImporteAPU < 0"
-                        End If
+            If importe > 0D Then
+                ingresosPorMes(claveMesAño) += importe
+            Else
+                gastosPorMes(claveMesAño) += importe
+            End If
+        Next
 
-                        cmdMdb1cr.Parameters.Clear()
-                        cmdMdb1cr.Parameters.AddWithValue("@ConceptoAPU", vNombreConcepto)
-
-                        Try
-                            drMdb1 = cmdMdb1cr.ExecuteReader()
-                            If drMdb1.HasRows Then
-                                While drMdb1.Read()
-                                    vExistenteImporteConcepto = drMdb1.GetValue(1)
-                                End While
-                                drMdb1.Close() ' Cerramos inmediatamente el reader
-
-                                ' 1. Conversión y suma matemática exacta con tipos Decimal
-                                Dim imp1 As Decimal = ConvertirDecimalSeguro(vImporteConcepto)
-                                Dim imp2 As Decimal = ConvertirDecimalSeguro(vExistenteImporteConcepto)
-                                ' Sumamos y redondeamos estrictamente a 2 decimales para que quepa en el campo de Access
-                                Dim vNewImporteConceptoDecimal As Decimal = Math.Round(imp1 + imp2, 2)
-
-                                ' 2. Construimos la query parametrizada limpia sin mezclas estáticas
-                                vAñadir2 = "UPDATE tempapu SET SumaImporteAPU = ? WHERE tempapu.ConceptoAPU = ? "
-                                vAñadir2 += If(imp1 > 0, "And tempapu.SumaImporteAPU > 0", "And tempapu.SumaImporteAPU < 0")
-
-                                cmdMdb1cr.CommandText = vAñadir2
-
-                                ' ¡LIMPIEZA RADICAL! Vaciamos por completo el comando antes de asignar los nuevos parámetros
-                                cmdMdb1cr.Parameters.Clear()
-                                ' Obligamos al parámetro a comportarse como Moneda pura para que Access no se sature con la precisión
-                                Dim paramSuma1 As OleDb.OleDbParameter = cmdMdb1cr.Parameters.Add("@SumaImporteAPU", OleDb.OleDbType.Currency)
-                                paramSuma1.Value = Math.Round(vNewImporteConceptoDecimal, 2)
-                                cmdMdb1cr.Parameters.AddWithValue("@ConceptoAPU", vNombreConcepto)
-
-                                Try
-                                    cmdMdb1cr.ExecuteNonQuery()
-                                Catch ex As Exception
-                                    MessageBox.Show(ex.Message, resManager.GetString("ErrorUpdate1"), MessageBoxButtons.OK, MessageBoxIcon.Error)
-                                End Try
-                            Else
-                                drMdb1.Close()
-
-                                ' Si no existe, acumulamos sobre el registro que se creó a cero (Consulta parametrizada)
-                                cmdMdb1cr.CommandText = "SELECT * FROM tempapu WHERE tempapu.ConceptoAPU = ? And tempapu.SumaImporteAPU = 0"
-                                cmdMdb1cr.Parameters.Clear()
-                                cmdMdb1cr.Parameters.AddWithValue("@ConceptoAPU", vNombreConcepto)
-
-                                drMdb1 = cmdMdb1cr.ExecuteReader()
-                                If drMdb1.HasRows Then
-                                    While drMdb1.Read()
-                                        vExistenteImporteConcepto = drMdb1.GetValue(1)
-                                    End While
-                                    drMdb1.Close()
-
-                                    ' Conversión y suma exacta para el segundo caso
-                                    Dim impActual As Decimal = ConvertirDecimalSeguro(vImporteConcepto)
-                                    Dim impExistente As Decimal = ConvertirDecimalSeguro(vExistenteImporteConcepto)
-                                    ' Hacemos lo mismo en el segundo acumulador por seguridad
-                                    Dim vNewImporteConceptoDecimal2 As Decimal = Math.Round(impActual + impExistente, 2)
-
-                                    vAñadir2 = "UPDATE tempapu SET SumaImporteAPU = ? WHERE tempapu.ConceptoAPU = ? And tempapu.SumaImporteAPU = 0"
-                                    cmdMdb1cr.CommandText = vAñadir2
-
-                                    cmdMdb1cr.Parameters.Clear()
-                                    ' Aplicamos el mismo blindaje en el segundo acumulador
-                                    Dim paramSuma2 As OleDb.OleDbParameter = cmdMdb1cr.Parameters.Add("@SumaImporteAPU", OleDb.OleDbType.Currency)
-                                    paramSuma2.Value = Math.Round(vNewImporteConceptoDecimal2, 2)
-                                    cmdMdb1cr.Parameters.AddWithValue("@ConceptoAPU", vNombreConcepto)
-
-                                    Try
-                                        cmdMdb1cr.ExecuteNonQuery()
-                                    Catch ex As Exception
-                                        MessageBox.Show(ex.Message, resManager.GetString("ErrorUpdate2"), MessageBoxButtons.OK, MessageBoxIcon.Error)
-                                    End Try
-                                Else
-                                    drMdb1.Close()
-                                End If
-                            End If
-                        Catch ex As Exception
-                            If drMdb1 IsNot Nothing AndAlso Not drMdb1.IsClosed Then drMdb1.Close()
-                            MessageBox.Show(ex.Message, resManager.GetString("ErrorGeneral"), MessageBoxButtons.OK, MessageBoxIcon.Warning)
-                        End Try
-                    End If
-                End If
-            Next
-        End If
+        For Each claveMesAño As String In ingresosPorMes.Keys
+            InsertarFilaTempApu(claveMesAño, Math.Round(ingresosPorMes(claveMesAño), 2))
+            InsertarFilaTempApu(claveMesAño, Math.Round(gastosPorMes(claveMesAño), 2))
+        Next
     End Sub
+
+    ' =========================================================================
+    ' 🌟 4. GRÁFICO DE FECHAS (INGRESOS Y GASTOS POR DÍA EN TMPPRINT)
+    ' =========================================================================
+    Public Sub LlenarTempApuFechas(Dgv As String)
+        Dim filas As DataGridViewRowCollection = Nothing
+        If Dgv = "FECHAS_APUNTES_PERIODICOS" Then
+            filas = frmApuntesPeriodicos.DgvApuper.Rows
+        ElseIf Dgv = "FECHAS_APUNTES_CONTABLES" Then
+            filas = frmApuntesContables.DgvApuntes.Rows
+        End If
+
+        If filas Is Nothing Then Exit Sub
+
+        Dim ingresosPorFecha As New Dictionary(Of Date, Decimal)()
+        Dim gastosPorFecha As New Dictionary(Of Date, Decimal)()
+
+        For Each fila As DataGridViewRow In filas
+            If fila.IsNewRow OrElse fila.Cells(0).Value Is Nothing OrElse fila.Cells(3).Value Is Nothing Then Continue For
+
+            Dim importe As Decimal = ConvertirDecimalSeguro(fila.Cells(3).Value)
+            If importe = 0D Then Continue For
+
+            Dim fechaDia As Date
+            If Not Date.TryParse(fila.Cells(0).Value.ToString(), fechaDia) Then Continue For
+            fechaDia = fechaDia.Date
+
+            If Not ingresosPorFecha.ContainsKey(fechaDia) Then
+                ingresosPorFecha(fechaDia) = 0D
+                gastosPorFecha(fechaDia) = 0D
+            End If
+
+            If importe > 0D Then
+                ingresosPorFecha(fechaDia) += importe
+            Else
+                gastosPorFecha(fechaDia) += importe
+            End If
+        Next
+
+        For Each fechaDia As Date In ingresosPorFecha.Keys
+            InsertarFilaTmpPrintFecha(fechaDia, Math.Round(ingresosPorFecha(fechaDia), 2))
+            InsertarFilaTmpPrintFecha(fechaDia, Math.Round(gastosPorFecha(fechaDia), 2))
+        Next
+    End Sub
+
+    ' =========================================================================
+    ' 🛠️ AUXILIARES DE INSERCIÓN SEGURA EN ACCESS
+    ' =========================================================================
+    Private Sub InsertarFilaTempApu(clave As String, importe As Decimal)
+        cmdMdb1cr.CommandType = CommandType.Text
+        cmdMdb1cr.CommandText = "INSERT INTO tempapu (ConceptoAPU, SumaImporteAPU) VALUES (?, ?)"
+        cmdMdb1cr.Parameters.Clear()
+        cmdMdb1cr.Parameters.AddWithValue("@ConceptoAPU", clave)
+
+        Dim paramImp As OleDb.OleDbParameter = cmdMdb1cr.Parameters.Add("@SumaImporteAPU", OleDb.OleDbType.Currency)
+        paramImp.Value = importe
+
+        Try
+            cmdMdb1cr.ExecuteNonQuery()
+        Catch ex As Exception
+            MessageBox.Show(resManager.GetString("ErrorGrabarTemporal") & vbCrLf & ex.Message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error)
+        End Try
+    End Sub
+
+    Private Sub InsertarFilaTmpPrintFecha(fechaDia As Date, importe As Decimal)
+        cmdMdb1cr.CommandType = CommandType.Text
+        cmdMdb1cr.CommandText = "INSERT INTO tmpprint (FechaTMP, ConceptoTMP, DescripcionTMP, CuentaTMP, NotasTMP, ImporteTMP, SaldoTMP) " &
+                            "VALUES (?, '', '', '', '', ?, 0)"
+        cmdMdb1cr.Parameters.Clear()
+
+        Dim paramFecha As OleDb.OleDbParameter = cmdMdb1cr.Parameters.Add("@FechaTMP", OleDb.OleDbType.Date)
+        paramFecha.Value = fechaDia
+
+        Dim paramImp As OleDb.OleDbParameter = cmdMdb1cr.Parameters.Add("@ImporteTMP", OleDb.OleDbType.Currency)
+        paramImp.Value = importe
+
+        Try
+            cmdMdb1cr.ExecuteNonQuery()
+        Catch ex As Exception
+            MessageBox.Show(resManager.GetString("ErrorGrabarTemporal") & vbCrLf & ex.Message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error)
+        End Try
+    End Sub
+
 
     Public Sub LimpiarTempApu()
         Dim vBorrar As String = "DELETE FROM tempapu"
@@ -4020,5 +3656,33 @@ Module Funciones
             MsgBox(resManager.GetString("ErrorProcesarMatrizBancaria") & ": " & ex.Message, MsgBoxStyle.Critical)
         End Try
     End Sub
+
+    Public Sub VerificarYActualizarEsquemaBD()
+        Try
+            If conexion1.State = ConnectionState.Closed Then conexion1.Open()
+
+            ' 1. Consultamos el esquema de columnas de la tabla "conceptos"
+            Dim restricciones() As Object = {Nothing, Nothing, "conceptos", "NaturalezaCON"}
+            Dim tablaEsquema As DataTable = conexion1.GetOleDbSchemaTable(OleDbSchemaGuid.Columns, restricciones)
+
+            ' 2. Si no devuelve filas, la columna aún no existe en la BD de este usuario
+            If tablaEsquema.Rows.Count = 0 Then
+                Using cmdAlter As New OleDbCommand()
+                    cmdAlter.Connection = conexion1
+
+                    ' Creamos la columna numérica (0 = Ingreso/No aplica, 1 = Imprescindible, 2 = Prescindible, 3 = Deuda/Ahorro)
+                    cmdAlter.CommandText = "ALTER TABLE conceptos ADD COLUMN NaturalezaCON INTEGER"
+                    cmdAlter.ExecuteNonQuery()
+
+                    ' Inicializamos en una sola sentencia: 0 si TipoCON es INGRESO, 1 en el resto (GASTO)
+                    cmdAlter.CommandText = "UPDATE conceptos SET NaturalezaCON = IIf(UCase(Trim(TipoCON)) = 'INGRESO', 0, 1)"
+                    cmdAlter.ExecuteNonQuery()
+                End Using
+            End If
+        Catch ex As Exception
+            MessageBox.Show("Aviso al actualizar estructura de conceptos: " & ex.Message, "ContaHogar 3.0", MessageBoxButtons.OK, MessageBoxIcon.Warning)
+        End Try
+    End Sub
+
 
 End Module

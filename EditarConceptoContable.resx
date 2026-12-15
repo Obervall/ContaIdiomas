@@ -117,13 +117,71 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="Label1.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="Label1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>28, 106</value>
+  </data>
+  <data name="Label1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>178, 27</value>
+  </data>
   <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="Label1.TabIndex" type="System.Int32, mscorlib">
+    <value>120</value>
+  </data>
+  <data name="Label1.Text" xml:space="preserve">
+    <value>Clasificación:</value>
+  </data>
+  <data name="Label1.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>TopRight</value>
+  </data>
+  <data name="&gt;&gt;Label1.Name" xml:space="preserve">
+    <value>Label1</value>
+  </data>
+  <data name="&gt;&gt;Label1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;Label1.Parent" xml:space="preserve">
+    <value>GroupBox1</value>
+  </data>
+  <data name="&gt;&gt;Label1.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="CmbClasificacion.Items" xml:space="preserve">
+    <value>GASTO</value>
+  </data>
+  <data name="CmbClasificacion.Items1" xml:space="preserve">
+    <value>INGRESO</value>
+  </data>
+  <data name="CmbClasificacion.Location" type="System.Drawing.Point, System.Drawing">
+    <value>212, 103</value>
+  </data>
+  <data name="CmbClasificacion.Size" type="System.Drawing.Size, System.Drawing">
+    <value>252, 28</value>
+  </data>
+  <data name="CmbClasificacion.TabIndex" type="System.Int32, mscorlib">
+    <value>119</value>
+  </data>
+  <data name="&gt;&gt;CmbClasificacion.Name" xml:space="preserve">
+    <value>CmbClasificacion</value>
+  </data>
+  <data name="&gt;&gt;CmbClasificacion.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;CmbClasificacion.Parent" xml:space="preserve">
+    <value>GroupBox1</value>
+  </data>
+  <data name="&gt;&gt;CmbClasificacion.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
   <data name="TxtTipoConcepto.Enabled" type="System.Boolean, mscorlib">
     <value>False</value>
   </data>
-  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
   <data name="TxtTipoConcepto.Location" type="System.Drawing.Point, System.Drawing">
-    <value>140, 67</value>
+    <value>212, 67</value>
   </data>
   <data name="TxtTipoConcepto.Size" type="System.Drawing.Size, System.Drawing">
     <value>252, 27</value>
@@ -141,7 +199,7 @@
     <value>GroupBox1</value>
   </data>
   <data name="&gt;&gt;TxtTipoConcepto.ZOrder" xml:space="preserve">
-    <value>0</value>
+    <value>2</value>
   </data>
   <data name="LblEditando.Location" type="System.Drawing.Point, System.Drawing">
     <value>18, 37</value>
@@ -168,10 +226,10 @@
     <value>GroupBox1</value>
   </data>
   <data name="&gt;&gt;LblEditando.ZOrder" xml:space="preserve">
-    <value>1</value>
+    <value>3</value>
   </data>
   <data name="TxtDescripcion.Location" type="System.Drawing.Point, System.Drawing">
-    <value>140, 160</value>
+    <value>140, 203</value>
   </data>
   <data name="TxtDescripcion.Size" type="System.Drawing.Size, System.Drawing">
     <value>393, 27</value>
@@ -189,10 +247,10 @@
     <value>GroupBox1</value>
   </data>
   <data name="&gt;&gt;TxtDescripcion.ZOrder" xml:space="preserve">
-    <value>2</value>
+    <value>4</value>
   </data>
   <data name="TxtNombre.Location" type="System.Drawing.Point, System.Drawing">
-    <value>140, 111</value>
+    <value>212, 154</value>
   </data>
   <data name="TxtNombre.Size" type="System.Drawing.Size, System.Drawing">
     <value>252, 27</value>
@@ -210,10 +268,10 @@
     <value>GroupBox1</value>
   </data>
   <data name="&gt;&gt;TxtNombre.ZOrder" xml:space="preserve">
-    <value>3</value>
+    <value>5</value>
   </data>
   <data name="TxtNota.Location" type="System.Drawing.Point, System.Drawing">
-    <value>140, 203</value>
+    <value>140, 246</value>
   </data>
   <data name="TxtNota.Multiline" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -234,10 +292,10 @@
     <value>GroupBox1</value>
   </data>
   <data name="&gt;&gt;TxtNota.ZOrder" xml:space="preserve">
-    <value>4</value>
+    <value>6</value>
   </data>
   <data name="Label6.Location" type="System.Drawing.Point, System.Drawing">
-    <value>14, 203</value>
+    <value>14, 246</value>
   </data>
   <data name="Label6.Size" type="System.Drawing.Size, System.Drawing">
     <value>120, 26</value>
@@ -261,10 +319,10 @@
     <value>GroupBox1</value>
   </data>
   <data name="&gt;&gt;Label6.ZOrder" xml:space="preserve">
-    <value>5</value>
+    <value>7</value>
   </data>
   <data name="Label4.Location" type="System.Drawing.Point, System.Drawing">
-    <value>6, 160</value>
+    <value>6, 203</value>
   </data>
   <data name="Label4.Size" type="System.Drawing.Size, System.Drawing">
     <value>128, 27</value>
@@ -288,10 +346,10 @@
     <value>GroupBox1</value>
   </data>
   <data name="&gt;&gt;Label4.ZOrder" xml:space="preserve">
-    <value>6</value>
+    <value>8</value>
   </data>
   <data name="Label3.Location" type="System.Drawing.Point, System.Drawing">
-    <value>14, 111</value>
+    <value>86, 154</value>
   </data>
   <data name="Label3.Size" type="System.Drawing.Size, System.Drawing">
     <value>120, 27</value>
@@ -315,10 +373,10 @@
     <value>GroupBox1</value>
   </data>
   <data name="&gt;&gt;Label3.ZOrder" xml:space="preserve">
-    <value>7</value>
+    <value>9</value>
   </data>
   <data name="Label2.Location" type="System.Drawing.Point, System.Drawing">
-    <value>14, 67</value>
+    <value>86, 67</value>
   </data>
   <data name="Label2.Size" type="System.Drawing.Size, System.Drawing">
     <value>120, 27</value>
@@ -342,7 +400,7 @@
     <value>GroupBox1</value>
   </data>
   <data name="&gt;&gt;Label2.ZOrder" xml:space="preserve">
-    <value>8</value>
+    <value>10</value>
   </data>
   <data name="GroupBox1.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft Sans Serif, 10.2pt, style=Bold</value>
@@ -351,7 +409,7 @@
     <value>23, 19</value>
   </data>
   <data name="GroupBox1.Size" type="System.Drawing.Size, System.Drawing">
-    <value>561, 302</value>
+    <value>561, 343</value>
   </data>
   <data name="GroupBox1.TabIndex" type="System.Int32, mscorlib">
     <value>0</value>
@@ -400,7 +458,7 @@
     <value>TopCenter</value>
   </data>
   <data name="BtnCancelar.Location" type="System.Drawing.Point, System.Drawing">
-    <value>146, 349</value>
+    <value>146, 401</value>
   </data>
   <data name="BtnCancelar.Size" type="System.Drawing.Size, System.Drawing">
     <value>142, 68</value>
@@ -453,7 +511,7 @@
     <value>TopCenter</value>
   </data>
   <data name="BtnAceptar.Location" type="System.Drawing.Point, System.Drawing">
-    <value>442, 349</value>
+    <value>442, 401</value>
   </data>
   <data name="BtnAceptar.Size" type="System.Drawing.Size, System.Drawing">
     <value>142, 68</value>
@@ -497,7 +555,7 @@
     <value>TopCenter</value>
   </data>
   <data name="BtnEliminar.Location" type="System.Drawing.Point, System.Drawing">
-    <value>294, 349</value>
+    <value>294, 401</value>
   </data>
   <data name="BtnEliminar.Size" type="System.Drawing.Size, System.Drawing">
     <value>142, 68</value>
@@ -530,7 +588,7 @@
     <value>9, 16</value>
   </data>
   <data name="$this.ClientSize" type="System.Drawing.Size, System.Drawing">
-    <value>614, 436</value>
+    <value>614, 499</value>
   </data>
   <data name="$this.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft Sans Serif, 7.8pt, style=Bold</value>
@@ -557,7 +615,6 @@
         AACAAAAAgAAAAAAAAACAAAAAgAAAAAAAAACAAAAAgAAAAAAAAACAAAAAgAAAAAAAAACAAAAAgAAAAA==
 </value>
   </data>
-  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
   <data name="$this.StartPosition" type="System.Windows.Forms.FormStartPosition, System.Windows.Forms">
     <value>CenterParent</value>
   </data>
@@ -569,32 +626,5 @@
   </data>
   <data name="&gt;&gt;$this.Type" xml:space="preserve">
     <value>System.Windows.Forms.Form, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="Concepto_No_Editable" xml:space="preserve">
-    <value>Este Concepto No es Editable, pertenece al Sistema</value>
-  </data>
-  <data name="EliminarConcepto" xml:space="preserve">
-    <value>¿Estás seguro de Eliminar el Concepto Contable</value>
-  </data>
-  <data name="EliminarConcepto2" xml:space="preserve">
-    <value>y todos sus Apuntes de Todos los Ejercicios?.</value>
-  </data>
-  <data name="EliminarConcepto4" xml:space="preserve">
-    <value>Error al Eliminar el Registro del Concepto Contable</value>
-  </data>
-  <data name="EliminarConcepto3" xml:space="preserve">
-    <value>Registro Concepto Contable, Borrado !!</value>
-  </data>
-  <data name="ConceptoSistemaNoBorrar" xml:space="preserve">
-    <value>Concepto del Sistema, No se puede Eliminar</value>
-  </data>
-  <data name="LblEliminando" xml:space="preserve">
-    <value>¡¡ ELIMINAR CONCEPTO CONTABLE !!</value>
-  </data>
-  <data name="ToolTipDescripcion" xml:space="preserve">
-    <value>Descripción del Concepto</value>
-  </data>
-  <data name="AdvertenciaBorradoCascada" xml:space="preserve">
-    <value>⚠️ ADVERTENCIA: Esta acción eliminará de forma irreversible todos los apuntes históricos, apuntes periódicos y presupuestos asociados a este concepto</value>
   </data>
 </root>
