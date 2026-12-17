@@ -246,6 +246,17 @@ Friend Class Recursos
     End Property
     
     '''<summary>
+    '''  Busca una cadena traducida similar a Se han incorporado apuntes correspondientes a un ejercicio anterior.
+    '''Recuerde revisar o actualizar los saldos iniciales del ejercicio actual si es necesario.
+    '''Puede hacerlo saliendo y volviendo a entrar al programa..
+    '''</summary>
+    Friend Shared ReadOnly Property AvisoSaldoEjercicioAnterior() As String
+        Get
+            Return ResourceManager.GetString("AvisoSaldoEjercicioAnterior", resourceCulture)
+        End Get
+    End Property
+    
+    '''<summary>
     '''  Busca una cadena traducida similar a Los tipos de cuentas predeterminados del sistema están protegidos contra modificaciones, si no se va a usar se puede Eliminar.
     '''</summary>
     Friend Shared ReadOnly Property AvisoTipoCuentaProtegido() As String
@@ -387,6 +398,42 @@ Friend Class Recursos
     Friend Shared ReadOnly Property CerrarApp() As String
         Get
             Return ResourceManager.GetString("CerrarApp", resourceCulture)
+        End Get
+    End Property
+    
+    '''<summary>
+    '''  Busca una cadena traducida similar a AHORRO.
+    '''</summary>
+    Friend Shared ReadOnly Property ClasificacionAhorro() As String
+        Get
+            Return ResourceManager.GetString("ClasificacionAhorro", resourceCulture)
+        End Get
+    End Property
+    
+    '''<summary>
+    '''  Busca una cadena traducida similar a DEUDA.
+    '''</summary>
+    Friend Shared ReadOnly Property ClasificacionDeuda() As String
+        Get
+            Return ResourceManager.GetString("ClasificacionDeuda", resourceCulture)
+        End Get
+    End Property
+    
+    '''<summary>
+    '''  Busca una cadena traducida similar a ESENCIAL.
+    '''</summary>
+    Friend Shared ReadOnly Property ClasificacionEsencial() As String
+        Get
+            Return ResourceManager.GetString("ClasificacionEsencial", resourceCulture)
+        End Get
+    End Property
+    
+    '''<summary>
+    '''  Busca una cadena traducida similar a OPCIONAL.
+    '''</summary>
+    Friend Shared ReadOnly Property ClasificacionOpcional() As String
+        Get
+            Return ResourceManager.GetString("ClasificacionOpcional", resourceCulture)
         End Get
     End Property
     
@@ -2515,6 +2562,15 @@ Friend Class Recursos
     End Property
     
     '''<summary>
+    '''  Busca una cadena traducida similar a ¿Desea importar a la Base de datos el siguiente apunte?.
+    '''</summary>
+    Friend Shared ReadOnly Property PreguntaImportarPeriodico() As String
+        Get
+            Return ResourceManager.GetString("PreguntaImportarPeriodico", resourceCulture)
+        End Get
+    End Property
+    
+    '''<summary>
     '''  Busca una cadena traducida similar a Presupuestado.
     '''</summary>
     Friend Shared ReadOnly Property Presupuestado() As String
@@ -2904,6 +2960,15 @@ Friend Class Recursos
     Friend Shared ReadOnly Property TituloFiltro() As String
         Get
             Return ResourceManager.GetString("TituloFiltro", resourceCulture)
+        End Get
+    End Property
+    
+    '''<summary>
+    '''  Busca una cadena traducida similar a Importación de Apuntes Periódicos.
+    '''</summary>
+    Friend Shared ReadOnly Property TituloImportarPeriodico() As String
+        Get
+            Return ResourceManager.GetString("TituloImportarPeriodico", resourceCulture)
         End Get
     End Property
     

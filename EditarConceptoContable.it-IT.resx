@@ -174,4 +174,19 @@
   <data name="AdvertenciaBorradoCascada" xml:space="preserve">
     <value>⚠️ ATTENZIONE: verranno eliminati definitivamente tutti i movimenti passati e ricorrenti e i budget associati alla categoria</value>
   </data>
+  <data name="Label1.Text" xml:space="preserve">
+    <value>Classificazione:</value>
+  </data>
+  <data name="CmbClasificacion.Items" xml:space="preserve">
+    <value>ESSENZIALE</value>
+  </data>
+  <data name="CmbClasificacion.Items1" xml:space="preserve">
+    <value>OPZIONALE</value>
+  </data>
+  <data name="CmbClasificacion.Items2" xml:space="preserve">
+    <value>DEBITO</value>
+  </data>
+  <data name="CmbClasificacion.Items3" xml:space="preserve">
+    <value>RISPARMI</value>
+  </data>
 </root>

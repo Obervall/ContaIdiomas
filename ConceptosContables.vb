@@ -8,7 +8,7 @@ Public Class ConceptosContables
     Public vtipoSql, vtipoGrid, vTxtNombre, filaActual As String
     Public vRow, vCampo As Integer
     Public PrintLine, Contador As Integer
-    Public TL(12) As ToolTip
+    Public TL(14) As ToolTip
     Public rmse As New System.ComponentModel.ComponentResourceManager(Me.GetType())
 
     Private Sub ConceptosContables_Load(sender As Object, e As EventArgs) Handles MyBase.Load
@@ -40,18 +40,28 @@ Public Class ConceptosContables
         TL(11).SetToolTip(Me.BtnSiguiente, resManager.GetString("ToolTipSiguiente"))
         TL(12) = New ToolTip
         TL(12).SetToolTip(Me.BtnUltimo, resManager.GetString("ToolTipUltimo"))
+        TL(13) = New ToolTip
+        TL(13).SetToolTip(Me.BtnSinFiltroClasificacion, resManager.GetString("ToolTipQuitarFiltro"))
+        TL(14) = New ToolTip
+        TL(14).SetToolTip(Me.BtnFiltroClasificacion, resManager.GetString("ToolTipAplicarFiltro"))
 
         AddHandler Me.GroupBox3.MouseMove, AddressOf VerificarFiltrosDesactivados
         AddHandler Me.GroupBox4.MouseMove, AddressOf VerificarFiltrosDesactivados
+        AddHandler Me.GroupBox5.MouseMove, AddressOf VerificarFiltrosDesactivados
+
+        GroupBox5.Text = If(frmNuevoConceptoContable.rmse.GetString("LblClasificacion.Text"), "Clasificación").TrimEnd(":"c).Trim()
 
         ' 1. Configuramos primero el estilo del ComboBox
         CmbTipoConcepto.DropDownStyle = ComboBoxStyle.DropDownList
+        CmbClasificacion.DropDownStyle = ComboBoxStyle.DropDownList
 
         ' 2. LLENAMOS EL COMBO PRIMERO (Así tendrá elementos antes de seleccionar el índice 0)
         ActualizarIdiomaComboConcepto(Me.CmbTipoConcepto, True)
+        ActualizarIdiomaComboClasificacion(Me.CmbClasificacion)
 
         ' 3. Ahora que ya tiene filas, seleccionamos de forma segura la primera
         CmbTipoConcepto.SelectedIndex = 0
+        CmbClasificacion.SelectedIndex = 0
 
         ' 4. Cargar los datos puros de la BD y traducirlos inmediatamente
         CargarYTraducirGridCompleto()
@@ -67,7 +77,7 @@ Public Class ConceptosContables
     ' --- MÉTODOS DE CONSULTA A BASE DE DATOS Y TRADUCCIÓN ---
 
     Private Sub CargarYTraducirGridCompleto()
-        vtipoSql = "SELECT conceptos.TipoCON, conceptos.CodigoCON, conceptos.DescripcionCON, conceptos.NotasCON, conceptos.IdConceptoCON FROM conceptos"
+        vtipoSql = "Select conceptos.TipoCON, conceptos.CodigoCON, conceptos.DescripcionCON, conceptos.ClasificacionCON, conceptos.NotasCON, conceptos.IdConceptoCON FROM conceptos"
         vtipoSql += " ORDER BY conceptos.CodigoCON ASC"
         vtipoGrid = "CONCEPTOS_CONTABLES"
 
@@ -78,15 +88,42 @@ Public Class ConceptosContables
         TraducirCeldasDelGrid()
     End Sub
 
+    Private Sub DgvConceptos_CellFormatting(sender As Object, e As DataGridViewCellFormattingEventArgs) Handles DgvConceptos.CellFormatting
+        ' Comprobamos que estamos en la columna de Clasificación (índice 3 en tu rejilla actual)
+        If e.ColumnIndex = ObtenerIndiceColumnaGrid(DgvConceptos, "ClasificacionCON") AndAlso e.Value IsNot Nothing Then
+            Select Case e.Value.ToString().Trim()
+                Case "1"
+                    e.Value = If(resManager.GetString("ClasificacionEsencial"), "Esencial").ToUpper()
+                    e.FormattingApplied = True
+                Case "2"
+                    e.Value = If(resManager.GetString("ClasificacionOpcional"), "Opcional").ToUpper()
+                    e.FormattingApplied = True
+                Case "3"
+                    e.Value = If(resManager.GetString("ClasificacionDeuda"), "Deuda").ToUpper()
+                    e.FormattingApplied = True
+                Case "4"
+                    e.Value = If(resManager.GetString("ClasificacionAhorro"), "Ahorro").ToUpper()
+                    e.FormattingApplied = True
+                Case "0"
+                    ' Para los Ingresos (0), dejamos la celda en blanco o con un guion limpio
+                    e.Value = "-"
+                    e.FormattingApplied = True
+            End Select
+        End If
+    End Sub
     Private Sub FiltrarYTraducirGrid()
         Dim tipoParaDB As String = ""
+
+        ' Limpiamos visualmente el combo de Tipo para que no confunda al usuario
+        'CmbClasificacion.SelectedIndex = -1
+
         Select Case CmbTipoConcepto.SelectedIndex
             Case 0 : tipoParaDB = "GASTO"
             Case 1 : tipoParaDB = "INGRESO"
             Case 2 : tipoParaDB = "ESPECIAL"
         End Select
 
-        vtipoSql = "SELECT conceptos.TipoCON, conceptos.CodigoCON, conceptos.DescripcionCON, conceptos.NotasCON, conceptos.IdConceptoCON FROM conceptos"
+        vtipoSql = "Select conceptos.TipoCON, conceptos.CodigoCON, conceptos.DescripcionCON, conceptos.ClasificacionCON, conceptos.NotasCON, conceptos.IdConceptoCON FROM conceptos"
         vtipoSql += " WHERE conceptos.TipoCON = '" & tipoParaDB & "' "
         vtipoSql += " ORDER BY conceptos.CodigoCON ASC"
         vtipoGrid = "CONCEPTOS_CONTABLES"
@@ -95,100 +132,116 @@ Public Class ConceptosContables
         TraducirCeldasDelGrid()
     End Sub
 
+    Private Sub FiltrarYTraducirGridClasificacion()
+        ' Como los índices del combo empiezan en 0 (Esencial=0, Opcional=1, Deuda=2, Ahorro=3)
+        ' y en la BD los guardaste como 1, 2, 3 y 4, basta con sumar 1 al SelectedIndex:
+        If CmbClasificacion.SelectedIndex < 0 Then Exit Sub
+        Dim naturalezaParaDB As Integer = CmbClasificacion.SelectedIndex + 1
+
+        ' Limpiamos visualmente el combo de Tipo para que no confunda al usuario
+        'CmbTipoConcepto.SelectedIndex = -1
+
+        vtipoSql = "Select conceptos.TipoCON, conceptos.CodigoCON, conceptos.DescripcionCON, conceptos.ClasificacionCON, conceptos.NotasCON, conceptos.IdConceptoCON FROM conceptos " &
+                   "WHERE conceptos.ClasificacionCON = " & naturalezaParaDB.ToString() & " " &
+                   "ORDER BY conceptos.CodigoCON ASC"
+        vtipoGrid = "CONCEPTOS_CONTABLES"
+
+        LlenarGrid(vtipoSql, vtipoGrid, "1")
+        TraducirCeldasDelGrid()
+    End Sub
+
+
     ''' <summary>
     ''' RECORRE Y TRADUCE LAS CELDAS: Lee los valores y aplica las traducciones de ResX Manager
     ''' </summary>
+    ''' 
     Private Sub TraducirCeldasDelGrid()
         Try
             If DgvConceptos IsNot Nothing AndAlso DgvConceptos.Rows.Count > 0 Then
+                ' Averiguamos el índice real de cada columna por el nombre del campo en la BD
+                Dim idxTipo As Integer = ObtenerIndiceColumnaGrid(DgvConceptos, "TipoCON")
+                Dim idxCodigo As Integer = ObtenerIndiceColumnaGrid(DgvConceptos, "CodigoCON")
+                Dim idxDesc As Integer = ObtenerIndiceColumnaGrid(DgvConceptos, "DescripcionCON")
+                Dim idxNotas As Integer = ObtenerIndiceColumnaGrid(DgvConceptos, "NotasCON")
+
                 For Each fila As DataGridViewRow In DgvConceptos.Rows
-                    If Not fila.IsNewRow Then
+                    If Not fila.IsNewRow AndAlso idxTipo >= 0 AndAlso idxCodigo >= 0 Then
+                        If fila.Cells(idxTipo).Value IsNot Nothing AndAlso fila.Cells(idxCodigo).Value IsNot Nothing Then
 
-                        ' Verificamos que las celdas críticas tengan valor
-                        If fila.Cells(0).Value IsNot Nothing AndAlso fila.Cells(1).Value IsNot Nothing Then
-
-                            Dim tipoOriginal As String = fila.Cells(0).Value.ToString().Trim().ToUpper()
-                            Dim codigoOriginal As String = fila.Cells(1).Value.ToString().Trim()
+                            Dim tipoOriginal As String = fila.Cells(idxTipo).Value.ToString().Trim().ToUpper()
+                            Dim codigoOriginal As String = fila.Cells(idxCodigo).Value.ToString().Trim()
                             Dim llaveBase As String = codigoOriginal.Replace(" ", "_")
 
-                            ' --- TRADUCIR COLUMNA (0): TipoCON ---
+                            ' --- TRADUCIR TipoCON ---
                             Dim tradTipo As String = ""
                             Select Case tipoOriginal
                                 Case "GASTO" : tradTipo = resManager.GetString("Tipo_Gasto")
                                 Case "INGRESO" : tradTipo = resManager.GetString("Tipo_Ingreso")
                                 Case "ESPECIAL" : tradTipo = resManager.GetString("Tipo_Especial")
                             End Select
-                            If Not String.IsNullOrEmpty(tradTipo) Then fila.Cells(0).Value = tradTipo
+                            If Not String.IsNullOrEmpty(tradTipo) Then fila.Cells(idxTipo).Value = tradTipo
 
-                            ' --- TRADUCIR COLUMNA (1): CodigoCON ---
+                            ' --- TRADUCIR CodigoCON ---
                             Dim tradCodigo As String = resManager.GetString(llaveBase)
-
                             If Not String.IsNullOrEmpty(tradCodigo) Then
-                                ' Si tiene traducción (Concepto del sistema), ponemos el idioma activo
-                                fila.Cells(1).Value = tradCodigo.Trim().ToUpper()
+                                fila.Cells(idxCodigo).Value = tradCodigo.Trim().ToUpper()
                             Else
-                                ' ¡EL ARREGLO VISUAL!: Si NO tiene traducción (Concepto del usuario),
-                                ' simplemente le quitamos los guiones bajos para que se vea limpio
-                                fila.Cells(1).Value = codigoOriginal.Replace("_", " ").ToUpper()
+                                fila.Cells(idxCodigo).Value = codigoOriginal.Replace("_", " ").ToUpper()
                             End If
 
-                            ' --- TRADUCIR COLUMNA (2): DescripcionCON ---
-                            Dim llaveDesc As String = "Desc_" & llaveBase
-                            Dim tradDesc As String = resManager.GetString(llaveDesc)
-
-                            If Not String.IsNullOrEmpty(tradDesc) Then
-                                fila.Cells(2).Value = tradDesc
-                            Else
-                                ' ¡RESPALDO!: Si es del usuario, quitamos guiones de la descripción visual
-                                If fila.Cells(2).Value IsNot Nothing Then
-                                    fila.Cells(2).Value = fila.Cells(2).Value.ToString().Replace("_", " ")
+                            ' --- TRADUCIR DescripcionCON ---
+                            If idxDesc >= 0 Then
+                                Dim tradDesc As String = resManager.GetString("Desc_" & llaveBase)
+                                If Not String.IsNullOrEmpty(tradDesc) Then
+                                    fila.Cells(idxDesc).Value = tradDesc
+                                ElseIf fila.Cells(idxDesc).Value IsNot Nothing Then
+                                    fila.Cells(idxDesc).Value = fila.Cells(idxDesc).Value.ToString().Replace("_", " ")
                                 End If
                             End If
 
-                            ' --- TRADUCIR COLUMNA (3): NotasCON (Solo si el origen es ESPECIAL) ---
-                            If tipoOriginal = "ESPECIAL" AndAlso fila.Cells(3).Value IsNot Nothing Then
-                                Dim llaveNota As String = "Desc_" & llaveBase
-
-                                ' Buscamos primero en el global, si no, en el local
-                                Dim tradNota As String = rmse.GetString(llaveNota)
-                                If String.IsNullOrEmpty(tradNota) Then tradNota = rmse.GetString(llaveNota)
-
-                                If Not String.IsNullOrEmpty(tradNota) Then fila.Cells(3).Value = tradNota
+                            ' --- TRADUCIR NotasCON (Solo si el origen es ESPECIAL) ---
+                            If idxNotas >= 0 AndAlso tipoOriginal = "ESPECIAL" AndAlso fila.Cells(idxNotas).Value IsNot Nothing Then
+                                Dim tradNota As String = rmse.GetString("Desc_" & llaveBase)
+                                If Not String.IsNullOrEmpty(tradNota) Then fila.Cells(idxNotas).Value = tradNota
                             End If
                         End If
                     End If
                 Next
-                ' Ordena la columna (1): CodigoCON de forma Ascendente utilizando la ordenación automática del Grid
-                DgvConceptos.Sort(DgvConceptos.Columns(1), System.ComponentModel.ListSortDirection.Ascending)
 
-                ' Aplica el formato de color a la columna (0) según el tipo, comparando tanto con el texto original como con el traducido
-                For Each fila As DataGridViewRow In frmConceptosContables.DgvConceptos.Rows
-                    If fila.Cells(0).Value IsNot Nothing Then
-                        Dim valorCelda As String = fila.Cells(0).Value.ToString().Trim()
-                        ' Comparamos con el texto en español OR con el texto traducido actual
-                        If valorCelda = "GASTO" OrElse valorCelda = resManager.GetString("Tipo_Gasto") Then
-                            fila.Cells(0).Style.ForeColor = Color.DarkRed
+                ' Ordena por CodigoCON de forma Ascendente
+                If idxCodigo >= 0 Then
+                    DgvConceptos.Sort(DgvConceptos.Columns(idxCodigo), System.ComponentModel.ListSortDirection.Ascending)
+                End If
 
-                        ElseIf valorCelda = "INGRESO" OrElse valorCelda = resManager.GetString("Tipo_Ingreso") Then
-                            fila.Cells(0).Style.ForeColor = Color.DarkBlue
-
-                        ElseIf valorCelda = "ESPECIAL" OrElse valorCelda = resManager.GetString("Tipo_Especial") Then
-                            fila.Cells(0).Style.ForeColor = Color.DarkGreen
+                ' Aplica el color a la columna TipoCON
+                If idxTipo >= 0 Then
+                    For Each fila As DataGridViewRow In DgvConceptos.Rows
+                        If fila.Cells(idxTipo).Value IsNot Nothing Then
+                            Dim valorCelda As String = fila.Cells(idxTipo).Value.ToString().Trim()
+                            If valorCelda = "GASTO" OrElse valorCelda = resManager.GetString("Tipo_Gasto") Then
+                                fila.Cells(idxTipo).Style.ForeColor = Color.DarkRed
+                            ElseIf valorCelda = "INGRESO" OrElse valorCelda = resManager.GetString("Tipo_Ingreso") Then
+                                fila.Cells(idxTipo).Style.ForeColor = Color.DarkBlue
+                            ElseIf valorCelda = "ESPECIAL" OrElse valorCelda = resManager.GetString("Tipo_Especial") Then
+                                fila.Cells(idxTipo).Style.ForeColor = Color.DarkGreen
+                            End If
                         End If
-                    End If
-                Next
-
+                    Next
+                End If
             End If
         Catch ex As Exception
-            ' Evita cuelgues visuales si el volcado está incompleto
         End Try
     End Sub
+
 
     ' --- ACCIONES DE FILTROS Y BOTONES ---
 
     Private Sub BtnSinFiltroTipoConcepto_Click(sender As Object, e As EventArgs) Handles BtnSinFiltroTipoConcepto.Click
         BtnFiltroTipoConcepto.Enabled = True
         BtnSinFiltroTipoConcepto.Enabled = False
+        CmbClasificacion.Enabled = True
+        CmbClasificacion.SelectedIndex = 0
+        BtnFiltroClasificacion.Enabled = True
         CargarYTraducirGridCompleto()
     End Sub
 
@@ -196,11 +249,55 @@ Public Class ConceptosContables
         BtnFiltroTipoConcepto.Enabled = False
         BtnSinFiltroTipoConcepto.Enabled = True
         FiltrarYTraducirGrid()
+        If CmbTipoConcepto.SelectedIndex = 0 Then 'Gasto
+            BtnFiltroClasificacion.Enabled = True
+            BtnSinFiltroClasificacion.Enabled = False
+            CmbClasificacion.Enabled = True
+            CmbClasificacion.SelectedIndex = 0
+        Else
+            CmbClasificacion.SelectedIndex = -1
+			BtnFiltroClasificacion.Enabled = False
+			BtnSinFiltroClasificacion.Enabled = False
+			CmbClasificacion.Enabled = False
+		End If
     End Sub
 
     Private Sub CmbTipoConcepto_SelectedIndexChanged(sender As Object, e As EventArgs) Handles CmbTipoConcepto.SelectedIndexChanged
         If BtnFiltroTipoConcepto.Enabled = False Then
             FiltrarYTraducirGrid()
+            If CmbTipoConcepto.SelectedIndex = 0 Then 'Gasto
+                BtnFiltroClasificacion.Enabled = True
+                BtnSinFiltroClasificacion.Enabled = False
+                CmbClasificacion.Enabled = True
+                CmbClasificacion.SelectedIndex = 0
+            Else
+                CmbClasificacion.SelectedIndex = -1
+                BtnFiltroClasificacion.Enabled = False
+                BtnSinFiltroClasificacion.Enabled = False
+                CmbClasificacion.Enabled = False
+            End If
+        End If
+    End Sub
+
+    Private Sub BtnSinFiltroClasificacion_Click(sender As Object, e As EventArgs) Handles BtnSinFiltroClasificacion.Click
+        BtnFiltroClasificacion.Enabled = True
+        BtnSinFiltroClasificacion.Enabled = False
+        If BtnFiltroTipoConcepto.Enabled = False Then
+            FiltrarYTraducirGrid()
+        Else
+            CargarYTraducirGridCompleto()
+        End If
+    End Sub
+
+    Private Sub BtnFiltroClasificacion_Click(sender As Object, e As EventArgs) Handles BtnFiltroClasificacion.Click
+        BtnFiltroClasificacion.Enabled = False
+		BtnSinFiltroClasificacion.Enabled = True
+		FiltrarYTraducirGridClasificacion()
+	End Sub
+
+	Private Sub CmbClasificacion_SelectedIndexChanged(sender As Object, e As EventArgs) Handles CmbClasificacion.SelectedIndexChanged
+        If BtnFiltroClasificacion.Enabled = False Then
+            FiltrarYTraducirGridClasificacion()
         End If
     End Sub
 
@@ -291,7 +388,8 @@ Public Class ConceptosContables
         ' Diccionario con tus botones deshabilitados y sus ToolTips correspondientes
         Dim botonesBloqueados As New Dictionary(Of Button, ToolTip) From {
             {Me.BtnSinFiltroTipoConcepto, TL(1)},
-            {Me.BtnSeguirBuscando, TL(6)}
+            {Me.BtnSeguirBuscando, TL(6)},
+            {Me.BtnSinFiltroClasificacion, TL(13)}
         }
 
         For Each par In botonesBloqueados
@@ -318,6 +416,7 @@ Public Class ConceptosContables
         ' Si el ratón no está sobre ningún botón bloqueado, ocultamos los tres
         TL(1).Hide(Me)
         TL(6).Hide(Me)
+        TL(13).Hide(Me)
     End Sub
 
     ' --- BOTONES DE DESPLAZAMIENTO / NAVEGACIÓN ---
@@ -396,7 +495,7 @@ Public Class ConceptosContables
         ' =========================================================================
         ' ✨ RECARGA INTELIGENTE: Volvemos a llenar el Grid respetando el filtro activo
         ' =========================================================================
-        vtipoSql = "SELECT conceptos.TipoCON, conceptos.CodigoCON, conceptos.DescripcionCON, conceptos.NotasCON, conceptos.IdConceptoCON FROM conceptos"
+        vtipoSql = "Select conceptos.TipoCON, conceptos.CodigoCON, conceptos.DescripcionCON, conceptos.ClasificacionCON, conceptos.NotasCON, conceptos.IdConceptoCON FROM conceptos"
 
         ' Si el botón de filtro está desactivado (Enabled = False), ¡MANTENEMOS EL FILTRO ACTUAL!
         If BtnFiltroTipoConcepto.Enabled = False Then
@@ -439,7 +538,7 @@ Public Class ConceptosContables
         ' =========================================================================
         ' 3. REVERTIR EL IDIOMA PARA COMPARAR CON TU LISTA EN ESPAÑOL (CORREGIDO)
         ' =========================================================================
-        Dim codigoEnEspañol As String = codigoCelda ' Por defecto asumimos que es ese
+        codigoEnEspañol = codigoCelda ' Por defecto asumimos que es ese
 
         Dim resSet As System.Resources.ResourceSet = resManager.GetResourceSet(System.Globalization.CultureInfo.CurrentUICulture, True, True)
         If resSet IsNot Nothing Then
@@ -461,29 +560,6 @@ Public Class ConceptosContables
             Next
         End If
 
-        ' =========================================================================
-        ' 4. VALIDACIÓN DE BLOQUEO DE EDICIÓN USANDO LA LISTA GLOBAL DEL MÓDULO
-        ' =========================================================================
-        ' Apuntamos directamente a ConceptosMuestraSistema que está en tu módulo
-        If ConceptosMuestraSistema.Contains(codigoEnEspañol) Then
-            Dim msgAviso As String = resManager.GetString("AvisoConceptoProtegido")
-            If String.IsNullOrEmpty(msgAviso) Then msgAviso = "Los conceptos predeterminados del sistema están protegidos contra modificaciones, si no se va a usar se puede Eliminar."
-            MessageBox.Show(msgAviso, resManager.GetString("Aviso"), MessageBoxButtons.OK, MessageBoxIcon.Warning)
-            Exit Sub ' Se frena en seco: bloquea por completo la edición
-        End If
-
-        ' =========================================================================
-        ' 5. VALIDACIÓN DE BLOQUEO DE EDICIÓN (BLINDADA CONTRA ESPACIOS)
-        ' =========================================================================
-        ' Eliminamos cualquier guion bajo y espacio para comparar cadenas limpias (Ej: "GASNATURAL")
-        Dim textoValidarLimpio As String = codigoEnEspañol.Replace("_", "").Replace(" ", "").Trim().ToUpper()
-        If ConceptosMuestraSistema.Contains(textoValidarLimpio) Then
-            Dim msgAviso As String = resManager.GetString("AvisoConceptoProtegido")
-            If String.IsNullOrEmpty(msgAviso) Then msgAviso = "Los conceptos predeterminados del sistema están protegidos contra modificaciones, si no se va a usar se puede Eliminar."
-            MessageBox.Show(msgAviso, resManager.GetString("Aviso"), MessageBoxButtons.OK, MessageBoxIcon.Warning)
-            Exit Sub
-        End If
-
         ' 6. ABRIR FORMULARIO DE EDICIÓN MODAL (Si es un concepto creado por el usuario, sí le deja pasar)
         vTxtNombre = codigoCelda
         If ((frmEditarConceptoContable Is Nothing) OrElse (Not frmEditarConceptoContable.IsHandleCreated)) Then
@@ -496,7 +572,7 @@ Public Class ConceptosContables
         frmEditarConceptoContable.Dispose()
 
         ' 7. REFRESCAR EL GRID (Tu código de recarga habitual)
-        vtipoSql = "SELECT conceptos.TipoCON, conceptos.CodigoCON, conceptos.DescripcionCON, conceptos.NotasCON, conceptos.IdConceptoCON FROM conceptos"
+        vtipoSql = "SELECT conceptos.TipoCON, conceptos.CodigoCON, conceptos.DescripcionCON, conceptos.ClasificacionCON, conceptos.NotasCON, conceptos.IdConceptoCON FROM conceptos"
         ' Si el botón de filtro está desactivado (Enabled = False), ¡MANTENEMOS EL FILTRO ACTUAL!
         If BtnFiltroTipoConcepto.Enabled = False Then
             ' Traducimos la posición del ComboBox a la palabra clave genérica de tu MDB
@@ -550,7 +626,7 @@ Public Class ConceptosContables
         ' =========================================================================
         ' ✨ RECARGA INTELIGENTE: Volvemos a llenar el Grid respetando el filtro activo
         ' =========================================================================
-        vtipoSql = "SELECT conceptos.TipoCON, conceptos.CodigoCON, conceptos.DescripcionCON, conceptos.NotasCON, conceptos.IdConceptoCON FROM conceptos"
+        vtipoSql = "SELECT conceptos.TipoCON, conceptos.CodigoCON, conceptos.DescripcionCON, conceptos.ClasificacionCON, conceptos.NotasCON, conceptos.IdConceptoCON FROM conceptos"
 
         ' Si el botón de filtro está desactivado (Enabled = False), ¡MANTENEMOS EL FILTRO ACTUAL!
         If BtnFiltroTipoConcepto.Enabled = False Then
@@ -590,7 +666,7 @@ Public Class ConceptosContables
         ' =========================================================================
         ' ✨ DINÁMICO Y FILTRADO: Construimos la consulta respetando el filtro de la pantalla
         ' =========================================================================
-        Dim sqlConceptos As String = "SELECT TipoCON, CodigoCON, DescripcionCON, NotasCON FROM conceptos"
+        Dim sqlConceptos As String = "SELECT TipoCON, CodigoCON, DescripcionCON, ClasificacionCON, NotasCON FROM conceptos"
 
         ' Si el botón de filtro está desactivado (Enabled = False), significa que hay un filtro activo
         If BtnFiltroTipoConcepto.Enabled = False Then

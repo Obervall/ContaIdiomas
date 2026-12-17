@@ -1214,4 +1214,27 @@ Introduce uno diferente.</value>
   <data name="SoloConNotas" xml:space="preserve">
     <value>Solo con notas</value>
   </data>
+  <data name="PreguntaImportarPeriodico" xml:space="preserve">
+    <value>¿Desea importar a la Base de datos el siguiente apunte?</value>
+  </data>
+  <data name="TituloImportarPeriodico" xml:space="preserve">
+    <value>Importación de Apuntes Periódicos</value>
+  </data>
+  <data name="AvisoSaldoEjercicioAnterior" xml:space="preserve">
+    <value>Se han incorporado apuntes correspondientes a un ejercicio anterior.
+Recuerde revisar o actualizar los saldos iniciales del ejercicio actual si es necesario.
+Puede hacerlo saliendo y volviendo a entrar al programa.</value>
+  </data>
+  <data name="ClasificacionEsencial" xml:space="preserve">
+    <value>ESENCIAL</value>
+  </data>
+  <data name="ClasificacionOpcional" xml:space="preserve">
+    <value>OPCIONAL</value>
+  </data>
+  <data name="ClasificacionDeuda" xml:space="preserve">
+    <value>DEUDA</value>
+  </data>
+  <data name="ClasificacionAhorro" xml:space="preserve">
+    <value>AHORRO</value>
+  </data>
 </root>

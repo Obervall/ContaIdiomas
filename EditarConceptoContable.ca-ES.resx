@@ -174,4 +174,19 @@
   <data name="AdvertenciaBorradoCascada" xml:space="preserve">
     <value>⚠️ ADVERTÈNCIA: Aquesta acció eliminarà de forma irreversible tots els apunts històrics, apunts periòdics i pressupostos associats a aquest concepte</value>
   </data>
+  <data name="Label1.Text" xml:space="preserve">
+    <value>Classificació:</value>
+  </data>
+  <data name="CmbClasificacion.Items" xml:space="preserve">
+    <value>ESSENCIAL</value>
+  </data>
+  <data name="CmbClasificacion.Items1" xml:space="preserve">
+    <value>OPCIONAL</value>
+  </data>
+  <data name="CmbClasificacion.Items2" xml:space="preserve">
+    <value>DEUTE</value>
+  </data>
+  <data name="CmbClasificacion.Items3" xml:space="preserve">
+    <value>ESTALVIS</value>
+  </data>
 </root>

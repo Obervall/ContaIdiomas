@@ -1214,4 +1214,27 @@ Enter a different one.</value>
   <data name="SoloConNotas" xml:space="preserve">
     <value>With notes only</value>
   </data>
+  <data name="PreguntaImportarPeriodico" xml:space="preserve">
+    <value>Do you want to import the following entry into the Database?</value>
+  </data>
+  <data name="TituloImportarPeriodico" xml:space="preserve">
+    <value>Importing Periodic Notes</value>
+  </data>
+  <data name="AvisoSaldoEjercicioAnterior" xml:space="preserve">
+    <value>Notes corresponding to a previous year have been added. 
+Remember to review or update the opening balances for the current fiscal year if necessary. 
+You can do this by exiting and re-entering the program.</value>
+  </data>
+  <data name="ClasificacionEsencial" xml:space="preserve">
+    <value>ESSENTIAL</value>
+  </data>
+  <data name="ClasificacionOpcional" xml:space="preserve">
+    <value>OPTIONAL</value>
+  </data>
+  <data name="ClasificacionDeuda" xml:space="preserve">
+    <value>DEBT</value>
+  </data>
+  <data name="ClasificacionAhorro" xml:space="preserve">
+    <value>SAVINGS</value>
+  </data>
 </root>

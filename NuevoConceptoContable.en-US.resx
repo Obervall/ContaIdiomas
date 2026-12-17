@@ -167,4 +167,22 @@ Use numbers (1,2,3,4...) or letters.
   <data name="MsgDatosNombre" xml:space="preserve">
     <value>Name is required</value>
   </data>
+  <data name="LblClasificacion.Text" xml:space="preserve">
+    <value>Classification:</value>
+  </data>
+  <data name="CmbClasificacion.Items" xml:space="preserve">
+    <value>ESSENTIAL</value>
+  </data>
+  <data name="CmbClasificacion.Items1" xml:space="preserve">
+    <value>OPTIONAL</value>
+  </data>
+  <data name="CmbClasificacion.Items2" xml:space="preserve">
+    <value>DEBT</value>
+  </data>
+  <data name="CmbClasificacion.Items3" xml:space="preserve">
+    <value>SAVINGS</value>
+  </data>
+  <data name="SeleccionarClasificacion" xml:space="preserve">
+    <value>Select the Accounting Item Classification</value>
+  </data>
 </root>

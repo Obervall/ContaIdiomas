@@ -830,6 +830,8 @@ Public Class Principal
             MsgBox(resManager.GetString("ErrorEscanearPeriodicos") & ": " & ex.Message, MsgBoxStyle.Critical)
         End Try
 
+        Dim huboApunteEjercicioAnterior As Boolean = False
+
         For Each asu In listaAsientosAProcesar
             Dim vCodigo As Integer = Convert.ToInt32(asu("CodigoAPP"))
             Dim vDate1 As Date = CDate(asu("FechaAPP"))
@@ -839,81 +841,98 @@ Public Class Principal
             Dim vNotas As String = asu("NotasAPP").ToString()
             Dim vCuenta As String = asu("CuentaAPP").ToString()
 
-            ' A. INYECCIÓN PARAMETRIZADA PURA EN LA TABLA DE APUNTES DIARIOS (Tu lógica impecable)
-            vAñadirSql = "INSERT INTO apuntes (FechaAPU, ConceptoAPU, DescripcionAPU, ImporteAPU, EjercicioAPU, NotasAPU, CuentaAPU) VALUES (?, ?, ?, ?, ?, ?, ?)"
-            cmdMdb1cr.CommandText = vAñadirSql
-            cmdMdb1cr.Parameters.Clear()
-
-            cmdMdb1cr.Parameters.AddWithValue("@FechaAPU", vDate1.Date)
-            cmdMdb1cr.Parameters.AddWithValue("@ConceptoAPU", idConcepto)
-            cmdMdb1cr.Parameters.AddWithValue("@DescripcionAPU", vDescripcion.Trim())
-
-            Dim paramImp As OleDb.OleDbParameter = cmdMdb1cr.Parameters.Add("@ImporteAPU", OleDb.OleDbType.Currency)
-            paramImp.Value = Math.Round(ConvertirDecimalSeguro(vImporte), 2)
-
-            cmdMdb1cr.Parameters.AddWithValue("@EjercicioAPU", CInt(vAñoEjercicio))
-            cmdMdb1cr.Parameters.AddWithValue("@NotasAPU", vNotas.Trim())
-            cmdMdb1cr.Parameters.AddWithValue("@CuentaAPU", vCuenta.Trim())
-
-            Try
-                cmdMdb1cr.ExecuteNonQuery()
-
-                ' Averiguamos el nombre corto legible del concepto para enseñarlo en el cartel traducido
-                Dim nombreCortoConcepto As String = "CONCEPTO"
-                Using con As New OleDbConnection(conexion1.ConnectionString)
-                    Using cmd As New OleDbCommand("SELECT CodigoCON FROM conceptos WHERE IdConceptoCON = ?", con)
-                        cmd.Parameters.Add("@id", OleDbType.Integer).Value = idConcepto
-                        Try
-                            con.Open()
-                            Dim r = cmd.ExecuteScalar()
-                            If r IsNot Nothing Then nombreCortoConcepto = r.ToString().Trim().ToUpper()
-                        Catch
-                        End Try
-                    End Using
+            ' 1. Averiguamos el nombre corto legible del concepto ANTES de preguntar
+            Dim nombreCortoConcepto As String = "CONCEPTO"
+            Using con As New OleDbConnection(conexion1.ConnectionString)
+                Using cmd As New OleDbCommand("SELECT CodigoCON FROM conceptos WHERE IdConceptoCON = ?", con)
+                    cmd.Parameters.Add("@id", OleDbType.Integer).Value = idConcepto
+                    Try
+                        con.Open()
+                        Dim r = cmd.ExecuteScalar()
+                        If r IsNot Nothing Then nombreCortoConcepto = r.ToString().Trim().ToUpper()
+                    Catch
+                    End Try
                 End Using
+            End Using
 
-                ' =========================================================================
-                ' 🎯 REPARADO MODO MAESTRO: MENSAJE DE TRASPASO ELÁSTICO CON GUION BAJO
-                ' =========================================================================
-                ' 1. Fabricamos la variante con guion bajo para asegurar el enganche con el .resx
-                Dim nombreCortoConGuion As String = nombreCortoConcepto.Replace(" ", "_").Trim().ToUpper()
+            ' 2. Traducción elástica para mostrar el resumen al usuario
+            Dim nombreCortoConGuion As String = nombreCortoConcepto.Replace(" ", "_").Trim().ToUpper()
+            Dim codigoTraducidoMsg As String = resManager.GetString(nombreCortoConcepto)
+            If String.IsNullOrEmpty(codigoTraducidoMsg) Then codigoTraducidoMsg = resManager.GetString(nombreCortoConGuion)
+            If String.IsNullOrEmpty(codigoTraducidoMsg) Then codigoTraducidoMsg = nombreCortoConcepto.Replace("_", " ")
 
-                ' 2. Buscamos de forma elástica en tu diccionario por ambas llaves
-                Dim codigoTraducidoMsg As String = resManager.GetString(nombreCortoConcepto)
-                If String.IsNullOrEmpty(codigoTraducidoMsg) Then codigoTraducidoMsg = resManager.GetString(nombreCortoConGuion)
+            Dim descTraducidaMsg As String = resManager.GetString(vDescripcion.ToUpper().Replace(" ", "_"))
+            If String.IsNullOrEmpty(descTraducidaMsg) Then descTraducidaMsg = resManager.GetString("Desc_" & nombreCortoConGuion)
+            If String.IsNullOrEmpty(descTraducidaMsg) Then descTraducidaMsg = vDescripcion
 
-                ' Respaldos de seguridad si las Keys no respondieran en ese milisegundo
-                If String.IsNullOrEmpty(codigoTraducidoMsg) Then codigoTraducidoMsg = nombreCortoConcepto.Replace("_", " ")
+            Dim importeFormateado As String = ConvertirDecimalSeguro(vImporte).ToString("N2") & " " & vMoneda
 
-                ' 3. Saneamos la descripción por si arrastrara texto plano rígido
-                Dim descTraducidaMsg As String = resManager.GetString(vDescripcion.ToUpper().Replace(" ", "_"))
-                If String.IsNullOrEmpty(descTraducidaMsg) Then descTraducidaMsg = resManager.GetString("Desc_" & nombreCortoConGuion)
-                If String.IsNullOrEmpty(descTraducidaMsg) Then descTraducidaMsg = vDescripcion
+            ' 3. Pregunta de confirmación estilo captura (con soporte multiidioma)
+            Dim preguntaImportar As String = resManager.GetString("PreguntaImportarPeriodico")
+            If String.IsNullOrEmpty(preguntaImportar) Then
+                preguntaImportar = "¿Desea importar a la Base de datos el siguiente apunte?:"
+            End If
 
-                ' 4. Recuperamos el literal de éxito ("Creado correctamente")
-                Dim txtExito As String = resManager.GetString("CreadoCorrectamente")
-                If String.IsNullOrEmpty(txtExito) Then txtExito = "XCreated correctly"
+            Dim tituloImportar As String = resManager.GetString("TituloImportarPeriodico")
+            If String.IsNullOrEmpty(tituloImportar) Then
+                tituloImportar = "Importación de Apuntes Periódicos"
+            End If
 
-                Dim importeFormateado As String = ConvertirDecimalSeguro(vImporte).ToString("N2")
+            Dim msgConfirmacion As String = preguntaImportar & ": " & vbNewLine & vbNewLine &
+                                            vDate1.ToShortDateString() & "      " &
+                                            codigoTraducidoMsg.ToUpper() & " - " & descTraducidaMsg & "      " &
+                                            importeFormateado
 
-                ' Montamos la cadena de texto elástica impecable
-                Dim msgCompleto As String = vDate1.ToShortDateString() & vbNewLine &
-                                            codigoTraducidoMsg.ToUpper() & "     " & descTraducidaMsg.ToUpper() & "     " & importeFormateado & vbNewLine &
-                                            txtExito
+            Dim respuesta As DialogResult = MessageBox.Show(msgConfirmacion, tituloImportar, MessageBoxButtons.YesNo, MessageBoxIcon.Question)
 
-                ' Lanzamos tu cuadro informativo oficial unificado
-                MsgBox(msgCompleto, MsgBoxStyle.Information, resManager.GetString("Aviso"))
-
-                ' B. EXTIRPACIÓN DEL VENCIMIENTO YA PROCESADO EN LA TABLA APUPER (Tu lógica impecable)
-                cmdMdb1cr.CommandText = "DELETE FROM apuper WHERE CodigoAPP = ?"
+            ' 4. SOLO si el usuario pulsa SÍ, insertamos en apuntes y borramos de apuper
+            If respuesta = DialogResult.Yes Then
+                vAñadirSql = "INSERT INTO apuntes (FechaAPU, ConceptoAPU, DescripcionAPU, ImporteAPU, EjercicioAPU, NotasAPU, CuentaAPU) VALUES (?, ?, ?, ?, ?, ?, ?)"
+                cmdMdb1cr.CommandText = vAñadirSql
                 cmdMdb1cr.Parameters.Clear()
-                cmdMdb1cr.Parameters.Add("@cod", OleDbType.Integer).Value = vCodigo
-                cmdMdb1cr.ExecuteNonQuery()
 
-            Catch ex As Exception
-                MsgBox(resManager.GetString("ErrorApuntePeriodico") & ": " & ex.Message, MsgBoxStyle.Critical)
-            End Try
+                cmdMdb1cr.Parameters.AddWithValue("@FechaAPU", vDate1.Date)
+                cmdMdb1cr.Parameters.AddWithValue("@ConceptoAPU", idConcepto)
+                cmdMdb1cr.Parameters.AddWithValue("@DescripcionAPU", vDescripcion.Trim())
+
+                Dim paramImp As OleDb.OleDbParameter = cmdMdb1cr.Parameters.Add("@ImporteAPU", OleDb.OleDbType.Currency)
+                paramImp.Value = Math.Round(ConvertirDecimalSeguro(vImporte), 2)
+
+                ' 🎯 Guardamos siempre el año real de la fecha del apunte
+                cmdMdb1cr.Parameters.AddWithValue("@EjercicioAPU", vDate1.Year)
+                cmdMdb1cr.Parameters.AddWithValue("@NotasAPU", vNotas.Trim())
+                cmdMdb1cr.Parameters.AddWithValue("@CuentaAPU", vCuenta.Trim())
+
+                Try
+                    cmdMdb1cr.ExecuteNonQuery()
+
+                    ' Marcamos si el apunte pertenecía a un ejercicio anterior al activo
+                    If vDate1.Year < CInt(vAñoEjercicio) Then
+                        huboApunteEjercicioAnterior = True
+                    End If
+
+                    ' Extirpación del vencimiento ya procesado en apuper
+                    cmdMdb1cr.CommandText = "DELETE FROM apuper WHERE CodigoAPP = ?"
+                    cmdMdb1cr.Parameters.Clear()
+                    cmdMdb1cr.Parameters.Add("@cod", OleDbType.Integer).Value = vCodigo
+                    cmdMdb1cr.ExecuteNonQuery()
+
+                Catch ex As Exception
+                    MsgBox(resManager.GetString("ErrorApuntePeriodico") & ": " & ex.Message, MsgBoxStyle.Critical)
+                End Try
+            End If
         Next
+
+        ' 🔔 Aviso único al terminar el bucle si se incorporó algún movimiento de un ejercicio anterior
+        If huboApunteEjercicioAnterior Then
+            Dim msgAvisoSaldo As String = resManager.GetString("AvisoSaldoEjercicioAnterior")
+            If String.IsNullOrEmpty(msgAvisoSaldo) Then
+                msgAvisoSaldo = "Se han incorporado apuntes correspondientes a un ejercicio anterior." & vbNewLine &
+                                "Recuerde revisar o actualizar los saldos iniciales del ejercicio actual si es necesario." & vbNewLine &
+                                "Puede hacerlo saliendo y volviendo a entrar al programa."
+            End If
+            MessageBox.Show(msgAvisoSaldo, resManager.GetString("Aviso"), MessageBoxButtons.OK, MessageBoxIcon.Information)
+        End If
         ActualizarTextosFormulario(Me)
         RefrescarMenus()
 
@@ -2649,6 +2668,22 @@ Public Class Principal
             ' Salvavidas por si el PC tuviera la tienda deshabilitada
             MsgBox("No se pudo abrir la Microsoft Store: " & ex.Message, MsgBoxStyle.Exclamation)
         End Try
+    End Sub
+
+    Private Sub AnálisisGastosToolStripMenuItem_Click(sender As Object, e As EventArgs) Handles AnálisisGastosToolStripMenuItem.Click
+        TsLabelFormulario.Text = If(resManager.GetString("AnalisisGastos"), "Analisis Gastos")
+        ' Comprobamos si existe un identificador asociado.
+        If ((frmAnalisisGastos Is Nothing) OrElse (Not frmAnalisisGastos.IsHandleCreated)) Then
+            frmAnalisisGastos = New AnalisisGastos
+        End If
+        ' 3. Forzar la traducción y el tamaño correcto antes de medir la ventana
+        ActualizarTextosFormulario(frmAnalisisGastos)
+        ' Llamamos al formulario de manera modal.
+        frmAnalisisGastos.ShowDialog()
+        'MessageBox.Show("Se ha cerrado el formulario.")
+        ' Destruimos el formulario.
+        frmAnalisisGastos.Dispose()
+        Me.TsLabelFormulario.Text = resManager.GetString("Usuario") & ": " & txtAvisoBdActiva.Trim() & " " & rmse.GetString("MsgEspera")
     End Sub
 
     Private Sub CambiarColorBarraMenu()

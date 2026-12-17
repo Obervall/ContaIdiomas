@@ -59,6 +59,7 @@ Module Funciones
     Public frmGraficosSoloConceptos As New GraficosSoloConceptos
 	Public frmFiltroEvolutivo As New FiltroEvolutivo
 	Public frmCabecera As New Cabecera
+	Public frmAnalisisGastos As New AnalisisGastos
 
 	Public backup As New SaveFileDialog
     Public restore As New OpenFileDialog
@@ -72,8 +73,8 @@ Module Funciones
     Public vValor, vIngresos, vGastos, vSaldo, vSaldoCuentas, vSaldoMes As Double
     Public i, vFila1, vFila2, vFila, vFilaActual, filaActual, vregData1, vAñoActual, vAñoEjercicio As Integer
     Public vCerrar, vGrafico, vGraficoSolo, vNumeros, vNotas, vPathExportar, vConcepto As String
-	Public vDescripcionAPU, vNotasAPU, vConceptoAPU As String
-	Public txtAvisoBdActiva As String = ""
+    Public vDescripcionAPU, vNotasAPU, vConceptoAPU, codigoEnEspañol As String
+    Public txtAvisoBdActiva As String = ""
 	Public vActivado, vAviso As Boolean
 
     Public vOrdenadoPorFechasAPU, vOrdenadoPorConceptosAPU, vOrdenadoPorImportesAPU, vOrdenadoPorDescripcionAPU, vOrdenadoPorNotasAPU As Integer
@@ -207,9 +208,9 @@ Module Funciones
                     conexion1.Open()
                     If conexion1.State <> 0 Then
 						vregData1 = 1
-						' Paraañadir el campo NaturalezaCON en la tabla conceptos si no existe.
-						' Para ello, llamamos a la función que verifica y actualiza el esquema de la base de datos
-						VerificarYActualizarEsquemaBD()
+                        ' Paraañadir el campo ClasificacionCON en la tabla conceptos si no existe.
+                        ' Para ello, llamamos a la función que verifica y actualiza el esquema de la base de datos
+                        VerificarYActualizarEsquemaBD()
                     End If
                     ':::Si se estableció conexión correctamente dirá "Conectado"
                     'MessageBox.Show("Se ha conectado a " & conexion1.ConnectionString)
@@ -617,16 +618,19 @@ Module Funciones
                 .Columns(1).DefaultCellStyle.ForeColor = System.Drawing.Color.DarkBlue
                 .Columns(2).DefaultCellStyle.ForeColor = System.Drawing.Color.DarkBlue
                 .Columns(3).DefaultCellStyle.ForeColor = System.Drawing.Color.DarkBlue
+                .Columns(4).DefaultCellStyle.ForeColor = System.Drawing.Color.DarkBlue
                 .Columns(0).Width = 100
                 .Columns(0).HeaderText = resManager.GetString("Tipo") ' My.Resources.Recursos.Tipo
                 .Columns(1).Width = 200
                 .Columns(1).HeaderText = resManager.GetString("Concepto") ' My.Resources.Recursos.Concepto
-                .Columns(2).Width = 225
+                .Columns(2).Width = 200
                 .Columns(2).HeaderText = resManager.GetString("Descripcion") ' My.Resources.Recursos.Descripcion
-                ' --- NUEVO: Hacemos que la columna 3 rellene el espacio restante del Grid ---
-                .Columns(3).AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill
-                .Columns(3).HeaderText = resManager.GetString("Notas")
-                .Columns(4).Visible = False ' Oculta IdConceptoCON por completo
+                .Columns(3).Width = 150
+                .Columns(3).HeaderText = If(frmNuevoConceptoContable.rmse.GetString("LblClasificacion.Text"), "Clasificación").TrimEnd(":"c).Trim() ' My.Resources.Recursos.Clasificacion
+                ' --- NUEVO: Hacemos que la columna 4 rellene el espacio restante del Grid ---
+                .Columns(4).AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill
+                .Columns(4).HeaderText = resManager.GetString("Notas")
+                .Columns(5).Visible = False ' Oculta IdConceptoCON por completo
                 Dim vNumRegistros As String = frmConceptosContables.DgvConceptos.Rows.Count.ToString
                 frmConceptosContables.TxtNumRegistros.Text = vNumRegistros
                 If frmConceptosContables.BtnFiltroTipoConcepto.Enabled = False Then
@@ -1494,6 +1498,7 @@ Module Funciones
             combo.Items.Add(If(resManager.GetString("ClasificacionEsencial"), "Esencial").ToUpper()) ' Posición 0 -> ESENCIAL
             combo.Items.Add(If(resManager.GetString("ClasificacionOpcional"), "Opcional").ToUpper()) ' Posición 1 -> OPCIONAL
             combo.Items.Add(If(resManager.GetString("ClasificacionDeuda"), "Deuda").ToUpper())       ' Posición 2 -> DEUDA
+            combo.Items.Add(If(resManager.GetString("ClasificacionAhorro"), "Ahorro").ToUpper())       ' Posición 3 -> AHORRO
             ' Restauramos la posición del usuario de forma segura
             If posicionActual >= 0 AndAlso posicionActual < combo.Items.Count Then
                 combo.SelectedIndex = posicionActual
@@ -3662,7 +3667,7 @@ Module Funciones
             If conexion1.State = ConnectionState.Closed Then conexion1.Open()
 
             ' 1. Consultamos el esquema de columnas de la tabla "conceptos"
-            Dim restricciones() As Object = {Nothing, Nothing, "conceptos", "NaturalezaCON"}
+            Dim restricciones() As Object = {Nothing, Nothing, "conceptos", "ClasificacionCON"}
             Dim tablaEsquema As DataTable = conexion1.GetOleDbSchemaTable(OleDbSchemaGuid.Columns, restricciones)
 
             ' 2. Si no devuelve filas, la columna aún no existe en la BD de este usuario
@@ -3670,12 +3675,12 @@ Module Funciones
                 Using cmdAlter As New OleDbCommand()
                     cmdAlter.Connection = conexion1
 
-                    ' Creamos la columna numérica (0 = Ingreso/No aplica, 1 = Imprescindible, 2 = Prescindible, 3 = Deuda/Ahorro)
-                    cmdAlter.CommandText = "ALTER TABLE conceptos ADD COLUMN NaturalezaCON INTEGER"
+                    ' Creamos la columna numérica (0 = Ingreso/No aplica, 1 = Imprescindible, 2 = Prescindible, 3 = Deuda, 4 = Ahorro)
+                    cmdAlter.CommandText = "ALTER TABLE conceptos ADD COLUMN ClasificacionCON INTEGER"
                     cmdAlter.ExecuteNonQuery()
 
-                    ' Inicializamos en una sola sentencia: 0 si TipoCON es INGRESO, 1 en el resto (GASTO)
-                    cmdAlter.CommandText = "UPDATE conceptos SET NaturalezaCON = IIf(UCase(Trim(TipoCON)) = 'INGRESO', 0, 1)"
+                    ' Inicializamos en una sola sentencia: 0 si TipoCON es INGRESO o ESPECIAL, 1 en el resto (GASTO)
+                    cmdAlter.CommandText = "UPDATE conceptos SET ClasificacionCON = IIf(UCase(Trim(TipoCON)) = 'INGRESO' OR UCase(Trim(TipoCON)) = 'ESPECIAL', 0, 1)"
                     cmdAlter.ExecuteNonQuery()
                 End Using
             End If
@@ -3683,6 +3688,13 @@ Module Funciones
             MessageBox.Show("Aviso al actualizar estructura de conceptos: " & ex.Message, "ContaHogar 3.0", MessageBoxButtons.OK, MessageBoxIcon.Warning)
         End Try
     End Sub
-
+    Public Function ObtenerIndiceColumnaGrid(dgv As DataGridView, nombreCampoBD As String) As Integer
+        For Each col As DataGridViewColumn In dgv.Columns
+            If col.DataPropertyName.Equals(nombreCampoBD, StringComparison.OrdinalIgnoreCase) Then
+                Return col.Index
+            End If
+        Next
+        Return -1
+    End Function
 
 End Module

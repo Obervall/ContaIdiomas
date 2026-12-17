@@ -167,4 +167,22 @@ Pueden ser Números (1,2,3,4..) o Letras
   <data name="MsgDatosNombre" xml:space="preserve">
     <value>NO hay Datos en Nombre...</value>
   </data>
+  <data name="LblClasificacion.Text" xml:space="preserve">
+    <value>Clasificación:</value>
+  </data>
+  <data name="CmbClasificacion.Items" xml:space="preserve">
+    <value>ESENCIAL</value>
+  </data>
+  <data name="CmbClasificacion.Items1" xml:space="preserve">
+    <value>OPCIONAL</value>
+  </data>
+  <data name="CmbClasificacion.Items2" xml:space="preserve">
+    <value>DEUDA</value>
+  </data>
+  <data name="CmbClasificacion.Items3" xml:space="preserve">
+    <value>AHORRO</value>
+  </data>
+  <data name="SeleccionarClasificacion" xml:space="preserve">
+    <value>Seleccionar la Clasificación del Concepto Contable</value>
+  </data>
 </root>

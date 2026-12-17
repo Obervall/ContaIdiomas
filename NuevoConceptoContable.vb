@@ -4,7 +4,7 @@ Imports System.Windows.Forms
 Public Class NuevoConceptoContable
     Private dtConceptosMemoria As New DataTable()
     Public vtipoSql, vtipoGrid, vConcepto, tipoSql, vTxtNombre, vTxtDescripcion, vTxtTipo, vTxtNotas As String
-    Public TL(4) As ToolTip
+    Public TL(5) As ToolTip
     Public rmse As New System.ComponentModel.ComponentResourceManager(Me.GetType())
 
     Private Sub NuevoConceptoContable_Load(sender As Object, e As EventArgs) Handles MyBase.Load
@@ -20,9 +20,11 @@ Public Class NuevoConceptoContable
         TL(3).SetToolTip(Me.TxtDescripcion, rmse.GetString("IntroducirDescripcion"))
         TL(4) = New ToolTip
         TL(4).SetToolTip(Me.TxtNombre, rmse.GetString("MsgNombre"))
+        TL(5) = New ToolTip
+        TL(5).SetToolTip(Me.CmbClasificacion, rmse.GetString("SeleccionarClasificacion"))
 
-		' 1. Configuramos primero el estilo del ComboBox
-		CmbTipoConcepto.DropDownStyle = ComboBoxStyle.DropDownList
+        ' 1. Configuramos primero el estilo del ComboBox
+        CmbTipoConcepto.DropDownStyle = ComboBoxStyle.DropDownList
 		CmbClasificacion.DropDownStyle = ComboBoxStyle.DropDownList
 
         ' 2. LLENAMOS EL COMBO PRIMERO (Así tendrá elementos antes de seleccionar el índice 0)
@@ -251,14 +253,18 @@ Public Class NuevoConceptoContable
             vTxtDescripcion = ApostrofePorAcentoAgudo(TxtDescripcion.Text)
             vTxtNotas = TxtNota.Text
 
-            ' 3. Guardado multiidioma del tipo (Inamovible en la BD como GASTO o INGRESO)
-            If CmbTipoConcepto.SelectedIndex = 0 Then
-                vTxtTipo = "GASTO"
-            ElseIf CmbTipoConcepto.SelectedIndex = 1 Then
-                vTxtTipo = "INGRESO"
-            Else
-                vTxtTipo = CmbTipoConcepto.Text ' Respaldo en caso de que cambies el orden
-            End If
+			' 3. Guardado multiidioma del tipo (Inamovible en la BD como GASTO o INGRESO)
+			If CmbTipoConcepto.SelectedIndex = 0 Then
+				vTxtTipo = "GASTO"
+			ElseIf CmbTipoConcepto.SelectedIndex = 1 Then
+				vTxtTipo = "INGRESO"
+			Else
+				vTxtTipo = CmbTipoConcepto.Text ' Respaldo en caso de que cambies el orden
+			End If
+
+            Dim vClasificacion As Integer
+
+            vClasificacion = CmbClasificacion.SelectedIndex + 1 ' Guardamos el índice seleccionado (0, 1, 2, etc.)
 
             ' =========================================================================
             ' NUEVO: CALCULAR EL SIGUIENTE ID DISPONIBLE (MAX + 1)
@@ -277,7 +283,7 @@ Public Class NuevoConceptoContable
             ' =========================================================================
 
             ' 4. INSERCIÓN TOTALMENTE PARAMETRIZADA Y SEGURA (¡Añadimos el ID!)
-            vtipoSql = "INSERT INTO conceptos (IdConceptoCON, CodigoCON, DescripcionCON, TipoCON, NotasCON) VALUES (?, ?, ?, ?, ?)"
+            vtipoSql = "INSERT INTO conceptos (IdConceptoCON, CodigoCON, DescripcionCON, TipoCON, NotasCON, ClasificacionCON) VALUES (?, ?, ?, ?, ?, ?)"
             cmdMdb1cr.CommandText = vtipoSql
 
             ' Limpiamos y asignamos los parámetros en el orden ESTRICTO del SQL
@@ -286,8 +292,8 @@ Public Class NuevoConceptoContable
             cmdMdb1cr.Parameters.AddWithValue("@CodigoCON", codigoEstableBD)
             cmdMdb1cr.Parameters.AddWithValue("@DescripcionCON", vTxtDescripcion.Trim())
             cmdMdb1cr.Parameters.AddWithValue("@TipoCON", vTxtTipo.Trim())
-            cmdMdb1cr.Parameters.AddWithValue("@NotasCON", vTxtNotas.Trim())
-
+			cmdMdb1cr.Parameters.AddWithValue("@NotasCON", vTxtNotas.Trim())
+            cmdMdb1cr.Parameters.AddWithValue("@ClasificacionCON", vClasificacion)
             Try
                 cmdMdb1cr.ExecuteNonQuery()
 

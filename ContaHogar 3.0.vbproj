@@ -206,6 +206,12 @@
     <Compile Include="AcercaDe.vb">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Include="AnalisisGastos.Designer.vb">
+      <DependentUpon>AnalisisGastos.vb</DependentUpon>
+    </Compile>
+    <Compile Include="AnalisisGastos.vb">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Include="ApuntesPeriodicos.Designer.vb">
       <DependentUpon>ApuntesPeriodicos.vb</DependentUpon>
     </Compile>
@@ -773,6 +779,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="AcercaDe.resx">
       <DependentUpon>AcercaDe.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AnalisisGastos.resx">
+      <DependentUpon>AnalisisGastos.vb</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="AprendizajeBancario.ca-ES.resx">
       <DependentUpon>AprendizajeBancario.vb</DependentUpon>

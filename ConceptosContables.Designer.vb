@@ -51,12 +51,17 @@ Partial Class ConceptosContables
 		Me.PrintDocument1 = New System.Drawing.Printing.PrintDocument()
 		Me.PrintPreviewDialog1 = New System.Windows.Forms.PrintPreviewDialog()
 		Me.LblConceptos = New System.Windows.Forms.Label()
+		Me.GroupBox5 = New System.Windows.Forms.GroupBox()
+		Me.BtnSinFiltroClasificacion = New System.Windows.Forms.Button()
+		Me.BtnFiltroClasificacion = New System.Windows.Forms.Button()
+		Me.CmbClasificacion = New System.Windows.Forms.ComboBox()
 		Me.GroupBox1.SuspendLayout()
 		Me.GroupBox2.SuspendLayout()
 		Me.GroupBox3.SuspendLayout()
 		Me.GroupBox4.SuspendLayout()
 		CType(Me.DgvConceptos, System.ComponentModel.ISupportInitialize).BeginInit()
 		Me.GroupBox8.SuspendLayout()
+		Me.GroupBox5.SuspendLayout()
 		Me.SuspendLayout()
 		'
 		'GroupBox1
@@ -242,10 +247,40 @@ Partial Class ConceptosContables
 		resources.ApplyResources(Me.LblConceptos, "LblConceptos")
 		Me.LblConceptos.Name = "LblConceptos"
 		'
+		'GroupBox5
+		'
+		Me.GroupBox5.Controls.Add(Me.BtnSinFiltroClasificacion)
+		Me.GroupBox5.Controls.Add(Me.BtnFiltroClasificacion)
+		Me.GroupBox5.Controls.Add(Me.CmbClasificacion)
+		resources.ApplyResources(Me.GroupBox5, "GroupBox5")
+		Me.GroupBox5.Name = "GroupBox5"
+		Me.GroupBox5.TabStop = False
+		'
+		'BtnSinFiltroClasificacion
+		'
+		resources.ApplyResources(Me.BtnSinFiltroClasificacion, "BtnSinFiltroClasificacion")
+		Me.BtnSinFiltroClasificacion.Name = "BtnSinFiltroClasificacion"
+		Me.BtnSinFiltroClasificacion.UseVisualStyleBackColor = True
+		'
+		'BtnFiltroClasificacion
+		'
+		resources.ApplyResources(Me.BtnFiltroClasificacion, "BtnFiltroClasificacion")
+		Me.BtnFiltroClasificacion.Name = "BtnFiltroClasificacion"
+		Me.BtnFiltroClasificacion.UseVisualStyleBackColor = True
+		'
+		'CmbClasificacion
+		'
+		Me.CmbClasificacion.AutoCompleteMode = System.Windows.Forms.AutoCompleteMode.Suggest
+		Me.CmbClasificacion.AutoCompleteSource = System.Windows.Forms.AutoCompleteSource.ListItems
+		Me.CmbClasificacion.FormattingEnabled = True
+		resources.ApplyResources(Me.CmbClasificacion, "CmbClasificacion")
+		Me.CmbClasificacion.Name = "CmbClasificacion"
+		'
 		'ConceptosContables
 		'
 		resources.ApplyResources(Me, "$this")
 		Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
+		Me.Controls.Add(Me.GroupBox5)
 		Me.Controls.Add(Me.LblConceptos)
 		Me.Controls.Add(Me.GroupBox8)
 		Me.Controls.Add(Me.DgvConceptos)
@@ -265,6 +300,7 @@ Partial Class ConceptosContables
 		Me.GroupBox4.ResumeLayout(False)
 		CType(Me.DgvConceptos, System.ComponentModel.ISupportInitialize).EndInit()
 		Me.GroupBox8.ResumeLayout(False)
+		Me.GroupBox5.ResumeLayout(False)
 		Me.ResumeLayout(False)
 		Me.PerformLayout()
 
@@ -298,4 +334,8 @@ Partial Class ConceptosContables
     Friend WithEvents PrintDocument1 As Drawing.Printing.PrintDocument
     Friend WithEvents PrintPreviewDialog1 As Windows.Forms.PrintPreviewDialog
     Friend WithEvents LblConceptos As Windows.Forms.Label
+	Friend WithEvents GroupBox5 As Windows.Forms.GroupBox
+	Friend WithEvents BtnSinFiltroClasificacion As Windows.Forms.Button
+	Friend WithEvents BtnFiltroClasificacion As Windows.Forms.Button
+	Friend WithEvents CmbClasificacion As Windows.Forms.ComboBox
 End Class

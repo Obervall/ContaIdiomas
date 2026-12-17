@@ -155,6 +155,8 @@ Partial Class Principal
 		Me.ButtonActualizar = New System.Windows.Forms.Button()
 		Me.PictureBox1 = New System.Windows.Forms.PictureBox()
 		Me.BtnStore = New System.Windows.Forms.Button()
+		Me.AnálisisGastosToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
+		Me.ToolStripSeparator7 = New System.Windows.Forms.ToolStripSeparator()
 		Me.BarraDeMenu.SuspendLayout()
 		Me.BarraDeEstado.SuspendLayout()
 		Me.BarraDeHerramientas.SuspendLayout()
@@ -296,7 +298,7 @@ Partial Class Principal
 		'
 		'InformesToolStripMenuItem
 		'
-		Me.InformesToolStripMenuItem.DropDownItems.AddRange(New System.Windows.Forms.ToolStripItem() {Me.ListadosDeApuntesToolStripMenuItem, Me.ListadosDeApuntesPeriodicosToolStripMenuItem, Me.ToolStripSeparator4, Me.GráficosDeIngresosPorConceptoToolStripMenuItem, Me.GráficosDeGastosPorConceptoToolStripMenuItem, Me.ToolStripSeparator2, Me.MnuEvolucionCuentas, Me.MnuEvolucionConceptos})
+		Me.InformesToolStripMenuItem.DropDownItems.AddRange(New System.Windows.Forms.ToolStripItem() {Me.ListadosDeApuntesToolStripMenuItem, Me.ListadosDeApuntesPeriodicosToolStripMenuItem, Me.ToolStripSeparator4, Me.GráficosDeIngresosPorConceptoToolStripMenuItem, Me.GráficosDeGastosPorConceptoToolStripMenuItem, Me.ToolStripSeparator2, Me.MnuEvolucionCuentas, Me.MnuEvolucionConceptos, Me.ToolStripSeparator7, Me.AnálisisGastosToolStripMenuItem})
 		Me.InformesToolStripMenuItem.Name = "InformesToolStripMenuItem"
 		resources.ApplyResources(Me.InformesToolStripMenuItem, "InformesToolStripMenuItem")
 		'
@@ -882,6 +884,16 @@ Partial Class Principal
 		Me.BtnStore.Name = "BtnStore"
 		Me.BtnStore.UseVisualStyleBackColor = True
 		'
+		'AnálisisGastosToolStripMenuItem
+		'
+		resources.ApplyResources(Me.AnálisisGastosToolStripMenuItem, "AnálisisGastosToolStripMenuItem")
+		Me.AnálisisGastosToolStripMenuItem.Name = "AnálisisGastosToolStripMenuItem"
+		'
+		'ToolStripSeparator7
+		'
+		Me.ToolStripSeparator7.Name = "ToolStripSeparator7"
+		resources.ApplyResources(Me.ToolStripSeparator7, "ToolStripSeparator7")
+		'
 		'Principal
 		'
 		Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.None
@@ -1039,4 +1051,6 @@ Partial Class Principal
 	Friend WithEvents SoloGastosOrdenadoPorNotasToolStripMenuItem1 As Windows.Forms.ToolStripMenuItem
 	Friend WithEvents SoloGastosOrdenadoPorConceptosToolStripMenuItem As Windows.Forms.ToolStripMenuItem
 	Friend WithEvents OrdenadoPorDescripciónToolStripMenuItem As Windows.Forms.ToolStripMenuItem
+	Friend WithEvents ToolStripSeparator7 As Windows.Forms.ToolStripSeparator
+	Friend WithEvents AnálisisGastosToolStripMenuItem As Windows.Forms.ToolStripMenuItem
 End Class

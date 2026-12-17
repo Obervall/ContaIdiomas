@@ -1214,4 +1214,27 @@ Entrez un autre.</value>
   <data name="SoloConNotas" xml:space="preserve">
     <value>Avec notes uniquement</value>
   </data>
+  <data name="PreguntaImportarPeriodico" xml:space="preserve">
+    <value>Voulez-vous importer l’entrée suivante dans la base de données ?</value>
+  </data>
+  <data name="TituloImportarPeriodico" xml:space="preserve">
+    <value>Importation de notes périodiques</value>
+  </data>
+  <data name="AvisoSaldoEjercicioAnterior" xml:space="preserve">
+    <value>Des notes correspondant à une année précédente ont été ajoutées. 
+N’oubliez pas de revoir ou de mettre à jour les soldes d’ouverture pour l’exercice en cours si nécessaire. 
+Vous pouvez le faire en quittant et en rentrant dans le programme.</value>
+  </data>
+  <data name="ClasificacionEsencial" xml:space="preserve">
+    <value>ESSENTIEL</value>
+  </data>
+  <data name="ClasificacionOpcional" xml:space="preserve">
+    <value>OPTIONNEL</value>
+  </data>
+  <data name="ClasificacionDeuda" xml:space="preserve">
+    <value>DETTE</value>
+  </data>
+  <data name="ClasificacionAhorro" xml:space="preserve">
+    <value>ÉCONOMIES</value>
+  </data>
 </root>

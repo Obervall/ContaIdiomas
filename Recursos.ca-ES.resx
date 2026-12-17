@@ -1214,4 +1214,27 @@ Introdueix-ne un altre.</value>
   <data name="SoloConNotas" xml:space="preserve">
     <value>Només amb notes</value>
   </data>
+  <data name="PreguntaImportarPeriodico" xml:space="preserve">
+    <value>Voleu importar la següent entrada a la base de dades?</value>
+  </data>
+  <data name="TituloImportarPeriodico" xml:space="preserve">
+    <value>Importació de notes periòdiques</value>
+  </data>
+  <data name="AvisoSaldoEjercicioAnterior" xml:space="preserve">
+    <value>S'han afegit notes corresponents a un any anterior. 
+Recordeu revisar o actualitzar els saldos d'obertura de l'any fiscal actual si cal. 
+Pots fer-ho sortint i tornant a entrar al programa.</value>
+  </data>
+  <data name="ClasificacionEsencial" xml:space="preserve">
+    <value>ESSENCIAL</value>
+  </data>
+  <data name="ClasificacionOpcional" xml:space="preserve">
+    <value>OPCIONAL</value>
+  </data>
+  <data name="ClasificacionDeuda" xml:space="preserve">
+    <value>DEUTE</value>
+  </data>
+  <data name="ClasificacionAhorro" xml:space="preserve">
+    <value>ESTALVIS</value>
+  </data>
 </root>

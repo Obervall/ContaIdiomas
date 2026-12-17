@@ -174,4 +174,7 @@
   <data name="Desc_SALDO" xml:space="preserve">
     <value>Concepte de sistema per al Saldo Inicial</value>
   </data>
+  <data name="GroupBox5.Text" xml:space="preserve">
+    <value>Classificació</value>
+  </data>
 </root>

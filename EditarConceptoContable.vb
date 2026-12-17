@@ -1,13 +1,15 @@
-﻿Imports System.Windows.Forms
+﻿Imports System.Data
+Imports System.Windows.Forms
 
 Public Class EditarConceptoContable
 
     Public vtipoSql, vtipoGrid, vConcepto, tipoSql, vTxtNombre, vTxtDescripcion, vTxtNotas As String
     Public filaActual As Integer
-    Public TL(2) As ToolTip
+    Public TL(4) As ToolTip
     Public rmse As New System.ComponentModel.ComponentResourceManager(Me.GetType())
 
     Private Sub EditarConceptoContable_Load(sender As Object, e As EventArgs) Handles MyBase.Load
+
         Me.KeyPreview = True
 
         TL(0) = New ToolTip
@@ -16,62 +18,110 @@ Public Class EditarConceptoContable
         TL(1).SetToolTip(Me.BtnCancelar, resManager.GetString("ToolTipCancelar"))
         TL(2) = New ToolTip
         TL(2).SetToolTip(Me.TxtDescripcion, rmse.GetString("ToolTipDescripcion"))
+        TL(3) = New ToolTip
+        TL(3).SetToolTip(Me.CmbClasificacion, frmNuevoConceptoContable.rmse.GetString("SeleccionarClasificacion"))
+        TL(4) = New ToolTip
+        TL(4).SetToolTip(Me.TxtNombre, frmNuevoConceptoContable.rmse.GetString("MsgNombre"))
 
-        ' 1. Capturar datos actuales del Grid
+        ' 1. Capturar datos actuales del Grid buscando por el campo real (DataPropertyName)
         filaActual = frmConceptosContables.DgvConceptos.CurrentRow.Index
+        Dim filaGrid As DataGridViewRow = frmConceptosContables.DgvConceptos.Rows(filaActual)
 
-        Dim tipoTextoGrid As String = frmConceptosContables.DgvConceptos.Rows(filaActual).Cells(0).Value.ToString().Trim().ToUpper()
-        TxtNombre.Text = frmConceptosContables.DgvConceptos.Rows(filaActual).Cells(1).Value.ToString()
-        TxtDescripcion.Text = frmConceptosContables.DgvConceptos.Rows(filaActual).Cells(2).Value.ToString()
-        TxtNota.Text = frmConceptosContables.DgvConceptos.Rows(filaActual).Cells(3).Value.ToString()
+        Dim idxTipo As Integer = ObtenerIndiceColumnaGrid(frmConceptosContables.DgvConceptos, "TipoCON")
+        Dim idxCodigo As Integer = ObtenerIndiceColumnaGrid(frmConceptosContables.DgvConceptos, "CodigoCON")
+        Dim idxDesc As Integer = ObtenerIndiceColumnaGrid(frmConceptosContables.DgvConceptos, "DescripcionCON")
+        Dim idxNat As Integer = ObtenerIndiceColumnaGrid(frmConceptosContables.DgvConceptos, "ClasificacionCON")
+        Dim idxNotas As Integer = ObtenerIndiceColumnaGrid(frmConceptosContables.DgvConceptos, "NotasCON")
+
+        Dim tipoTextoGrid As String = If(filaGrid.Cells(idxTipo).Value, "").ToString().Trim().ToUpper()
+        TxtNombre.Text = If(filaGrid.Cells(idxCodigo).Value, "").ToString()
+        TxtDescripcion.Text = If(filaGrid.Cells(idxDesc).Value, "").ToString()
+        TxtNota.Text = If(idxNotas >= 0 AndAlso filaGrid.Cells(idxNotas).Value IsNot Nothing, filaGrid.Cells(idxNotas).Value.ToString(), "")
+
+        ' Llenamos el combo de Clasificación en el idioma activo y cargamos su valor actual
+        CmbClasificacion.DropDownStyle = ComboBoxStyle.DropDownList
+        ActualizarIdiomaComboClasificacion(CmbClasificacion)
+
+        Dim valorNaturaleza As Integer = 0
+        If idxNat >= 0 AndAlso filaGrid.Cells(idxNat).Value IsNot Nothing Then
+            Integer.TryParse(filaGrid.Cells(idxNat).Value.ToString(), valorNaturaleza)
+        End If
 
         ' ======================================================================
         ' 2. SINCRONIZAR EL TEXTBOX Y DETERMINAR EL TIPO ORIGINAL (BD)
         ' ======================================================================
         Dim tipoOriginalBD As String
         Dim textoEspecialRecurso As String = resManager.GetString("Tipo_Especial").Trim().ToUpper()
+        Dim textoGastoRecurso As String = resManager.GetString("Tipo_Gasto").Trim().ToUpper()
 
         If tipoTextoGrid = textoEspecialRecurso Then
-            TxtTipoConcepto.Text = tipoTextoGrid ' Muestra "SPECIAL", "SPÉCIAL", etc.
+            TxtTipoConcepto.Text = tipoTextoGrid
             tipoOriginalBD = "ESPECIAL"
+        ElseIf tipoTextoGrid = textoGastoRecurso OrElse tipoTextoGrid = "GASTO" Then
+            TxtTipoConcepto.Text = tipoTextoGrid
+            tipoOriginalBD = "GASTO"
         Else
-            ' Respaldo de seguridad general
             TxtTipoConcepto.Text = tipoTextoGrid
             tipoOriginalBD = tipoTextoGrid
         End If
+
+        ' Posicionamos el combo según el valor numérico guardado (1..4 -> índice 0..3)
+        If tipoOriginalBD = "GASTO" AndAlso valorNaturaleza >= 1 AndAlso valorNaturaleza <= 4 Then
+            CmbClasificacion.SelectedIndex = valorNaturaleza - 1
+        ElseIf tipoOriginalBD = "GASTO" Then
+            CmbClasificacion.SelectedIndex = 0
+        Else
+            CmbClasificacion.SelectedIndex = -1
+        End If
+
+        ' Comprobamos si es un concepto protegido del sistema
+        Dim textoValidarLimpio As String = codigoEnEspañol.Replace("_", "").Replace(" ", "").Trim().ToUpper()
+        Dim esConceptoSistema As Boolean = ConceptosMuestraSistema.Contains(codigoEnEspañol) OrElse ConceptosMuestraSistema.Contains(textoValidarLimpio)
 
         ' ======================================================================
         ' 3. EVALUAR MODO (Editar o Eliminar) CON EXCEPCIÓN PARA "ESPECIAL"
         ' ======================================================================
         If vEditar = "SI" Then
-            'TxtNombre.Enabled = False
-            ' Si es del sistema (ESPECIAL), bloqueamos su edición de raíz
-            If tipoOriginalBD = "ESPECIAL" Then
+            If tipoOriginalBD = "ESPECIAL" OrElse (esConceptoSistema AndAlso tipoOriginalBD <> "GASTO") Then
+                ' Conceptos ESPECIALES o INGRESOS del sistema: bloqueo total
+                TxtNombre.Enabled = False
                 TxtDescripcion.Enabled = False
                 TxtNota.Enabled = False
+                CmbClasificacion.Enabled = False
                 BtnAceptar.Enabled = False
                 BtnEliminar.Enabled = False
-
-                ' Mostramos un aviso visual opcional en el formulario
                 LblEditando.Text = rmse.GetString("Concepto_No_Editable")
                 BtnCancelar.Select()
-            Else
-                ' Flujo normal para conceptos modificables del usuario
-                TxtNombre.Select()
+            ElseIf esConceptoSistema AndAlso tipoOriginalBD = "GASTO" Then
+                ' Conceptos de GASTO del sistema: protegemos texto/código pero permitimos cambiar Clasificación
+                TxtNombre.Enabled = False
+                TxtDescripcion.Enabled = False
+                TxtNota.Enabled = False
+                CmbClasificacion.Enabled = True
+                BtnAceptar.Enabled = True
                 BtnEliminar.Enabled = False
+                CmbClasificacion.Select()
+            Else
+                ' Conceptos creados por el usuario: edición completa
+                TxtNombre.Enabled = True
+                TxtDescripcion.Enabled = True
+                TxtNota.Enabled = True
+                CmbClasificacion.Enabled = (tipoOriginalBD = "GASTO")
+                BtnAceptar.Enabled = True
+                BtnEliminar.Enabled = False
+                TxtNombre.Select()
             End If
         Else
-            ' MODO ELIMINAR (Muestra los datos bloqueados listos para pulsar Eliminar)
+            ' MODO ELIMINAR (Todo bloqueado para confirmar el borrado)
             LblEditando.Text = rmse.GetString("LblEliminando")
             TxtNombre.Enabled = False
             TxtDescripcion.Enabled = False
             TxtNota.Enabled = False
+            CmbClasificacion.Enabled = False
             BtnAceptar.Enabled = False
 
-            ' Si el tipo es ESPECIAL, el botón de eliminar también se apaga por seguridad
             If tipoOriginalBD = "ESPECIAL" Then
                 BtnEliminar.Enabled = False
-                ' Mostramos un aviso visual opcional en el formulario
                 LblEditando.Text = rmse.GetString("Concepto_No_Editable")
                 BtnCancelar.Select()
             Else
@@ -110,44 +160,54 @@ Public Class EditarConceptoContable
     End Sub
 
     Private Sub BtnAceptar_Click(sender As Object, e As EventArgs) Handles BtnAceptar.Click
-        ' 1. Capturamos los textos de los cuadros del formulario
+        ' 1. Capturamos los textos y la clasificación numérica (1..4 si está habilitado, 0 si no)
         vTxtNombre = TxtNombre.Text.Trim()
         vTxtDescripcion = TxtDescripcion.Text.Trim()
         vTxtNotas = TxtNota.Text.Trim()
 
-        ' 2. OBTENER EL ID NUMÉRICO REAL DESDE EL GRID DE LA PANTALLA ANTERIOR
-        Dim idConceptoModificar As Integer
+        Dim valorClasificacion As Integer = 0
+        If CmbClasificacion.Enabled AndAlso CmbClasificacion.SelectedIndex >= 0 Then
+            valorClasificacion = CmbClasificacion.SelectedIndex + 1
+        End If
 
+        ' 2. OBTENER EL ID NUMÉRICO REAL BUSCANDO POR CAMPO (Inmune a cambios de orden de columnas)
+        Dim idConceptoModificar As Integer
         Try
             Dim filaActual As Integer = frmConceptosContables.DgvConceptos.CurrentRow.Index
-            ' Recuperamos el Id numérico de la fila seleccionada
-            idConceptoModificar = Convert.ToInt32(frmConceptosContables.DgvConceptos.Rows(filaActual).Cells(4).Value)
+            Dim idxId As Integer = ObtenerIndiceColumnaGrid(frmConceptosContables.DgvConceptos, "IdConceptoCON")
+            idConceptoModificar = Convert.ToInt32(frmConceptosContables.DgvConceptos.Rows(filaActual).Cells(idxId).Value)
         Catch ex As Exception
             MessageBox.Show(resManager.GetString("ErrorRecuperarID"), resManager.GetString("Error"), MessageBoxButtons.OK, MessageBoxIcon.Error)
             Exit Sub
         End Try
 
-        ' 3. CONFIGURAR EL UPDATE USANDO EL ID NUMÉRICO (Inmune a problemas de guiones)
-        ' Si además quieres permitir que se edite el NOMBRE del concepto y se guarde con guion, usa la línea de abajo comentada.
-        ' De momento, modificamos solo Descripción y Notas:
-        vtipoSql = "UPDATE conceptos SET CodigoCON = ?, DescripcionCON = ?, NotasCON = ? WHERE IdConceptoCON = ?"
-        cmdMdb1cr.CommandText = vtipoSql
-
-        ' En Access/OleDb el orden de los parámetros debe ser STABLE y EXACTO al del SQL
+        ' 3. CONFIGURAR EL UPDATE SEGÚN SI ES CONCEPTO DEL SISTEMA O DEL USUARIO
         cmdMdb1cr.Parameters.Clear()
-        cmdMdb1cr.Parameters.AddWithValue("@CodigoCON", vTxtNombre)
-        cmdMdb1cr.Parameters.AddWithValue("@DescripcionCON", vTxtDescripcion)
-        cmdMdb1cr.Parameters.AddWithValue("@NotasCON", vTxtNotas)
-        cmdMdb1cr.Parameters.AddWithValue("@IdConceptoCON", idConceptoModificar) ' Filtro WHERE
+
+        If Not TxtNombre.Enabled Then
+            ' Concepto protegido del sistema: actualizamos ÚNICAMENTE ClasificacionCON
+            ' (Evita sobrescribir CodigoCON/DescripcionCON con textos traducidos del grid)
+            vtipoSql = "UPDATE conceptos SET ClasificacionCON = ? WHERE IdConceptoCON = ?"
+            cmdMdb1cr.CommandText = vtipoSql
+            cmdMdb1cr.Parameters.Add("@ClasificacionCON", OleDb.OleDbType.Integer).Value = valorClasificacion
+            cmdMdb1cr.Parameters.Add("@IdConceptoCON", OleDb.OleDbType.Integer).Value = idConceptoModificar
+        Else
+            ' Concepto editable del usuario: actualizamos todos los campos
+            vtipoSql = "UPDATE conceptos SET CodigoCON = ?, DescripcionCON = ?, NotasCON = ?, ClasificacionCON = ? WHERE IdConceptoCON = ?"
+            cmdMdb1cr.CommandText = vtipoSql
+            cmdMdb1cr.Parameters.AddWithValue("@CodigoCON", vTxtNombre)
+            cmdMdb1cr.Parameters.AddWithValue("@DescripcionCON", vTxtDescripcion)
+            cmdMdb1cr.Parameters.AddWithValue("@NotasCON", vTxtNotas)
+            cmdMdb1cr.Parameters.Add("@ClasificacionCON", OleDb.OleDbType.Integer).Value = valorClasificacion
+            cmdMdb1cr.Parameters.Add("@IdConceptoCON", OleDb.OleDbType.Integer).Value = idConceptoModificar
+        End If
 
         Try
             Dim filasAfectadas As Integer = cmdMdb1cr.ExecuteNonQuery()
 
             If filasAfectadas > 0 Then
                 MessageBox.Show(resManager.GetString("ConceptoActualizado"), resManager.GetString("Mantenimiento"), MessageBoxButtons.OK, MessageBoxIcon.Information)
-                Me.Close() ' Éxito absoluto, cerramos ventana modal
-
-                Me.Close() ' Guardado con éxito, cierra la ventana modal
+                Me.Close()
             Else
                 MessageBox.Show(resManager.GetString("NoEncuentraRegistro"), resManager.GetString("Atencion"), MessageBoxButtons.OK, MessageBoxIcon.Warning)
             End If

@@ -24,6 +24,8 @@ Partial Class EditarConceptoContable
     Private Sub InitializeComponent()
 		Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(EditarConceptoContable))
 		Me.GroupBox1 = New System.Windows.Forms.GroupBox()
+		Me.Label1 = New System.Windows.Forms.Label()
+		Me.CmbClasificacion = New System.Windows.Forms.ComboBox()
 		Me.TxtTipoConcepto = New System.Windows.Forms.TextBox()
 		Me.LblEditando = New System.Windows.Forms.Label()
 		Me.TxtDescripcion = New System.Windows.Forms.TextBox()
@@ -36,8 +38,6 @@ Partial Class EditarConceptoContable
 		Me.BtnCancelar = New System.Windows.Forms.Button()
 		Me.BtnAceptar = New System.Windows.Forms.Button()
 		Me.BtnEliminar = New System.Windows.Forms.Button()
-		Me.Label1 = New System.Windows.Forms.Label()
-		Me.CmbClasificacion = New System.Windows.Forms.ComboBox()
 		Me.GroupBox1.SuspendLayout()
 		Me.SuspendLayout()
 		'
@@ -57,6 +57,20 @@ Partial Class EditarConceptoContable
 		resources.ApplyResources(Me.GroupBox1, "GroupBox1")
 		Me.GroupBox1.Name = "GroupBox1"
 		Me.GroupBox1.TabStop = False
+		'
+		'Label1
+		'
+		resources.ApplyResources(Me.Label1, "Label1")
+		Me.Label1.Name = "Label1"
+		'
+		'CmbClasificacion
+		'
+		Me.CmbClasificacion.AutoCompleteMode = System.Windows.Forms.AutoCompleteMode.Suggest
+		Me.CmbClasificacion.AutoCompleteSource = System.Windows.Forms.AutoCompleteSource.ListItems
+		resources.ApplyResources(Me.CmbClasificacion, "CmbClasificacion")
+		Me.CmbClasificacion.FormattingEnabled = True
+		Me.CmbClasificacion.Items.AddRange(New Object() {resources.GetString("CmbClasificacion.Items"), resources.GetString("CmbClasificacion.Items1"), resources.GetString("CmbClasificacion.Items2"), resources.GetString("CmbClasificacion.Items3")})
+		Me.CmbClasificacion.Name = "CmbClasificacion"
 		'
 		'TxtTipoConcepto
 		'
@@ -122,20 +136,6 @@ Partial Class EditarConceptoContable
 		resources.ApplyResources(Me.BtnEliminar, "BtnEliminar")
 		Me.BtnEliminar.Name = "BtnEliminar"
 		Me.BtnEliminar.UseVisualStyleBackColor = True
-		'
-		'Label1
-		'
-		resources.ApplyResources(Me.Label1, "Label1")
-		Me.Label1.Name = "Label1"
-		'
-		'CmbClasificacion
-		'
-		Me.CmbClasificacion.AutoCompleteMode = System.Windows.Forms.AutoCompleteMode.Suggest
-		Me.CmbClasificacion.AutoCompleteSource = System.Windows.Forms.AutoCompleteSource.ListItems
-		Me.CmbClasificacion.FormattingEnabled = True
-		Me.CmbClasificacion.Items.AddRange(New Object() {resources.GetString("CmbClasificacion.Items"), resources.GetString("CmbClasificacion.Items1")})
-		resources.ApplyResources(Me.CmbClasificacion, "CmbClasificacion")
-		Me.CmbClasificacion.Name = "CmbClasificacion"
 		'
 		'EditarConceptoContable
 		'

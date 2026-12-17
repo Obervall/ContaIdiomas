@@ -150,11 +150,20 @@
   <data name="&gt;&gt;Label1.ZOrder" xml:space="preserve">
     <value>0</value>
   </data>
+  <data name="CmbClasificacion.Enabled" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
   <data name="CmbClasificacion.Items" xml:space="preserve">
-    <value>GASTO</value>
+    <value>ESENCIAL</value>
   </data>
   <data name="CmbClasificacion.Items1" xml:space="preserve">
-    <value>INGRESO</value>
+    <value>OPCIONAL</value>
+  </data>
+  <data name="CmbClasificacion.Items2" xml:space="preserve">
+    <value>DEUDA</value>
+  </data>
+  <data name="CmbClasificacion.Items3" xml:space="preserve">
+    <value>AHORRO</value>
   </data>
   <data name="CmbClasificacion.Location" type="System.Drawing.Point, System.Drawing">
     <value>212, 103</value>

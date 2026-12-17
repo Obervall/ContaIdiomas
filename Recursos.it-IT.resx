@@ -1214,4 +1214,27 @@ Inseriscine un altro.</value>
   <data name="SoloConNotas" xml:space="preserve">
     <value>Solo con note</value>
   </data>
+  <data name="PreguntaImportarPeriodico" xml:space="preserve">
+    <value>Vuoi importare la seguente voce nel Database?</value>
+  </data>
+  <data name="TituloImportarPeriodico" xml:space="preserve">
+    <value>Importazione di Note periodiche</value>
+  </data>
+  <data name="AvisoSaldoEjercicioAnterior" xml:space="preserve">
+    <value>Sono state aggiunte note corrispondenti a un anno precedente. 
+Ricorda di rivedere o aggiornare i saldi di apertura per l'anno fiscale in corso, se necessario. 
+Puoi farlo uscendo e rientrando nel programma.</value>
+  </data>
+  <data name="ClasificacionEsencial" xml:space="preserve">
+    <value>ESSENZIALE</value>
+  </data>
+  <data name="ClasificacionOpcional" xml:space="preserve">
+    <value>OPZIONALE</value>
+  </data>
+  <data name="ClasificacionDeuda" xml:space="preserve">
+    <value>DEBITO</value>
+  </data>
+  <data name="ClasificacionAhorro" xml:space="preserve">
+    <value>RISPARMI</value>
+  </data>
 </root>

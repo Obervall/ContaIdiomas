@@ -174,4 +174,19 @@
   <data name="AdvertenciaBorradoCascada" xml:space="preserve">
     <value>⚠️ AVISO: esta ação elimina definitivamente todos os movimentos históricos e recorrentes e os orçamentos associados à categoria</value>
   </data>
+  <data name="Label1.Text" xml:space="preserve">
+    <value>Classificação:</value>
+  </data>
+  <data name="CmbClasificacion.Items" xml:space="preserve">
+    <value>ESSENCIAL</value>
+  </data>
+  <data name="CmbClasificacion.Items1" xml:space="preserve">
+    <value>OPCIONAL</value>
+  </data>
+  <data name="CmbClasificacion.Items2" xml:space="preserve">
+    <value>DÍVIDA</value>
+  </data>
+  <data name="CmbClasificacion.Items3" xml:space="preserve">
+    <value>ECONOMIAS</value>
+  </data>
 </root>

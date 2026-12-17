@@ -167,4 +167,22 @@ Zahlen (1,2,3,4...) oder Buchstaben sind möglich.
   <data name="MsgDatosNombre" xml:space="preserve">
     <value>Name fehlt</value>
   </data>
+  <data name="LblClasificacion.Text" xml:space="preserve">
+    <value>Klassifikation:</value>
+  </data>
+  <data name="CmbClasificacion.Items" xml:space="preserve">
+    <value>WESENTLICH</value>
+  </data>
+  <data name="CmbClasificacion.Items1" xml:space="preserve">
+    <value>OPTIONAL</value>
+  </data>
+  <data name="CmbClasificacion.Items2" xml:space="preserve">
+    <value>SCHULDEN</value>
+  </data>
+  <data name="CmbClasificacion.Items3" xml:space="preserve">
+    <value>ERSPARNISSE</value>
+  </data>
+  <data name="SeleccionarClasificacion" xml:space="preserve">
+    <value>Wählen Sie die Buchhaltungspostenklassifikation aus</value>
+  </data>
 </root>

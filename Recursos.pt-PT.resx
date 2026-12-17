@@ -1214,4 +1214,27 @@ Insira um diferente.</value>
   <data name="SoloConNotas" xml:space="preserve">
     <value>Apenas com notas</value>
   </data>
+  <data name="PreguntaImportarPeriodico" xml:space="preserve">
+    <value>Deseja importar a seguinte entrada para a Base de Dados?</value>
+  </data>
+  <data name="TituloImportarPeriodico" xml:space="preserve">
+    <value>Importação de Notas Periódicas</value>
+  </data>
+  <data name="AvisoSaldoEjercicioAnterior" xml:space="preserve">
+    <value>Foram adicionadas notas correspondentes a um ano anterior. 
+Lembre-se de rever ou atualizar os saldos iniciais do ano fiscal atual, se necessário. 
+Pode fazê-lo saindo e voltando a entrar no programa.</value>
+  </data>
+  <data name="ClasificacionEsencial" xml:space="preserve">
+    <value>ESSENCIAL</value>
+  </data>
+  <data name="ClasificacionOpcional" xml:space="preserve">
+    <value>OPCIONAL</value>
+  </data>
+  <data name="ClasificacionDeuda" xml:space="preserve">
+    <value>DÍVIDA</value>
+  </data>
+  <data name="ClasificacionAhorro" xml:space="preserve">
+    <value>POUPANÇA</value>
+  </data>
 </root>

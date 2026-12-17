@@ -174,4 +174,19 @@
   <data name="AdvertenciaBorradoCascada" xml:space="preserve">
     <value>⚠️ WARNUNG: Alle bisherigen und wiederkehrenden Buchungen sowie Budgets dieser Kategorie werden endgültig gelöscht</value>
   </data>
+  <data name="Label1.Text" xml:space="preserve">
+    <value>Klassifikation:</value>
+  </data>
+  <data name="CmbClasificacion.Items" xml:space="preserve">
+    <value>WESENTLICH</value>
+  </data>
+  <data name="CmbClasificacion.Items1" xml:space="preserve">
+    <value>OPTIONAL</value>
+  </data>
+  <data name="CmbClasificacion.Items2" xml:space="preserve">
+    <value>SCHULDEN</value>
+  </data>
+  <data name="CmbClasificacion.Items3" xml:space="preserve">
+    <value>ERSPARNISSE</value>
+  </data>
 </root>

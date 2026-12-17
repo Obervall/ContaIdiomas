@@ -174,4 +174,19 @@
   <data name="AdvertenciaBorradoCascada" xml:space="preserve">
     <value>⚠️ ADVERTENCIA: Esta acción eliminará de forma irreversible todos los apuntes históricos, apuntes periódicos y presupuestos asociados a este concepto</value>
   </data>
+  <data name="Label1.Text" xml:space="preserve">
+    <value>Clasificación:</value>
+  </data>
+  <data name="CmbClasificacion.Items" xml:space="preserve">
+    <value>ESENCIAL</value>
+  </data>
+  <data name="CmbClasificacion.Items1" xml:space="preserve">
+    <value>OPCIONAL</value>
+  </data>
+  <data name="CmbClasificacion.Items2" xml:space="preserve">
+    <value>DEUDA</value>
+  </data>
+  <data name="CmbClasificacion.Items3" xml:space="preserve">
+    <value>AHORRO</value>
+  </data>
 </root>

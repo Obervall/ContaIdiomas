@@ -200,6 +200,7 @@ C:\ComptaLlar\Hogar\obj\Debug\ContaHogar 3.0.vbproj.AssemblyReference.cache
 C:\ComptaLlar\Hogar\obj\Debug\Interop.JRO.dll
 C:\ComptaLlar\Hogar\obj\Debug\ContaHogar 3.0.vbproj.ResolveComReference.cache
 C:\ComptaLlar\Hogar\obj\Debug\ContaHogar.AcercaDe.resources
+C:\ComptaLlar\Hogar\obj\Debug\ContaHogar.AnalisisGastos.resources
 C:\ComptaLlar\Hogar\obj\Debug\ContaHogar.ApuntesPeriodicos.resources
 C:\ComptaLlar\Hogar\obj\Debug\ContaHogar.ApuntesContables.resources
 C:\ComptaLlar\Hogar\obj\Debug\ContaHogar.AyudaApuntes.resources

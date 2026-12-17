@@ -1214,4 +1214,27 @@ Geben Sie einen anderen ein.</value>
   <data name="SoloConNotas" xml:space="preserve">
     <value>Nur mit Notizen</value>
   </data>
+  <data name="PreguntaImportarPeriodico" xml:space="preserve">
+    <value>Möchten Sie den folgenden Eintrag in die Datenbank importieren?</value>
+  </data>
+  <data name="TituloImportarPeriodico" xml:space="preserve">
+    <value>Importieren periodischer Notizen</value>
+  </data>
+  <data name="AvisoSaldoEjercicioAnterior" xml:space="preserve">
+    <value>Anmerkungen, die einem Vorjahr zugehörig sind, wurden hinzugefügt. 
+Denken Sie daran, die Eröffnungssalden für das laufende Haushaltsjahr bei Bedarf zu überprüfen oder zu aktualisieren. 
+Sie können dies tun, indem Sie das Programm beenden und erneut betreten.</value>
+  </data>
+  <data name="ClasificacionEsencial" xml:space="preserve">
+    <value>WESENTLICH</value>
+  </data>
+  <data name="ClasificacionOpcional" xml:space="preserve">
+    <value>OPTIONAL</value>
+  </data>
+  <data name="ClasificacionDeuda" xml:space="preserve">
+    <value>SCHULDEN</value>
+  </data>
+  <data name="ClasificacionAhorro" xml:space="preserve">
+    <value>ERSPARNISSE</value>
+  </data>
 </root>
