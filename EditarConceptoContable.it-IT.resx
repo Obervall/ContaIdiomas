@@ -189,4 +189,7 @@
   <data name="CmbClasificacion.Items3" xml:space="preserve">
     <value>RISPARMI</value>
   </data>
+  <data name="CmbClasificacion.Items4" xml:space="preserve">
+    <value>RISPARMI</value>
+  </data>
 </root>

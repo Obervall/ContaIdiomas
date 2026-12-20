@@ -118,6 +118,54 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="BtnManualBancarioPdf.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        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
+        AElFTkSuQmCC
+</value>
+  </data>
+  <data name="BtnImportarBanco.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAS
+        cQAAEnEB89x6jgAAASZJREFUWEe9l1EOhCAMRDm6R/MYe4VN9g6YGuuO0yIIVJKJkULfQ7Ifm37fT/aS
+        UgrLhcNgha/rOj3LsuxPlDAC0XCWuAi8BZenEZCJiOHBjQDC2X40LGEEIuEaBBcFeNPsCKdZQOZG0y2g
+        7yNDAY8FsMgnqAVP7vVoFsDFJYibnHM6GocInJBSpGmkwClRCQJ4b1WAG7GASrakS4AXMpwlGYKSXHsk
+        gO/chAeDwgR0Hk9fkggTOKHpL6ICeGXdAlgsCuy/uUABXMwNFIbw1wRQAgc2DhfQGobhQwLcmOEIwHj1
+        LgFvYW/uBBTuCuji0fBXkTmFS24FZgdPXvwCUuCNM4JwPv0ucFiYO5wZhhoBlYgMg10BvYqadS1Pepn/
+        hjXj1rT22gAJWJraWU4PAwAAAABJRU5ErkJggg==
+</value>
+  </data>
   <data name="BtnF6.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
         iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAS
@@ -398,9 +446,6 @@
         VXUwGPDBjg/FSfPN67gxywAAAABJRU5ErkJggg==
 </value>
   </data>
-  <data name="DgvApuntes.Size" type="System.Drawing.Size, System.Drawing">
-    <value>1175, 451</value>
-  </data>
   <data name="BtnUltimo.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
         iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAS
@@ -435,25 +480,6 @@
         engHaEbUIipAM8IakQGakZ4O0Iz8dIBWjeCfTuz1AO0b8AEOJDl+ZLYe/gAAAABJRU5ErkJggg==
 </value>
   </data>
-  <data name="BtnAumentar.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
-    <value>
-        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAS
-        cQAAEnEB89x6jgAAAKZJREFUWEftkdEOgCAIRfn/n67VxoY3hYupPeTZeEgQjiSy2YgcC8LlmAkjgXeG
-        ov09CbxDoS+LsDUtieICS4+Afr8WMP/1MQCp5VEC8yFZASfyAnYoK1HDSmDOxdYvF8BhViDT56JbAFkm
-        0BrSu4UugRbTBfCVUTCkBSKmCbBNs1tICbAMF2CbKZktuALYKGqIdRg1TL5eMJstUAh8HDd4uDI2P+cE
-        Hsyqxji7edYAAAAASUVORK5CYII=
-</value>
-  </data>
-  <data name="BtnNormal.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
-    <value>
-        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAO
-        vAAADrwBlbxySQAAAQlJREFUWEft0b0uBGEchfGfjygFBa3OFejdgRvQqSUkGi0h0ehUOhKVyk0oROEO
-        3Mkq7Gxmj3fWxqzdTcyTvNX/nDNPMnR00JvCG0nvLxlHIjtFspRkvqI6jZLITpEsJZmvqJ+aJIYKTWQp
-        yXxFnkoSQ4EmspRkvqJ0Som8F6kXfiJ6o963fCPDn7CEDaxhMW5jDdYl8jYgh/ts4gKPeMZJX2hA7pRo
-        I7CHa+ziHO9Yrwdyp0QbgW0c4RhPeMFqPZA7JX4rsIUrPOAUr7jHSj2UOyWKAvWRBnbwhjsc4AO3WMhg
-        iUkILOMQlzjDDfYz1MQkBFrRCXQC8y8wTeZLYMbv6/fM8HX8cz4BH84Lgqf+UQsAAAAASUVORK5CYII=
-</value>
-  </data>
   <data name="$this.Icon" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
         AAABAAIAICAQAAAAAADoAgAAJgAAABAQEAAAAAAAKAEAAA4DAAAoAAAAIAAAAEAAAAABAAQAAAAAAIAC
@@ -476,100 +502,106 @@
         AAAAAwAAgAMAAAADAACAAwAAAAEAAIAAAAAAAAAAgAAAAAAAAACAAwAAxg8AAOfHAAD/4wAA//MAAA==
 </value>
   </data>
-  <data name="EliminarApuntes" xml:space="preserve">
-    <value>Apuntes Borrados!!</value>
-  </data>
-  <data name="GroupBox2.Text" xml:space="preserve">
-    <value>Edición</value>
-  </data>
-  <data name="GroupBox7.Text" xml:space="preserve">
-    <value>Totales</value>
-  </data>
-  <data name="Label8.Text" xml:space="preserve">
-    <value>Gastos:</value>
-  </data>
-  <data name="Label5.Text" xml:space="preserve">
-    <value>Desde:</value>
-  </data>
-  <data name="Label7.Text" xml:space="preserve">
-    <value>Ingresos:</value>
-  </data>
-  <data name="BtnSalir.Text" xml:space="preserve">
-    <value>Salir</value>
-  </data>
-  <data name="GroupBox3.Text" xml:space="preserve">
-    <value>Informes</value>
-  </data>
   <data name="GroupBox1.Text" xml:space="preserve">
     <value>Registros</value>
-  </data>
-  <data name="GroupBox6.Text" xml:space="preserve">
-    <value>Fechas</value>
   </data>
   <data name="Label1.Text" xml:space="preserve">
     <value>Reg.:</value>
   </data>
-  <data name="Label9.Text" xml:space="preserve">
-    <value>Saldo:</value>
+  <data name="GroupBox2.Text" xml:space="preserve">
+    <value>Edición</value>
   </data>
-  <data name="$this.Text" xml:space="preserve">
-    <value>Apuntes Contables</value>
+  <data name="GroupBox3.Text" xml:space="preserve">
+    <value>Informes</value>
   </data>
-  <data name="Label4.Text" xml:space="preserve">
-    <value>Concepto:</value>
-  </data>
-  <data name="GroupBox8.Text" xml:space="preserve">
-    <value>Desplazar</value>
-  </data>
-  <data name="Label3.Text" xml:space="preserve">
-    <value>Cuenta:</value>
+  <data name="BtnSalir.Text" xml:space="preserve">
+    <value>Salir</value>
   </data>
   <data name="GroupBox4.Text" xml:space="preserve">
     <value>Cuentas</value>
   </data>
+  <data name="Label3.Text" xml:space="preserve">
+    <value>Cuenta:</value>
+  </data>
   <data name="GroupBox5.Text" xml:space="preserve">
     <value>Conceptos</value>
   </data>
-  <data name="LblApuntes.Text" xml:space="preserve">
-    <value>APUNTES</value>
+  <data name="Label4.Text" xml:space="preserve">
+    <value>Concepto:</value>
+  </data>
+  <data name="GroupBox6.Text" xml:space="preserve">
+    <value>Fechas</value>
   </data>
   <data name="Label6.Text" xml:space="preserve">
     <value>Hasta:</value>
   </data>
-  <data name="ToolTipLabelApuntes" xml:space="preserve">
-    <value>Con Tecla Suprimir: Elimina filas seleccionadas
-Con F5: Filtra por Descripción
-Con F6: Refresca la Parrilla Apuntes y Quita Filtros</value>
+  <data name="Label5.Text" xml:space="preserve">
+    <value>Desde:</value>
+  </data>
+  <data name="GroupBox7.Text" xml:space="preserve">
+    <value>Totales</value>
+  </data>
+  <data name="Label9.Text" xml:space="preserve">
+    <value>Saldo:</value>
+  </data>
+  <data name="Label8.Text" xml:space="preserve">
+    <value>Gastos:</value>
+  </data>
+  <data name="Label7.Text" xml:space="preserve">
+    <value>Ingresos:</value>
+  </data>
+  <data name="GroupBox8.Text" xml:space="preserve">
+    <value>Desplazar</value>
+  </data>
+  <data name="LblApuntes.Text" xml:space="preserve">
+    <value>APUNTES</value>
+  </data>
+  <data name="Label2.Text" xml:space="preserve">
+    <value>* Clic derecho sobre una descripción para filtrar - F6 para quitar filtros.</value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>Apuntes Contables</value>
+  </data>
+  <data name="ToolTipAnalisis" xml:space="preserve">
+    <value>Análisis de Gastos</value>
+  </data>
+  <data name="EliminarApuntes" xml:space="preserve">
+    <value>Apuntes Borrados!!</value>
   </data>
   <data name="EliminarApuntesError" xml:space="preserve">
-    <value>Error al Eliminar los Apuntes relacionados con el Concepto Contable</value>
+    <value>Error al eliminar entradas relacionadas con el concepto contable</value>
+  </data>
+  <data name="ToolTipLabelApuntes" xml:space="preserve">
+    <value>Con la tecla Suprimir: Eliminar filas seleccionadas
+Con F5: Filtrar por descripción
+Con F6: Actualiza la cuadrícula de Notas y elimina los filtros</value>
   </data>
   <data name="ToolTipListBox" xml:space="preserve">
-    <value>Con Tecla Esc: Cierra Listado</value>
+    <value>Con la tecla Esc: Cerrar lista</value>
   </data>
   <data name="ToolTipChekedList" xml:space="preserve">
-    <value>Abre Listado de Conceptos para múltiple selecció</value>
+    <value>Lista de conceptos abierta para selección múltiple</value>
   </data>
   <data name="ToolTipFechas" xml:space="preserve">
-    <value>Activar o Desactivar Acceso a Datos anteriores al Ejercicio Actual</value>
+    <value>Habilitar o desactivar el acceso a datos anteriores al ejercicio fiscal actual</value>
   </data>
   <data name="ToolTipExcel" xml:space="preserve">
-    <value>Exportar Apuntes a Excel</value>
+    <value>Exportar notas a Excel</value>
   </data>
   <data name="ToolTipAumentar" xml:space="preserve">
-    <value>Aumentar medida del Font</value>
+    <value>Aumentar el tamaño de la fuente</value>
   </data>
   <data name="ToolTipNormal" xml:space="preserve">
-    <value>Restaurar medida del Fomt</value>
+    <value>Restaurar tamaño de fuente</value>
   </data>
   <data name="ToolTipF5" xml:space="preserve">
-    <value>Filtra por Descripción</value>
+    <value>Filtrar por descripción</value>
   </data>
   <data name="ToolTipTraspasar" xml:space="preserve">
-    <value>Traspasar de una Cuenta a otra</value>
+    <value>Transferencia de una cuenta a otra</value>
   </data>
   <data name="MsgText3" xml:space="preserve">
-    <value>Diversos Conceptos Seleccionados</value>
+    <value>Diversos conceptos seleccionados</value>
   </data>
   <data name="MsgText4" xml:space="preserve">
     <value>DIVERSOS CONCEPTOS</value>
@@ -578,75 +610,72 @@ Con F6: Refresca la Parrilla Apuntes y Quita Filtros</value>
     <value>Introducción de Apuntes</value>
   </data>
   <data name="MsgText1" xml:space="preserve">
-    <value>Aviso de Filtros</value>
-  </data>
-  <data name="MsgAviso1" xml:space="preserve">
-    <value>Hay Diversos Conceptos Seleccionados.
-Filtrar Primero por Cuentas y Fechas,
-después por Conceptos Diversos</value>
+    <value>Advertencia de filtro</value>
   </data>
   <data name="RutaExcelExiste" xml:space="preserve">
-    <value>Ya existe la Ruta C:\ContaHogar3.0\Excel</value>
+    <value>La ruta C:\ContaHogar3.0\Excel ya existe</value>
   </data>
   <data name="RutaExcelCreada" xml:space="preserve">
-    <value>Ruta C:\ContaHogar3.0\Excel, Creada</value>
+    <value>Ruta C:\HomeAccount3.0\Excel creada</value>
+  </data>
+  <data name="MsgAviso1" xml:space="preserve">
+    <value>Hay varios conceptos seleccionados. 
+Filtra primero por cuentas y fechas, 
+luego por Diversos Conceptos</value>
   </data>
   <data name="MsgSaldos1" xml:space="preserve">
-    <value>Los Saldos iniciales, NO se pueden Borrar</value>
+    <value>Los saldos iniciales NO PUEDEN eliminarse</value>
   </data>
   <data name="MsgSaldos2" xml:space="preserve">
-    <value>Los Saldos iniciales, NO se pueden Editar</value>
-  </data>
-  <data name="TodosLosArchivos" xml:space="preserve">
-    <value>Todos los Archivos</value>
+    <value>Los saldos iniciales NO PUEDEN editarse</value>
   </data>
   <data name="ArchivosDeExcel" xml:space="preserve">
     <value>Archivos de Excel</value>
   </data>
+  <data name="TodosLosArchivos" xml:space="preserve">
+    <value>Todos los archivos</value>
+  </data>
   <data name="ExportacionCompletada" xml:space="preserve">
-    <value>Exportación completada con éxito</value>
+    <value>Exportación completada correctamente</value>
   </data>
   <data name="ErrorExportacion" xml:space="preserve">
     <value>Error al exportar</value>
   </data>
-  <data name="AbrirArchivo" xml:space="preserve">
-    <value>¿Deseas abrir el archivo Excel generado ahora mismo?</value>
-  </data>
   <data name="ErrorAbrirArchivo" xml:space="preserve">
-    <value>No se ha podido abrir el Excel automáticamente</value>
+    <value>Excel no pudo abrirse automáticamente</value>
+  </data>
+  <data name="AbrirArchivo" xml:space="preserve">
+    <value>¿Quieres abrir el archivo Excel generado ahora mismo?</value>
   </data>
   <data name="ToolTipImportarBanco" xml:space="preserve">
-    <value>Importar Extracto Bancario</value>
+    <value>Extracto bancario de importación</value>
   </data>
   <data name="SeleccionaExtracto" xml:space="preserve">
-    <value>Selecciona el extracto en formato Excel de tu Banco</value>
+    <value>Selecciona el extracto de Excel de tu banco</value>
   </data>
   <data name="ProcederaAnalizarArchivo" xml:space="preserve">
-    <value>Se procederá a analizar el Archivo</value>
+    <value>Se analizará el Archivo</value>
   </data>
   <data name="ImportacionBancaria" xml:space="preserve">
-    <value>Importación Bancaria</value>
+    <value>Importación bancaria</value>
   </data>
   <data name="ErrorAbrirExcelBanco" xml:space="preserve">
-    <value>Error al abrir el archivo del banco</value>
-  </data>
-  <data name="NoTieneCoordenadasProcesarExcel" xml:space="preserve">
-    <value>Esta Cuenta NO tiene coordenadas o el Formato (1,1,1,1,1) correcto.
-Si necesitas ayuda, pulsar el Botón PDF adyacente.</value>
+    <value>Error al abrir un archivo bancario</value>
   </data>
   <data name="ErrorDesmenuzarCuenta" xml:space="preserve">
-    <value>Error al buscar o desmenuzar las Notas de la Cuenta</value>
+    <value>Error al buscar o desglosar las Notas de la Cuenta</value>
   </data>
   <data name="NoSeEncuentraManualPdf" xml:space="preserve">
-    <value>No se ha encontrado el archivo del Manual PDF en la carpeta de la aplicación</value>
+    <value>El archivo PDF del Manual no estaba en la carpeta de la aplicación</value>
   </data>
   <data name="ErrorAbrirManual" xml:space="preserve">
     <value>Error al abrir el Manual PDF</value>
   </data>
   <data name="ToolTipManualBancarioPdf" xml:space="preserve">
-    <value>Descargar Manual Ayuda</value>
+    <value>Descarga el manual de ayuda</value>
   </data>
-  <data name="Label2.Text" xml:space="preserve">
-    <value>* Clic derecho sobre una descripción para filtrar - F6 para quitar filtros.</value>
+  <data name="NoTieneCoordenadasProcesarExcel" xml:space="preserve">
+    <value>Esta cuenta NO tiene coordenadas ni el formato correcto (1,1,1,1,1). 
+Si necesitas ayuda, pulsa el botón PDF adyacente.</value>
   </data>
 </root>

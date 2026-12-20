@@ -1237,4 +1237,40 @@ Sie können dies tun, indem Sie das Programm beenden und erneut betreten.</value
   <data name="ClasificacionAhorro" xml:space="preserve">
     <value>ERSPARNISSE</value>
   </data>
+  <data name="TodoElAño" xml:space="preserve">
+    <value>Ganzes Jahr</value>
+  </data>
+  <data name="TodasLasCuentas" xml:space="preserve">
+    <value>Alle Konten</value>
+  </data>
+  <data name="CuentasSinTarjetas" xml:space="preserve">
+    <value>Hauptkonten (ohne Karten)</value>
+  </data>
+  <data name="TodasLasClasificaciones" xml:space="preserve">
+    <value>Alle Klassifizierungen</value>
+  </data>
+  <data name="SinDatosAnteriores" xml:space="preserve">
+    <value>Keine Daten im Vorzeitraum</value>
+  </data>
+  <data name="PromedioUltimos6Meses" xml:space="preserve">
+    <value>Durchschnitt der letzten 6 Monate</value>
+  </data>
+  <data name="SinIngresosPeriodo" xml:space="preserve">
+    <value>Keine Einnahmen erfasst</value>
+  </data>
+  <data name="TopConceptos" xml:space="preserve">
+    <value>Top-Kategorien</value>
+  </data>
+  <data name="GastosPorCuenta" xml:space="preserve">
+    <value>Nach Bankkonto</value>
+  </data>
+  <data name="VsAnterior" xml:space="preserve">
+    <value>ggü. Vorperiode</value>
+  </data>
+  <data name="RatioGastoIngreso" xml:space="preserve">
+    <value>Ausgaben / Einnahmen</value>
+  </data>
+  <data name="DelGasto" xml:space="preserve">
+    <value>der Ausgaben</value>
+  </data>
 </root>

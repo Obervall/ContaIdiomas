@@ -601,11 +601,29 @@ Friend Class Recursos
     End Property
     
     '''<summary>
+    '''  Busca una cadena traducida similar a Cuentas principales (sin tarjetas).
+    '''</summary>
+    Friend Shared ReadOnly Property CuentasSinTarjetas() As String
+        Get
+            Return ResourceManager.GetString("CuentasSinTarjetas", resourceCulture)
+        End Get
+    End Property
+    
+    '''<summary>
     '''  Busca una cadena traducida similar a DECESOS.
     '''</summary>
     Friend Shared ReadOnly Property DECESOS() As String
         Get
             Return ResourceManager.GetString("DECESOS", resourceCulture)
+        End Get
+    End Property
+    
+    '''<summary>
+    '''  Busca una cadena traducida similar a del gasto.
+    '''</summary>
+    Friend Shared ReadOnly Property DelGasto() As String
+        Get
+            Return ResourceManager.GetString("DelGasto", resourceCulture)
         End Get
     End Property
     
@@ -1911,6 +1929,15 @@ Friend Class Recursos
     End Property
     
     '''<summary>
+    '''  Busca una cadena traducida similar a Por Cuenta Bancaria.
+    '''</summary>
+    Friend Shared ReadOnly Property GastosPorCuenta() As String
+        Get
+            Return ResourceManager.GetString("GastosPorCuenta", resourceCulture)
+        End Get
+    End Property
+    
+    '''<summary>
     '''  Busca una cadena traducida similar a Se van a generar los saldos iniciales del ejercicio.
     '''</summary>
     Friend Shared ReadOnly Property GenerarSaldosIniciales() As String
@@ -2589,11 +2616,29 @@ Friend Class Recursos
     End Property
     
     '''<summary>
+    '''  Busca una cadena traducida similar a Promedio últimos 6 meses.
+    '''</summary>
+    Friend Shared ReadOnly Property PromedioUltimos6Meses() As String
+        Get
+            Return ResourceManager.GetString("PromedioUltimos6Meses", resourceCulture)
+        End Get
+    End Property
+    
+    '''<summary>
     '''  Busca una cadena traducida similar a Puntos de inspección fallidos.
     '''</summary>
     Friend Shared ReadOnly Property PuntosInspeccion() As String
         Get
             Return ResourceManager.GetString("PuntosInspeccion", resourceCulture)
+        End Get
+    End Property
+    
+    '''<summary>
+    '''  Busca una cadena traducida similar a Gasto / Ingreso.
+    '''</summary>
+    Friend Shared ReadOnly Property RatioGastoIngreso() As String
+        Get
+            Return ResourceManager.GetString("RatioGastoIngreso", resourceCulture)
         End Get
     End Property
     
@@ -2796,11 +2841,29 @@ Friend Class Recursos
     End Property
     
     '''<summary>
+    '''  Busca una cadena traducida similar a Sin datos en periodo anterior.
+    '''</summary>
+    Friend Shared ReadOnly Property SinDatosAnteriores() As String
+        Get
+            Return ResourceManager.GetString("SinDatosAnteriores", resourceCulture)
+        End Get
+    End Property
+    
+    '''<summary>
     '''  Busca una cadena traducida similar a (Sin Filtrar).
     '''</summary>
     Friend Shared ReadOnly Property SinFiltrar() As String
         Get
             Return ResourceManager.GetString("SinFiltrar", resourceCulture)
+        End Get
+    End Property
+    
+    '''<summary>
+    '''  Busca una cadena traducida similar a Sin ingresos registrados.
+    '''</summary>
+    Friend Shared ReadOnly Property SinIngresosPeriodo() As String
+        Get
+            Return ResourceManager.GetString("SinIngresosPeriodo", resourceCulture)
         End Get
     End Property
     
@@ -2987,6 +3050,33 @@ Friend Class Recursos
     Friend Shared ReadOnly Property TituloReporteConceptos() As String
         Get
             Return ResourceManager.GetString("TituloReporteConceptos", resourceCulture)
+        End Get
+    End Property
+    
+    '''<summary>
+    '''  Busca una cadena traducida similar a Todas las clasificaciones.
+    '''</summary>
+    Friend Shared ReadOnly Property TodasLasClasificaciones() As String
+        Get
+            Return ResourceManager.GetString("TodasLasClasificaciones", resourceCulture)
+        End Get
+    End Property
+    
+    '''<summary>
+    '''  Busca una cadena traducida similar a Todas las cuentas.
+    '''</summary>
+    Friend Shared ReadOnly Property TodasLasCuentas() As String
+        Get
+            Return ResourceManager.GetString("TodasLasCuentas", resourceCulture)
+        End Get
+    End Property
+    
+    '''<summary>
+    '''  Busca una cadena traducida similar a Todo el año.
+    '''</summary>
+    Friend Shared ReadOnly Property TodoElAño() As String
+        Get
+            Return ResourceManager.GetString("TodoElAño", resourceCulture)
         End Get
     End Property
     
@@ -3199,6 +3289,15 @@ Friend Class Recursos
     End Property
     
     '''<summary>
+    '''  Busca una cadena traducida similar a Top Conceptos.
+    '''</summary>
+    Friend Shared ReadOnly Property TopConceptos() As String
+        Get
+            Return ResourceManager.GetString("TopConceptos", resourceCulture)
+        End Get
+    End Property
+    
+    '''<summary>
     '''  Busca una cadena traducida similar a TOTAL.
     '''</summary>
     Friend Shared ReadOnly Property TOTAL() As String
@@ -3321,6 +3420,15 @@ Friend Class Recursos
     Friend Shared ReadOnly Property VersionInstalada() As String
         Get
             Return ResourceManager.GetString("VersionInstalada", resourceCulture)
+        End Get
+    End Property
+    
+    '''<summary>
+    '''  Busca una cadena traducida similar a vs anterior.
+    '''</summary>
+    Friend Shared ReadOnly Property VsAnterior() As String
+        Get
+            Return ResourceManager.GetString("VsAnterior", resourceCulture)
         End Get
     End Property
     

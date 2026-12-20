@@ -184,12 +184,15 @@
     <value>ESENCIAL</value>
   </data>
   <data name="CmbClasificacion.Items1" xml:space="preserve">
-    <value>OPCIONAL</value>
+    <value>ESENCIAL</value>
   </data>
   <data name="CmbClasificacion.Items2" xml:space="preserve">
-    <value>DEUDA</value>
+    <value>OPCIONAL</value>
   </data>
   <data name="CmbClasificacion.Items3" xml:space="preserve">
+    <value>DEUDA</value>
+  </data>
+  <data name="CmbClasificacion.Items4" xml:space="preserve">
     <value>AHORRO</value>
   </data>
   <data name="CmbClasificacion.Location" type="System.Drawing.Point, System.Drawing">

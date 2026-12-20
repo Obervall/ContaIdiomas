@@ -185,4 +185,7 @@ Zahlen (1,2,3,4...) oder Buchstaben sind möglich.
   <data name="SeleccionarClasificacion" xml:space="preserve">
     <value>Wählen Sie die Buchhaltungspostenklassifikation aus</value>
   </data>
+  <data name="CmbClasificacion.Items4" xml:space="preserve">
+    <value>ERSPARNISSE</value>
+  </data>
 </root>

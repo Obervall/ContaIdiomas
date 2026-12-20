@@ -780,6 +780,45 @@
     <EmbeddedResource Include="AcercaDe.resx">
       <DependentUpon>AcercaDe.vb</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="AnalisisGastos.ca-ES.resx">
+      <DependentUpon>AnalisisGastos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AnalisisGastos.ca.resx">
+      <DependentUpon>AnalisisGastos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AnalisisGastos.de-DE.resx">
+      <DependentUpon>AnalisisGastos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AnalisisGastos.de.resx">
+      <DependentUpon>AnalisisGastos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AnalisisGastos.en-US.resx">
+      <DependentUpon>AnalisisGastos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AnalisisGastos.en.resx">
+      <DependentUpon>AnalisisGastos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AnalisisGastos.es.resx">
+      <DependentUpon>AnalisisGastos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AnalisisGastos.fr-FR.resx">
+      <DependentUpon>AnalisisGastos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AnalisisGastos.fr.resx">
+      <DependentUpon>AnalisisGastos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AnalisisGastos.it-IT.resx">
+      <DependentUpon>AnalisisGastos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AnalisisGastos.it.resx">
+      <DependentUpon>AnalisisGastos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AnalisisGastos.pt-PT.resx">
+      <DependentUpon>AnalisisGastos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AnalisisGastos.pt.resx">
+      <DependentUpon>AnalisisGastos.vb</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="AnalisisGastos.resx">
       <DependentUpon>AnalisisGastos.vb</DependentUpon>
     </EmbeddedResource>

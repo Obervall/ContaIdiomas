@@ -33,7 +33,7 @@ Public Class NuevoConceptoContable
 
         ' 3. Ahora que ya tiene filas, seleccionamos de forma segura la primera
         CmbTipoConcepto.SelectedIndex = 0
-        CmbClasificacion.SelectedIndex = 0
+        CmbClasificacion.SelectedIndex = 1
         CmbTipoConcepto.Select()
 
         Try
@@ -76,17 +76,12 @@ Public Class NuevoConceptoContable
     End Sub
 
     Private Sub CmbTipoConcepto_SelectedIndexChanged(sender As Object, e As EventArgs) Handles CmbTipoConcepto.SelectedIndexChanged
-        ' Ajusta el índice según el orden en que llenas CmbTipoConcepto (ej. si 0 = GASTO y 1 = INGRESO)
-        Dim esGasto As Boolean = (CmbTipoConcepto.SelectedIndex = 0)
+        ' Ajusta el índice si en tu combo de NuevoConcepto el 1 es INGRESO
+        Dim esIngreso As Boolean = (CmbTipoConcepto.SelectedIndex = 1)
 
-        CmbClasificacion.Enabled = esGasto
-        LblClasificacion.Enabled = esGasto ' Opcional: atenúa también la etiqueta visualmente
-
-        If esGasto Then
-            If CmbClasificacion.SelectedIndex < 0 Then CmbClasificacion.SelectedIndex = 0
-        Else
-            CmbClasificacion.SelectedIndex = -1 ' Deja el combo vacío visualmente al ser Ingreso
-        End If
+        CmbClasificacion.Enabled = True
+        ActualizarIdiomaComboClasificacion(CmbClasificacion, esIngreso)
+        CmbClasificacion.SelectedIndex = 1 ' Por defecto Esencial (si es Gasto) o Incluir (si es Ingreso)
     End Sub
 
     Private Sub TxtNombre_TextChanged(sender As Object, e As EventArgs) Handles TxtNombre.TextChanged
@@ -262,9 +257,8 @@ Public Class NuevoConceptoContable
 				vTxtTipo = CmbTipoConcepto.Text ' Respaldo en caso de que cambies el orden
 			End If
 
-            Dim vClasificacion As Integer
-
-            vClasificacion = CmbClasificacion.SelectedIndex + 1 ' Guardamos el índice seleccionado (0, 1, 2, etc.)
+            Dim vClasificacion As Integer = If(CmbClasificacion.SelectedIndex >= 0, CmbClasificacion.SelectedIndex, 0)
+            vClasificacion = CmbClasificacion.SelectedIndex ' Guardamos el índice seleccionado (0, 1, 2, etc.)
 
             ' =========================================================================
             ' NUEVO: CALCULAR EL SIGUIENTE ID DISPONIBLE (MAX + 1)
@@ -292,8 +286,8 @@ Public Class NuevoConceptoContable
             cmdMdb1cr.Parameters.AddWithValue("@CodigoCON", codigoEstableBD)
             cmdMdb1cr.Parameters.AddWithValue("@DescripcionCON", vTxtDescripcion.Trim())
             cmdMdb1cr.Parameters.AddWithValue("@TipoCON", vTxtTipo.Trim())
-			cmdMdb1cr.Parameters.AddWithValue("@NotasCON", vTxtNotas.Trim())
-            cmdMdb1cr.Parameters.AddWithValue("@ClasificacionCON", vClasificacion)
+            cmdMdb1cr.Parameters.AddWithValue("@NotasCON", vTxtNotas.Trim())
+            cmdMdb1cr.Parameters.Add("@ClasificacionCON", OleDb.OleDbType.Integer).Value = vClasificacion
             Try
                 cmdMdb1cr.ExecuteNonQuery()
 

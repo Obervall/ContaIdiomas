@@ -1237,4 +1237,40 @@ Vous pouvez le faire en quittant et en rentrant dans le programme.</value>
   <data name="ClasificacionAhorro" xml:space="preserve">
     <value>ÉCONOMIES</value>
   </data>
+  <data name="TodoElAño" xml:space="preserve">
+    <value>Toute l'année</value>
+  </data>
+  <data name="TodasLasCuentas" xml:space="preserve">
+    <value>Tous les comptes</value>
+  </data>
+  <data name="CuentasSinTarjetas" xml:space="preserve">
+    <value>Comptes principaux (sans cartes)</value>
+  </data>
+  <data name="TodasLasClasificaciones" xml:space="preserve">
+    <value>Toutes les classifications</value>
+  </data>
+  <data name="SinDatosAnteriores" xml:space="preserve">
+    <value>Aucune donnée sur la période précédente</value>
+  </data>
+  <data name="PromedioUltimos6Meses" xml:space="preserve">
+    <value>Moyenne des 6 derniers mois</value>
+  </data>
+  <data name="SinIngresosPeriodo" xml:space="preserve">
+    <value>Aucun revenu enregistré</value>
+  </data>
+  <data name="TopConceptos" xml:space="preserve">
+    <value>Top Catégories</value>
+  </data>
+  <data name="GastosPorCuenta" xml:space="preserve">
+    <value>Par compte bancaire</value>
+  </data>
+  <data name="VsAnterior" xml:space="preserve">
+    <value>vs précédent</value>
+  </data>
+  <data name="RatioGastoIngreso" xml:space="preserve">
+    <value>Dépenses / Revenus</value>
+  </data>
+  <data name="DelGasto" xml:space="preserve">
+    <value>des dépenses</value>
+  </data>
 </root>

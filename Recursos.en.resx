@@ -1237,4 +1237,40 @@ You can do this by exiting and re-entering the program.</value>
   <data name="ClasificacionAhorro" xml:space="preserve">
     <value>SAVINGS</value>
   </data>
+  <data name="TodoElAño" xml:space="preserve">
+    <value>All year</value>
+  </data>
+  <data name="TodasLasCuentas" xml:space="preserve">
+    <value>All accounts</value>
+  </data>
+  <data name="CuentasSinTarjetas" xml:space="preserve">
+    <value>Main accounts (no cards)</value>
+  </data>
+  <data name="TodasLasClasificaciones" xml:space="preserve">
+    <value>All classifications</value>
+  </data>
+  <data name="SinDatosAnteriores" xml:space="preserve">
+    <value>No data in previous period</value>
+  </data>
+  <data name="PromedioUltimos6Meses" xml:space="preserve">
+    <value>Last 6 months average</value>
+  </data>
+  <data name="SinIngresosPeriodo" xml:space="preserve">
+    <value>No income recorded</value>
+  </data>
+  <data name="TopConceptos" xml:space="preserve">
+    <value>Top Categories</value>
+  </data>
+  <data name="GastosPorCuenta" xml:space="preserve">
+    <value>By Bank Account</value>
+  </data>
+  <data name="VsAnterior" xml:space="preserve">
+    <value>vs previous</value>
+  </data>
+  <data name="RatioGastoIngreso" xml:space="preserve">
+    <value>Expense / Income</value>
+  </data>
+  <data name="DelGasto" xml:space="preserve">
+    <value>of expenses</value>
+  </data>
 </root>

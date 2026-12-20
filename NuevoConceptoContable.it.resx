@@ -185,4 +185,7 @@ Puoi usare numeri (1,2,3,4...) o lettere.
   <data name="SeleccionarClasificacion" xml:space="preserve">
     <value>Seleziona la classificazione dell'elemento contabile</value>
   </data>
+  <data name="CmbClasificacion.Items4" xml:space="preserve">
+    <value>RISPARMI</value>
+  </data>
 </root>

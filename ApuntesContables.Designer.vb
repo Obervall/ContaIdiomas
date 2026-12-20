@@ -41,6 +41,7 @@ Partial Class ApuntesContables
 		Me.BtnAñadirRegistro = New System.Windows.Forms.Button()
 		Me.BtnFechas = New System.Windows.Forms.Button()
 		Me.GroupBox3 = New System.Windows.Forms.GroupBox()
+		Me.BtnAnalisis = New System.Windows.Forms.Button()
 		Me.BtnGraficos = New System.Windows.Forms.Button()
 		Me.BtnImprimir = New System.Windows.Forms.Button()
 		Me.BtnSeguirBuscando = New System.Windows.Forms.Button()
@@ -205,6 +206,7 @@ Partial Class ApuntesContables
 		'
 		'GroupBox3
 		'
+		Me.GroupBox3.Controls.Add(Me.BtnAnalisis)
 		Me.GroupBox3.Controls.Add(Me.BtnGraficos)
 		Me.GroupBox3.Controls.Add(Me.BtnImprimir)
 		Me.GroupBox3.Controls.Add(Me.BtnSeguirBuscando)
@@ -212,6 +214,12 @@ Partial Class ApuntesContables
 		resources.ApplyResources(Me.GroupBox3, "GroupBox3")
 		Me.GroupBox3.Name = "GroupBox3"
 		Me.GroupBox3.TabStop = False
+		'
+		'BtnAnalisis
+		'
+		resources.ApplyResources(Me.BtnAnalisis, "BtnAnalisis")
+		Me.BtnAnalisis.Name = "BtnAnalisis"
+		Me.BtnAnalisis.UseVisualStyleBackColor = True
 		'
 		'BtnGraficos
 		'
@@ -505,8 +513,8 @@ Partial Class ApuntesContables
 		'
 		'ApuntesContables
 		'
+		Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.None
 		resources.ApplyResources(Me, "$this")
-		Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi
 		Me.Controls.Add(Me.Label2)
 		Me.Controls.Add(Me.BtnSalir)
 		Me.Controls.Add(Me.GroupBox3)
@@ -605,4 +613,5 @@ Partial Class ApuntesContables
 	Friend WithEvents BtnManualBancarioPdf As Windows.Forms.Button
 	Friend WithEvents Label2 As Windows.Forms.Label
 	Friend WithEvents TtSumatorio As Windows.Forms.ToolTip
+	Friend WithEvents BtnAnalisis As Windows.Forms.Button
 End Class

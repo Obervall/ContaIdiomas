@@ -290,4 +290,7 @@ Hilfe finden Sie über die nebenstehende PDF-Schaltfläche.</value>
   <data name="Label2.Text" xml:space="preserve">
     <value>* Rechtsklick auf eine Beschreibung zum Filtern - F6 hebt Filter auf.</value>
   </data>
+  <data name="ToolTipAnalisis" xml:space="preserve">
+    <value>Kostenanalyse</value>
+  </data>
 </root>

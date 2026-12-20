@@ -1237,4 +1237,40 @@ Pots fer-ho sortint i tornant a entrar al programa.</value>
   <data name="ClasificacionAhorro" xml:space="preserve">
     <value>ESTALVIS</value>
   </data>
+  <data name="TodoElAño" xml:space="preserve">
+    <value>Tot l'any</value>
+  </data>
+  <data name="TodasLasCuentas" xml:space="preserve">
+    <value>Tots els comptes</value>
+  </data>
+  <data name="CuentasSinTarjetas" xml:space="preserve">
+    <value>Comptes principals (sense targetes)</value>
+  </data>
+  <data name="TodasLasClasificaciones" xml:space="preserve">
+    <value>Totes les classificacions</value>
+  </data>
+  <data name="SinDatosAnteriores" xml:space="preserve">
+    <value>Sense dades en període anterior</value>
+  </data>
+  <data name="PromedioUltimos6Meses" xml:space="preserve">
+    <value>Mitjana últims 6 mesos</value>
+  </data>
+  <data name="SinIngresosPeriodo" xml:space="preserve">
+    <value>Sense ingressos registrats</value>
+  </data>
+  <data name="TopConceptos" xml:space="preserve">
+    <value>Top Conceptes</value>
+  </data>
+  <data name="GastosPorCuenta" xml:space="preserve">
+    <value>Per Compte Bancari</value>
+  </data>
+  <data name="VsAnterior" xml:space="preserve">
+    <value>vs anterior</value>
+  </data>
+  <data name="RatioGastoIngreso" xml:space="preserve">
+    <value>Despesa / Ingrés</value>
+  </data>
+  <data name="DelGasto" xml:space="preserve">
+    <value>de la despesa</value>
+  </data>
 </root>

@@ -8104,4 +8104,7 @@ to Premium at any time.</value>
   <data name="OrdenadoPorDescripciónToolStripMenuItem.Text" xml:space="preserve">
     <value>By description</value>
   </data>
+  <data name="AnálisisGastosToolStripMenuItem.Text" xml:space="preserve">
+    <value>Expense Analysis</value>
+  </data>
 </root>

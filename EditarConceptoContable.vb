@@ -38,13 +38,10 @@ Public Class EditarConceptoContable
         TxtDescripcion.Text = If(filaGrid.Cells(idxDesc).Value, "").ToString()
         TxtNota.Text = If(idxNotas >= 0 AndAlso filaGrid.Cells(idxNotas).Value IsNot Nothing, filaGrid.Cells(idxNotas).Value.ToString(), "")
 
-        ' Llenamos el combo de Clasificación en el idioma activo y cargamos su valor actual
-        CmbClasificacion.DropDownStyle = ComboBoxStyle.DropDownList
-        ActualizarIdiomaComboClasificacion(CmbClasificacion)
-
-        Dim valorNaturaleza As Integer = 0
+        ' 1. Capturamos el valor numérico guardado en ClasificacionCON
+        Dim valorClasificacion As Integer = 0
         If idxNat >= 0 AndAlso filaGrid.Cells(idxNat).Value IsNot Nothing Then
-            Integer.TryParse(filaGrid.Cells(idxNat).Value.ToString(), valorNaturaleza)
+            Integer.TryParse(filaGrid.Cells(idxNat).Value.ToString(), valorClasificacion)
         End If
 
         ' ======================================================================
@@ -53,6 +50,7 @@ Public Class EditarConceptoContable
         Dim tipoOriginalBD As String
         Dim textoEspecialRecurso As String = resManager.GetString("Tipo_Especial").Trim().ToUpper()
         Dim textoGastoRecurso As String = resManager.GetString("Tipo_Gasto").Trim().ToUpper()
+        Dim textoIngresoRecurso As String = resManager.GetString("Tipo_Ingreso").Trim().ToUpper()
 
         If tipoTextoGrid = textoEspecialRecurso Then
             TxtTipoConcepto.Text = tipoTextoGrid
@@ -60,30 +58,39 @@ Public Class EditarConceptoContable
         ElseIf tipoTextoGrid = textoGastoRecurso OrElse tipoTextoGrid = "GASTO" Then
             TxtTipoConcepto.Text = tipoTextoGrid
             tipoOriginalBD = "GASTO"
+        ElseIf tipoTextoGrid = textoIngresoRecurso OrElse tipoTextoGrid = "INGRESO" Then
+            TxtTipoConcepto.Text = tipoTextoGrid
+            tipoOriginalBD = "INGRESO"
         Else
             TxtTipoConcepto.Text = tipoTextoGrid
             tipoOriginalBD = tipoTextoGrid
         End If
 
-        ' Posicionamos el combo según el valor numérico guardado (1..4 -> índice 0..3)
-        If tipoOriginalBD = "GASTO" AndAlso valorNaturaleza >= 1 AndAlso valorNaturaleza <= 4 Then
-            CmbClasificacion.SelectedIndex = valorNaturaleza - 1
+        ' ======================================================================
+        ' 3. LLENAR EL COMBO SEGÚN SI ES INGRESO O GASTO Y POSICIONARLO
+        ' ======================================================================
+        Dim esIngreso As Boolean = (tipoOriginalBD = "INGRESO")
+        CmbClasificacion.DropDownStyle = ComboBoxStyle.DropDownList
+        ActualizarIdiomaComboClasificacion(CmbClasificacion, esIngreso)
+
+        If esIngreso Then
+            CmbClasificacion.SelectedIndex = If(valorClasificacion >= 1, 1, 0)
         ElseIf tipoOriginalBD = "GASTO" Then
-            CmbClasificacion.SelectedIndex = 0
+            CmbClasificacion.SelectedIndex = If(valorClasificacion >= 0 AndAlso valorClasificacion <= 4, valorClasificacion, 1)
         Else
-            CmbClasificacion.SelectedIndex = -1
+            CmbClasificacion.SelectedIndex = 0
         End If
 
         ' Comprobamos si es un concepto protegido del sistema
-        Dim textoValidarLimpio As String = codigoEnEspañol.Replace("_", "").Replace(" ", "").Trim().ToUpper()
-        Dim esConceptoSistema As Boolean = ConceptosMuestraSistema.Contains(codigoEnEspañol) OrElse ConceptosMuestraSistema.Contains(textoValidarLimpio)
+        Dim baseCodigo As String = If(String.IsNullOrEmpty(codigoEnEspañol), TxtNombre.Text, codigoEnEspañol)
+        Dim textoValidarLimpio As String = baseCodigo.Replace("_", "").Replace(" ", "").Trim().ToUpper()
+        Dim esConceptoSistema As Boolean = ConceptosMuestraSistema.Contains(baseCodigo) OrElse ConceptosMuestraSistema.Contains(textoValidarLimpio)
 
         ' ======================================================================
         ' 3. EVALUAR MODO (Editar o Eliminar) CON EXCEPCIÓN PARA "ESPECIAL"
         ' ======================================================================
         If vEditar = "SI" Then
-            If tipoOriginalBD = "ESPECIAL" OrElse (esConceptoSistema AndAlso tipoOriginalBD <> "GASTO") Then
-                ' Conceptos ESPECIALES o INGRESOS del sistema: bloqueo total
+            If tipoOriginalBD = "ESPECIAL" Then
                 TxtNombre.Enabled = False
                 TxtDescripcion.Enabled = False
                 TxtNota.Enabled = False
@@ -92,8 +99,8 @@ Public Class EditarConceptoContable
                 BtnEliminar.Enabled = False
                 LblEditando.Text = rmse.GetString("Concepto_No_Editable")
                 BtnCancelar.Select()
-            ElseIf esConceptoSistema AndAlso tipoOriginalBD = "GASTO" Then
-                ' Conceptos de GASTO del sistema: protegemos texto/código pero permitimos cambiar Clasificación
+            ElseIf esConceptoSistema Then
+                ' Conceptos del sistema (GASTO o INGRESO): solo permitimos cambiar su Clasificación
                 TxtNombre.Enabled = False
                 TxtDescripcion.Enabled = False
                 TxtNota.Enabled = False
@@ -102,11 +109,11 @@ Public Class EditarConceptoContable
                 BtnEliminar.Enabled = False
                 CmbClasificacion.Select()
             Else
-                ' Conceptos creados por el usuario: edición completa
+                ' Conceptos del usuario: edición completa
                 TxtNombre.Enabled = True
                 TxtDescripcion.Enabled = True
                 TxtNota.Enabled = True
-                CmbClasificacion.Enabled = (tipoOriginalBD = "GASTO")
+                CmbClasificacion.Enabled = True
                 BtnAceptar.Enabled = True
                 BtnEliminar.Enabled = False
                 TxtNombre.Select()
@@ -167,7 +174,7 @@ Public Class EditarConceptoContable
 
         Dim valorClasificacion As Integer = 0
         If CmbClasificacion.Enabled AndAlso CmbClasificacion.SelectedIndex >= 0 Then
-            valorClasificacion = CmbClasificacion.SelectedIndex + 1
+            valorClasificacion = CmbClasificacion.SelectedIndex
         End If
 
         ' 2. OBTENER EL ID NUMÉRICO REAL BUSCANDO POR CAMPO (Inmune a cambios de orden de columnas)
@@ -226,11 +233,11 @@ Public Class EditarConceptoContable
         ' =========================================================================
         ' 2. OBTENER EL ID NUMÉRICO DIRECTO DESDE EL GRID DE LA PANTALLA ANTERIOR
         ' =========================================================================
-        Dim idConcepto As Integer = 0
+        Dim idConcepto As Integer
         Try
             Dim filaActual As Integer = frmConceptosContables.DgvConceptos.CurrentRow.Index
-            ' Extraemos el ID numérico real guardado en la celda oculta (4)
-            idConcepto = Convert.ToInt32(frmConceptosContables.DgvConceptos.Rows(filaActual).Cells(4).Value)
+            Dim idxId As Integer = ObtenerIndiceColumnaGrid(frmConceptosContables.DgvConceptos, "IdConceptoCON")
+            idConcepto = Convert.ToInt32(frmConceptosContables.DgvConceptos.Rows(filaActual).Cells(idxId).Value)
         Catch ex As Exception
             MessageBox.Show(resManager.GetString("ErrorRecuperarID"), resManager.GetString("Error"), MessageBoxButtons.OK, MessageBoxIcon.Error)
             Exit Sub

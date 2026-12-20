@@ -8122,4 +8122,7 @@ jederzeit zur Premium-Version wechseln.</value>
   <data name="OrdenadoPorDescripciónToolStripMenuItem.Text" xml:space="preserve">
     <value>Nach Beschreibung</value>
   </data>
+  <data name="AnálisisGastosToolStripMenuItem.Text" xml:space="preserve">
+    <value>Kostenanalyse</value>
+  </data>
 </root>

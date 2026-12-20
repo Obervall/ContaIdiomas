@@ -69,7 +69,7 @@ Partial Class EditarConceptoContable
 		Me.CmbClasificacion.AutoCompleteSource = System.Windows.Forms.AutoCompleteSource.ListItems
 		resources.ApplyResources(Me.CmbClasificacion, "CmbClasificacion")
 		Me.CmbClasificacion.FormattingEnabled = True
-		Me.CmbClasificacion.Items.AddRange(New Object() {resources.GetString("CmbClasificacion.Items"), resources.GetString("CmbClasificacion.Items1"), resources.GetString("CmbClasificacion.Items2"), resources.GetString("CmbClasificacion.Items3")})
+		Me.CmbClasificacion.Items.AddRange(New Object() {resources.GetString("CmbClasificacion.Items"), resources.GetString("CmbClasificacion.Items1"), resources.GetString("CmbClasificacion.Items2"), resources.GetString("CmbClasificacion.Items3"), resources.GetString("CmbClasificacion.Items4")})
 		Me.CmbClasificacion.Name = "CmbClasificacion"
 		'
 		'TxtTipoConcepto

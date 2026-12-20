@@ -185,4 +185,7 @@ Pueden ser Números (1,2,3,4..) o Letras
   <data name="SeleccionarClasificacion" xml:space="preserve">
     <value>Seleccionar la Clasificación del Concepto Contable</value>
   </data>
+  <data name="CmbClasificacion.Items4" xml:space="preserve">
+    <value>AHORRO</value>
+  </data>
 </root>

@@ -290,4 +290,7 @@ Pour obtenir de l’aide, cliquez sur le bouton PDF à côté.</value>
   <data name="Label2.Text" xml:space="preserve">
     <value>* Clic droit sur une description pour filtrer - F6 pour effacer les filtres.</value>
   </data>
+  <data name="ToolTipAnalisis" xml:space="preserve">
+    <value>Analyse des dépenses</value>
+  </data>
 </root>

@@ -1237,4 +1237,40 @@ Puede hacerlo saliendo y volviendo a entrar al programa.</value>
   <data name="ClasificacionAhorro" xml:space="preserve">
     <value>AHORRO</value>
   </data>
+  <data name="TodoElAño" xml:space="preserve">
+    <value>Todo el año</value>
+  </data>
+  <data name="TodasLasCuentas" xml:space="preserve">
+    <value>Todas las cuentas</value>
+  </data>
+  <data name="CuentasSinTarjetas" xml:space="preserve">
+    <value>Cuentas principales (sin tarjetas)</value>
+  </data>
+  <data name="TodasLasClasificaciones" xml:space="preserve">
+    <value>Todas las clasificaciones</value>
+  </data>
+  <data name="SinDatosAnteriores" xml:space="preserve">
+    <value>Sin datos en periodo anterior</value>
+  </data>
+  <data name="PromedioUltimos6Meses" xml:space="preserve">
+    <value>Promedio últimos 6 meses</value>
+  </data>
+  <data name="SinIngresosPeriodo" xml:space="preserve">
+    <value>Sin ingresos registrados</value>
+  </data>
+  <data name="TopConceptos" xml:space="preserve">
+    <value>Top Conceptos</value>
+  </data>
+  <data name="GastosPorCuenta" xml:space="preserve">
+    <value>Por Cuenta Bancaria</value>
+  </data>
+  <data name="VsAnterior" xml:space="preserve">
+    <value>vs anterior</value>
+  </data>
+  <data name="RatioGastoIngreso" xml:space="preserve">
+    <value>Gasto / Ingreso</value>
+  </data>
+  <data name="DelGasto" xml:space="preserve">
+    <value>del gasto</value>
+  </data>
 </root>

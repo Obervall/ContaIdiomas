@@ -1488,25 +1488,28 @@ Module Funciones
         End Try
     End Sub
 
-    Public Sub ActualizarIdiomaComboClasificacion(ByVal combo As ComboBox)
+    Public Sub ActualizarIdiomaComboClasificacion(ByVal combo As ComboBox, Optional ByVal esIngreso As Boolean = False)
         Try
-            ' Guardamos la posición que tenía seleccionada el usuario
             Dim posicionActual As Integer = combo.SelectedIndex
-
-            ' Limpiamos los elementos e insertamos las traducciones oficiales desde ResX
             combo.Items.Clear()
-            combo.Items.Add(If(resManager.GetString("ClasificacionEsencial"), "Esencial").ToUpper()) ' Posición 0 -> ESENCIAL
-            combo.Items.Add(If(resManager.GetString("ClasificacionOpcional"), "Opcional").ToUpper()) ' Posición 1 -> OPCIONAL
-            combo.Items.Add(If(resManager.GetString("ClasificacionDeuda"), "Deuda").ToUpper())       ' Posición 2 -> DEUDA
-            combo.Items.Add(If(resManager.GetString("ClasificacionAhorro"), "Ahorro").ToUpper())       ' Posición 3 -> AHORRO
-            ' Restauramos la posición del usuario de forma segura
+
+            If esIngreso Then
+                combo.Items.Add("-") ' Posición 0 -> Guarda 0 (Excluido del análisis)
+                combo.Items.Add(If(resManager.GetString("ClasificacionIncluir"), "Incluir").ToUpper()) ' Posición 1 -> Guarda 1 (Computable)
+            Else
+                combo.Items.Add("-") ' Posición 0 -> Guarda 0 (Excluido del análisis)
+                combo.Items.Add(If(resManager.GetString("ClasificacionEsencial"), "Esencial").ToUpper()) ' Posición 1 -> Guarda 1
+                combo.Items.Add(If(resManager.GetString("ClasificacionOpcional"), "Opcional").ToUpper()) ' Posición 2 -> Guarda 2
+                combo.Items.Add(If(resManager.GetString("ClasificacionDeuda"), "Deuda").ToUpper())       ' Posición 3 -> Guarda 3
+                combo.Items.Add(If(resManager.GetString("ClasificacionAhorro"), "Ahorro").ToUpper())     ' Posición 4 -> Guarda 4
+            End If
+
             If posicionActual >= 0 AndAlso posicionActual < combo.Items.Count Then
                 combo.SelectedIndex = posicionActual
             Else
-                combo.SelectedIndex = 0
+                combo.SelectedIndex = 1 ' Por defecto Incluido / Esencial
             End If
         Catch ex As Exception
-            ' Evita errores si las Keys aún no están dadas de alta en el diseño del formulario
         End Try
     End Sub
 
@@ -3680,7 +3683,7 @@ Module Funciones
                     cmdAlter.ExecuteNonQuery()
 
                     ' Inicializamos en una sola sentencia: 0 si TipoCON es INGRESO o ESPECIAL, 1 en el resto (GASTO)
-                    cmdAlter.CommandText = "UPDATE conceptos SET ClasificacionCON = IIf(UCase(Trim(TipoCON)) = 'INGRESO' OR UCase(Trim(TipoCON)) = 'ESPECIAL', 0, 1)"
+                    cmdAlter.CommandText = "UPDATE conceptos SET ClasificacionCON = IIf(UCase(Trim(TipoCON)) = 'ESPECIAL', 0, 1)"
                     cmdAlter.ExecuteNonQuery()
                 End Using
             End If

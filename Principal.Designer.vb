@@ -88,6 +88,8 @@ Partial Class Principal
 		Me.ToolStripSeparator2 = New System.Windows.Forms.ToolStripSeparator()
 		Me.MnuEvolucionCuentas = New System.Windows.Forms.ToolStripMenuItem()
 		Me.MnuEvolucionConceptos = New System.Windows.Forms.ToolStripMenuItem()
+		Me.ToolStripSeparator7 = New System.Windows.Forms.ToolStripSeparator()
+		Me.AnálisisGastosToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
 		Me.HerramientasToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
 		Me.HacerCopiaDeSeguridadToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
 		Me.RestaurarCopiaDeSeguridadToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
@@ -155,8 +157,6 @@ Partial Class Principal
 		Me.ButtonActualizar = New System.Windows.Forms.Button()
 		Me.PictureBox1 = New System.Windows.Forms.PictureBox()
 		Me.BtnStore = New System.Windows.Forms.Button()
-		Me.AnálisisGastosToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
-		Me.ToolStripSeparator7 = New System.Windows.Forms.ToolStripSeparator()
 		Me.BarraDeMenu.SuspendLayout()
 		Me.BarraDeEstado.SuspendLayout()
 		Me.BarraDeHerramientas.SuspendLayout()
@@ -513,6 +513,16 @@ Partial Class Principal
 		'
 		resources.ApplyResources(Me.MnuEvolucionConceptos, "MnuEvolucionConceptos")
 		Me.MnuEvolucionConceptos.Name = "MnuEvolucionConceptos"
+		'
+		'ToolStripSeparator7
+		'
+		Me.ToolStripSeparator7.Name = "ToolStripSeparator7"
+		resources.ApplyResources(Me.ToolStripSeparator7, "ToolStripSeparator7")
+		'
+		'AnálisisGastosToolStripMenuItem
+		'
+		resources.ApplyResources(Me.AnálisisGastosToolStripMenuItem, "AnálisisGastosToolStripMenuItem")
+		Me.AnálisisGastosToolStripMenuItem.Name = "AnálisisGastosToolStripMenuItem"
 		'
 		'HerramientasToolStripMenuItem
 		'
@@ -883,16 +893,6 @@ Partial Class Principal
 		resources.ApplyResources(Me.BtnStore, "BtnStore")
 		Me.BtnStore.Name = "BtnStore"
 		Me.BtnStore.UseVisualStyleBackColor = True
-		'
-		'AnálisisGastosToolStripMenuItem
-		'
-		resources.ApplyResources(Me.AnálisisGastosToolStripMenuItem, "AnálisisGastosToolStripMenuItem")
-		Me.AnálisisGastosToolStripMenuItem.Name = "AnálisisGastosToolStripMenuItem"
-		'
-		'ToolStripSeparator7
-		'
-		Me.ToolStripSeparator7.Name = "ToolStripSeparator7"
-		resources.ApplyResources(Me.ToolStripSeparator7, "ToolStripSeparator7")
 		'
 		'Principal
 		'

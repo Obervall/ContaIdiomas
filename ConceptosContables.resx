@@ -1505,4 +1505,28 @@
   <data name="&gt;&gt;$this.Type" xml:space="preserve">
     <value>System.Windows.Forms.Form, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
+  <data name="CmbTipoConcepto.Items1" xml:space="preserve">
+    <value>INGRESO</value>
+  </data>
+  <data name="CmbTipoConcepto.Items2" xml:space="preserve">
+    <value>ESPECIAL</value>
+  </data>
+  <data name="ListadoConceptosContablesFiltrado" xml:space="preserve">
+    <value>Listado de Conceptos Contables. Filtrado por:</value>
+  </data>
+  <data name="ListadoConceptosContables" xml:space="preserve">
+    <value>Listado de Conceptos Contables.</value>
+  </data>
+  <data name="Concepto_Contable" xml:space="preserve">
+    <value>Concepto Contable</value>
+  </data>
+  <data name="Desc_TRASPASO" xml:space="preserve">
+    <value>Concepto de sistema para el traspaso entre cuentas bancarias, sirve para disposiciones del cajero...</value>
+  </data>
+  <data name="Desc_SALDO" xml:space="preserve">
+    <value>Concepto de sistema para el Saldo Inicial</value>
+  </data>
+  <data name="CmbTipoConcepto.Items" xml:space="preserve">
+    <value>GASTO</value>
+  </data>
 </root>

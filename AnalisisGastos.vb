@@ -7,18 +7,39 @@ Imports System.Windows.Forms.DataVisualization.Charting
 Public Class AnalisisGastos
 
     Private cargandoCombos As Boolean = True
+    Private filtroClasificacionSQL As String
 
     Private Sub AnalisisGastos_Load(sender As Object, e As EventArgs) Handles MyBase.Load
+
+		If My.Settings.FormPosicionAnalisis <> System.Drawing.Point.Empty Then
+			' Opcional: Validar que la posición guardada esté dentro de la pantalla visible
+			Me.StartPosition = FormStartPosition.Manual
+			Me.Location = My.Settings.FormPosicionAnalisis
+		End If
+
+        Dim colsGuardadas As Integer = My.Settings.AnalisisGastosColumnas
+        If colsGuardadas < NudColumnas.Minimum OrElse colsGuardadas > NudColumnas.Maximum Then colsGuardadas = 10
+        NudColumnas.Value = colsGuardadas
+
         cargandoCombos = True
 
         CmbEjercicio.DropDownStyle = ComboBoxStyle.DropDownList
         CmbMes.DropDownStyle = ComboBoxStyle.DropDownList
         CmbCuenta.DropDownStyle = ComboBoxStyle.DropDownList
+        CmbClasificacion.DropDownStyle = ComboBoxStyle.DropDownList
 
         CargarCombosFiltro()
 
         cargandoCombos = False
         ActualizarAnalisisCompleto()
+    End Sub
+
+    Private Sub NudColumnas_ValueChanged(sender As Object, e As EventArgs) Handles NudColumnas.ValueChanged
+        If Not cargandoCombos Then
+            My.Settings.AnalisisGastosColumnas = CInt(NudColumnas.Value)
+            My.Settings.Save()
+            ActualizarAnalisisCompleto()
+        End If
     End Sub
 
     ' =========================================================================
@@ -57,9 +78,11 @@ Public Class AnalisisGastos
             CmbMes.SelectedIndex = 0
         End If
 
-        ' C) Cuentas Bancarias (Índice 0 = Todas las cuentas)
+        ' C) Cuentas Bancarias (-1 = Todas las cuentas [por defecto], 0 = Sin tarjetas, >0 = Cuenta concreta)
         CmbCuenta.Items.Clear()
-        CmbCuenta.Items.Add(New ItemCuenta With {.Id = 0, .Nombre = If(resManager.GetString("TodasLasCuentas"), "Todas las cuentas")})
+        CmbCuenta.Items.Add(New ItemCuenta With {.Id = -1, .Nombre = If(resManager.GetString("TodasLasCuentas"), "Todas las cuentas")})
+        CmbCuenta.Items.Add(New ItemCuenta With {.Id = 0, .Nombre = If(resManager.GetString("CuentasSinTarjetas"), "Cuentas principales (sin tarjetas)")})
+
         Using cmdCta As New OleDbCommand("SELECT IdCuentaCUE, NombreCUE FROM cuentas ORDER BY NombreCUE ASC", conexion1)
             Using drCta As OleDbDataReader = cmdCta.ExecuteReader()
                 While drCta.Read()
@@ -70,8 +93,16 @@ Public Class AnalisisGastos
                 End While
             End Using
         End Using
-        CmbCuenta.SelectedIndex = 0
+        CmbCuenta.SelectedIndex = 0 ' Selecciona "Todas las cuentas" por defecto
 
+        ' D) Clasificación del gasto (Índice 0 = Todas, 1 = Esencial, 2 = Opcional, 3 = Deuda, 4 = Ahorro)
+        CmbClasificacion.Items.Clear()
+        CmbClasificacion.Items.Add(If(resManager.GetString("TodasLasClasificaciones"), "Todas las clasificaciones"))
+        CmbClasificacion.Items.Add(If(resManager.GetString("ClasificacionEsencial"), "Esencial").ToUpper())
+        CmbClasificacion.Items.Add(If(resManager.GetString("ClasificacionOpcional"), "Opcional").ToUpper())
+        CmbClasificacion.Items.Add(If(resManager.GetString("ClasificacionDeuda"), "Deuda").ToUpper())
+        CmbClasificacion.Items.Add(If(resManager.GetString("ClasificacionAhorro"), "Ahorro").ToUpper())
+        CmbClasificacion.SelectedIndex = 0
     End Sub
 
     ' =========================================================================
@@ -89,7 +120,14 @@ Public Class AnalisisGastos
         If Not cargandoCombos Then ActualizarAnalisisCompleto()
     End Sub
 
+    Private Sub CmbClasificacion_SelectedIndexChanged(sender As Object, e As EventArgs) Handles CmbClasificacion.SelectedIndexChanged
+        If Not cargandoCombos Then ActualizarAnalisisCompleto()
+    End Sub
+
     Private Sub BtnActualizar_Click(sender As Object, e As EventArgs) Handles BtnActualizar.Click
+        cargandoCombos = True
+        CargarCombosFiltro()
+        cargandoCombos = False
         ActualizarAnalisisCompleto()
     End Sub
 
@@ -103,46 +141,60 @@ Public Class AnalisisGastos
         Dim añoSel As Integer = CInt(CmbEjercicio.SelectedItem)
         Dim mesSel As Integer = CmbMes.SelectedIndex ' 0 = Todo el año, 1..12 = Mes concreto
 
-        ' Capturamos el ID numérico de la cuenta seleccionada (0 = Todas las cuentas)
+        ' Capturamos el ID numérico de la cuenta seleccionada:
+        ' 0 = Cuentas principales (sin tarjetas), -1 = Todas las cuentas, >0 = Cuenta concreta
         Dim cuentaObj As ItemCuenta = TryCast(CmbCuenta.SelectedItem, ItemCuenta)
         Dim idCuentaSel As Integer = If(cuentaObj IsNot Nothing, cuentaObj.Id, 0)
 
-        ' Filtro SQL dinámico común para el periodo seleccionado
-        Dim filtroWhere As String = " WHERE EjercicioAPU = " & añoSel
-        If mesSel > 0 Then
-            filtroWhere &= " AND Month(FechaAPU) = " & mesSel
-        End If
+        Dim filtroCuentaSQL As String = ""
         If idCuentaSel > 0 Then
-            filtroWhere &= " AND CuentaAPU = " & idCuentaSel
+            filtroCuentaSQL = " AND apuntes.CuentaAPU = " & idCuentaSel
+        ElseIf idCuentaSel = 0 Then
+            filtroCuentaSQL = " AND cuentas.TipoCUE <> 7"
+        End If
+
+        ' Capturamos el filtro de Clasificación (0 = Todas, 1..4 = Esencial..Ahorro)
+        Dim clasSel As Integer = CmbClasificacion.SelectedIndex
+        Dim filtroClasificacionSQL As String = If(clasSel > 0, " AND conceptos.ClasificacionCON = " & clasSel, " AND conceptos.ClasificacionCON > 0")
+
+        ' Cláusula FROM común con doble JOIN con paréntesis (obligatorio en Microsoft Access)
+        Dim fromConJoins As String = " FROM (apuntes INNER JOIN conceptos ON apuntes.ConceptoAPU = conceptos.IdConceptoCON) " &
+                                     "INNER JOIN cuentas ON apuntes.CuentaAPU = cuentas.IdCuentaCUE "
+
+        ' Filtro SQL dinámico común
+        Dim filtroWhere As String = " WHERE apuntes.EjercicioAPU = " & añoSel & filtroCuentaSQL
+        If mesSel > 0 Then
+            filtroWhere &= " AND Month(apuntes.FechaAPU) = " & mesSel
         End If
 
         ' ---------------------------------------------------------------------
         ' KPI 1: GASTO DEL PERIODO Y COMPARATIVA VS PERIODO ANTERIOR
         ' ---------------------------------------------------------------------
-        Dim gastoActual As Decimal = ObtenerSumaSQL("SELECT SUM(ImporteAPU) FROM apuntes" & filtroWhere & " AND ImporteAPU < 0")
-        gastoActual = Math.Abs(gastoActual)
+        Dim sqlGastoActual As String = "SELECT SUM(apuntes.ImporteAPU)" & fromConJoins &
+                                       filtroWhere & " AND apuntes.ImporteAPU < 0" & filtroClasificacionSQL
+        Dim gastoActual As Decimal = Math.Abs(ObtenerSumaSQL(sqlGastoActual))
         LblSumaGastos.Text = gastoActual.ToString("N2") & " " & vMoneda
 
         ' Calculamos periodo anterior (si es mes concreto -> mes anterior; si es año completo -> año anterior)
         Dim filtroAnterior As String = ""
         If mesSel > 1 Then
-            filtroAnterior = " WHERE EjercicioAPU = " & añoSel & " AND Month(FechaAPU) = " & (mesSel - 1)
+            filtroAnterior = " WHERE apuntes.EjercicioAPU = " & añoSel & " AND Month(apuntes.FechaAPU) = " & (mesSel - 1) & filtroCuentaSQL
         ElseIf mesSel = 1 Then
-            filtroAnterior = " WHERE EjercicioAPU = " & (añoSel - 1) & " AND Month(FechaAPU) = 12"
+            filtroAnterior = " WHERE apuntes.EjercicioAPU = " & (añoSel - 1) & " AND Month(apuntes.FechaAPU) = 12" & filtroCuentaSQL
         Else
-            filtroAnterior = " WHERE EjercicioAPU = " & (añoSel - 1)
-        End If
-        If idCuentaSel > 0 Then
-            filtroAnterior &= " AND CuentaAPU = " & idCuentaSel
+            filtroAnterior = " WHERE apuntes.EjercicioAPU = " & (añoSel - 1) & filtroCuentaSQL
         End If
 
-        Dim gastoAnterior As Decimal = Math.Abs(ObtenerSumaSQL("SELECT SUM(ImporteAPU) FROM apuntes" & filtroAnterior & " AND ImporteAPU < 0"))
+        Dim sqlGastoAnterior As String = "SELECT SUM(apuntes.ImporteAPU)" & fromConJoins &
+                                         filtroAnterior & " AND apuntes.ImporteAPU < 0" & filtroClasificacionSQL
+        Dim gastoAnterior As Decimal = Math.Abs(ObtenerSumaSQL(sqlGastoAnterior))
 
         If gastoAnterior > 0D Then
             Dim diff As Decimal = gastoActual - gastoAnterior
             Dim pct As Decimal = (diff / gastoAnterior) * 100D
             Dim signo As String = If(diff > 0, "+", "")
-            LblSubGastosPeriodo.Text = String.Format("{0}{1:N2} {2} ({0}{3:N1}%) vs anterior", signo, diff, vMoneda, pct)
+            Dim txtVsAnterior As String = If(resManager.GetString("VsAnterior"), "vs anterior")
+            LblSubGastosPeriodo.Text = String.Format("{0}{1:N2} {2} ({0}{3:N1}%) {4}", signo, diff, vMoneda, pct, txtVsAnterior)
             LblSubGastosPeriodo.ForeColor = If(diff <= 0, Color.DarkGreen, Color.Firebrick)
         Else
             LblSubGastosPeriodo.Text = If(resManager.GetString("SinDatosAnteriores"), "Sin datos en periodo anterior")
@@ -150,18 +202,16 @@ Public Class AnalisisGastos
         End If
 
         ' ---------------------------------------------------------------------
-        ' KPI 2: MEDIA MENSUAL (ÚLTIMOS 6 MESES CON ACTIVIDAD O DEL AÑO)
+        ' KPI 2: MEDIA MENSUAL (ÚLTIMOS 6 MESES)
         ' ---------------------------------------------------------------------
         Dim fechaRef As Date = If(mesSel > 0, New Date(añoSel, mesSel, Date.DaysInMonth(añoSel, mesSel)), New Date(añoSel, 12, 31))
         Dim fechaHace6M As Date = fechaRef.AddMonths(-5)
         fechaHace6M = New Date(fechaHace6M.Year, fechaHace6M.Month, 1)
 
-        Dim sql6M As String = "SELECT SUM(ImporteAPU) FROM apuntes WHERE ImporteAPU < 0 " &
-                              "AND FechaAPU >= #" & fechaHace6M.ToString("yyyy-MM-dd") & "# " &
-                              "AND FechaAPU <= #" & fechaRef.ToString("yyyy-MM-dd") & "#"
-        If idCuentaSel > 0 Then
-            sql6M &= " AND CuentaAPU = " & idCuentaSel
-        End If
+        Dim sql6M As String = "SELECT SUM(apuntes.ImporteAPU)" & fromConJoins &
+                              "WHERE apuntes.ImporteAPU < 0" & filtroClasificacionSQL & filtroCuentaSQL &
+                              " AND apuntes.FechaAPU >= #" & fechaHace6M.ToString("yyyy-MM-dd") & "# " &
+                              "AND apuntes.FechaAPU <= #" & fechaRef.ToString("yyyy-MM-dd") & "#"
 
         Dim total6M As Decimal = Math.Abs(ObtenerSumaSQL(sql6M))
         Dim mediaMensual As Decimal = total6M / 6D
@@ -169,9 +219,11 @@ Public Class AnalisisGastos
         LblSubRitmoGasto.Text = If(resManager.GetString("PromedioUltimos6Meses"), "Promedio últimos 6 meses")
 
         ' ---------------------------------------------------------------------
-        ' KPI 3: TASA DE AHORRO Y RATIO GASTO / INGRESO
+        ' KPI 3: TASA DE AHORRO Y RATIO GASTO / INGRESO (Ingresos con ClasificacionCON > 0)
         ' ---------------------------------------------------------------------
-        Dim ingresosActual As Decimal = ObtenerSumaSQL("SELECT SUM(ImporteAPU) FROM apuntes" & filtroWhere & " AND ImporteAPU > 0")
+        Dim sqlIngresos As String = "SELECT SUM(apuntes.ImporteAPU)" & fromConJoins &
+                                    filtroWhere & " AND apuntes.ImporteAPU > 0 AND conceptos.ClasificacionCON > 0"
+        Dim ingresosActual As Decimal = ObtenerSumaSQL(sqlIngresos)
 
         If ingresosActual > 0D Then
             Dim ahorroNeto As Decimal = ingresosActual - gastoActual
@@ -180,7 +232,8 @@ Public Class AnalisisGastos
 
             LblTasaAhorro.Text = tasaAhorro.ToString("N1") & " %"
             LblTasaAhorro.ForeColor = If(tasaAhorro >= 0, Color.DarkGreen, Color.Firebrick)
-            LblSubTasaAhorro.Text = String.Format("Gasto / Ingreso: {0:N1}% ({1:N2} {2})", ratioGasto, ahorroNeto, vMoneda)
+            Dim txtGastoIngreso As String = If(resManager.GetString("RatioGastoIngreso"), "Gasto / Ingreso")
+            LblSubTasaAhorro.Text = String.Format("{0}: {1:N1}% ({2:N2} {3})", txtGastoIngreso, ratioGasto, ahorroNeto, vMoneda)
         Else
             LblTasaAhorro.Text = "0,0 %"
             LblTasaAhorro.ForeColor = Color.DimGray
@@ -190,10 +243,9 @@ Public Class AnalisisGastos
         ' ---------------------------------------------------------------------
         ' KPI 4: MAYOR GASTO (TOP CONCEPTO DEL PERIODO)
         ' ---------------------------------------------------------------------
-        Dim sqlTop1 As String = "SELECT TOP 1 conceptos.CodigoCON, SUM(apuntes.ImporteAPU) AS TotalGasto " &
-                                "FROM apuntes INNER JOIN conceptos ON apuntes.ConceptoAPU = conceptos.IdConceptoCON " &
-                                filtroWhere.Replace("WHERE ", "WHERE apuntes.") & " AND apuntes.ImporteAPU < 0 " &
-                                "GROUP BY conceptos.CodigoCON ORDER BY SUM(apuntes.ImporteAPU) ASC"
+        Dim sqlTop1 As String = "SELECT TOP 1 conceptos.CodigoCON, SUM(apuntes.ImporteAPU) AS TotalGasto" & fromConJoins &
+                                filtroWhere & " AND apuntes.ImporteAPU < 0" & filtroClasificacionSQL &
+                                " GROUP BY conceptos.CodigoCON ORDER BY SUM(apuntes.ImporteAPU) ASC"
 
         Using cmdTop As New OleDbCommand(sqlTop1, conexion1)
             Using drTop As OleDbDataReader = cmdTop.ExecuteReader()
@@ -203,7 +255,8 @@ Public Class AnalisisGastos
                     Dim pesoTop As Decimal = If(gastoActual > 0, (impTop / gastoActual) * 100D, 0D)
 
                     LblMayorGasto.Text = codConcepto
-                    LblSubMayorGasto.Text = String.Format("{0:N2} {1} ({2:N1}% del gasto)", impTop, vMoneda, pesoTop)
+                    Dim txtDelGasto As String = If(resManager.GetString("DelGasto"), "del gasto")
+                    LblSubMayorGasto.Text = String.Format("{0:N2} {1} ({2:N1}% {3})", impTop, vMoneda, pesoTop, txtDelGasto)
                 Else
                     LblMayorGasto.Text = "-"
                     LblSubMayorGasto.Text = "0,00 " & vMoneda
@@ -212,59 +265,64 @@ Public Class AnalisisGastos
         End Using
 
         ' ---------------------------------------------------------------------
-        ' GRÁFICOS CIRCULARES (ANILLOS)
+        ' GRÁFICOS DE COLUMNAS
         ' ---------------------------------------------------------------------
-        CargarChartClasificacion(filtroWhere)
-        CargarChartTopConceptos(filtroWhere)
-        CargarChartCuentas(filtroWhere)
+        CargarChartClasificacion(fromConJoins, filtroWhere, filtroClasificacionSQL)
+        CargarChartTopConceptos(fromConJoins, filtroWhere, filtroClasificacionSQL)
+        CargarChartCuentas(fromConJoins, filtroWhere, filtroClasificacionSQL)
     End Sub
 
     ' =========================================================================
     ' 4. GRÁFICO 1: POR CLASIFICACIÓN (ESENCIAL / OPCIONAL / DEUDA / AHORRO)
     ' =========================================================================
-    Private Sub CargarChartClasificacion(filtroWhere As String)
+    Private Sub CargarChartClasificacion(fromConJoins As String, filtroWhere As String, filtroClasificacionSQL As String)
         ConfigurarEstiloAnillo(Chart1, If(resManager.GetString("ClasificacionGasto"), "Clasificación").TrimEnd(":"c).Trim())
-        Dim sql As String = "SELECT conceptos.ClasificacionCON, SUM(apuntes.ImporteAPU) AS Total " &
-        "FROM apuntes INNER JOIN conceptos ON apuntes.ConceptoAPU = conceptos.IdConceptoCON " &
-        filtroWhere.Replace("WHERE ", "WHERE apuntes.") & " AND apuntes.ImporteAPU < 0 " &
-        "GROUP BY conceptos.ClasificacionCON ORDER BY SUM(apuntes.ImporteAPU) ASC"
+
+        Dim sql As String = "SELECT conceptos.ClasificacionCON, SUM(apuntes.ImporteAPU) AS Total" & fromConJoins &
+                            filtroWhere & " AND apuntes.ImporteAPU < 0" & filtroClasificacionSQL &
+                            " GROUP BY conceptos.ClasificacionCON ORDER BY SUM(apuntes.ImporteAPU) ASC"
+
         Using cmd As New OleDbCommand(sql, conexion1)
             Using dr As OleDbDataReader = cmd.ExecuteReader()
                 While dr.Read()
-                    Dim codClas As Integer = If(dr("ClasificacionCON") Is DBNull.Value, 1, Convert.ToInt32(dr("ClasificacionCON")))
+                    Dim codClas As Integer = Convert.ToInt32(dr("ClasificacionCON"))
                     Dim valor As Decimal = Math.Abs(ConvertirDecimalSeguro(dr("Total")))
                     If valor <= 0D Then Continue While
+
                     Dim etiqueta As String = ""
                     Select Case codClas
                         Case 1 : etiqueta = If(resManager.GetString("ClasificacionEsencial"), "Esencial").ToUpper()
                         Case 2 : etiqueta = If(resManager.GetString("ClasificacionOpcional"), "Opcional").ToUpper()
                         Case 3 : etiqueta = If(resManager.GetString("ClasificacionDeuda"), "Deuda").ToUpper()
                         Case 4 : etiqueta = If(resManager.GetString("ClasificacionAhorro"), "Ahorro").ToUpper()
-                        Case Else : etiqueta = If(resManager.GetString("Otros"), "Otros").ToUpper()
                     End Select
-                    AgregarPuntoAnillo(Chart1, etiqueta, valor)
+                    If Not String.IsNullOrEmpty(etiqueta) Then
+                        AgregarPuntoAnillo(Chart1, etiqueta, valor)
+                    End If
                 End While
             End Using
         End Using
+        If Chart1.ChartAreas.Count > 0 Then Chart1.ChartAreas(0).RecalculateAxesScale()
     End Sub
+
     ' =========================================================================
-    ' 5. GRÁFICO 2: TOP 6 CONCEPTOS + "OTROS"
+    ' 5. GRÁFICO 2: TOP 10 CONCEPTOS + "OTROS"
     ' =========================================================================
-    Private Sub CargarChartTopConceptos(filtroWhere As String)
+    Private Sub CargarChartTopConceptos(fromConJoins As String, filtroWhere As String, filtroClasificacionSQL As String)
         ConfigurarEstiloAnillo(Chart2, If(resManager.GetString("TopConceptos"), "Top Conceptos"))
-        Dim sql As String = "SELECT conceptos.CodigoCON, SUM(apuntes.ImporteAPU) AS Total " &
-        "FROM apuntes INNER JOIN conceptos ON apuntes.ConceptoAPU = conceptos.IdConceptoCON " &
-        filtroWhere.Replace("WHERE ", "WHERE apuntes.") & " AND apuntes.ImporteAPU < 0 " &
-        "GROUP BY conceptos.CodigoCON ORDER BY SUM(apuntes.ImporteAPU) ASC"
+        Dim sql As String = "SELECT conceptos.CodigoCON, SUM(apuntes.ImporteAPU) AS Total" & fromConJoins &
+        filtroWhere & " AND apuntes.ImporteAPU < 0" & filtroClasificacionSQL &
+        " GROUP BY conceptos.CodigoCON ORDER BY SUM(apuntes.ImporteAPU) ASC"
         Dim contador As Integer = 0
         Dim sumaOtros As Decimal = 0D
+        Dim maxColumnas As Integer = CInt(NudColumnas.Value)
         Using cmd As New OleDbCommand(sql, conexion1)
             Using dr As OleDbDataReader = cmd.ExecuteReader()
                 While dr.Read()
                     Dim valor As Decimal = Math.Abs(ConvertirDecimalSeguro(dr("Total")))
                     If valor <= 0D Then Continue While
                     contador += 1
-                    If contador <= 6 Then
+                    If contador <= maxColumnas Then
                         Dim nombreConcepto As String = TraducirNombreConcepto(dr("CodigoCON").ToString())
                         AgregarPuntoAnillo(Chart2, nombreConcepto, valor)
                     Else
@@ -276,18 +334,17 @@ Public Class AnalisisGastos
         If sumaOtros > 0D Then
             AgregarPuntoAnillo(Chart2, If(resManager.GetString("Otros"), "Otros").ToUpper(), sumaOtros)
         End If
+        If Chart2.ChartAreas.Count > 0 Then Chart2.ChartAreas(0).RecalculateAxesScale()
     End Sub
+
     ' =========================================================================
     ' 6. GRÁFICO 3: GASTOS POR CUENTA BANCARIA
     ' =========================================================================
-    Private Sub CargarChartCuentas(filtroWhere As String)
+    Private Sub CargarChartCuentas(fromConJoins As String, filtroWhere As String, filtroClasificacionSQL As String)
         ConfigurarEstiloAnillo(Chart3, If(resManager.GetString("GastosPorCuenta"), "Por Cuenta Bancaria"))
-
-        Dim sql As String = "SELECT cuentas.NombreCUE, SUM(apuntes.ImporteAPU) AS Total " &
-                        "FROM apuntes LEFT JOIN cuentas ON apuntes.CuentaAPU = cuentas.IdCuentaCUE " &
-                        filtroWhere.Replace("WHERE ", "WHERE apuntes.") & " AND apuntes.ImporteAPU < 0 " &
-                        "GROUP BY cuentas.NombreCUE ORDER BY SUM(apuntes.ImporteAPU) ASC"
-
+        Dim sql As String = "SELECT cuentas.NombreCUE, SUM(apuntes.ImporteAPU) AS Total" & fromConJoins &
+        filtroWhere & " AND apuntes.ImporteAPU < 0" & filtroClasificacionSQL &
+        " GROUP BY cuentas.NombreCUE ORDER BY SUM(apuntes.ImporteAPU) ASC"
         Using cmd As New OleDbCommand(sql, conexion1)
             Using dr As OleDbDataReader = cmd.ExecuteReader()
                 While dr.Read()
@@ -299,32 +356,45 @@ Public Class AnalisisGastos
                 End While
             End Using
         End Using
+        If Chart3.ChartAreas.Count > 0 Then Chart3.ChartAreas(0).RecalculateAxesScale()
     End Sub
-    ' =========================================================================
-    ' 7. AUXILIARES DE FORMATO DE GRÁFICOS Y CONSULTAS
-    ' =========================================================================
+
     Private Sub ConfigurarEstiloAnillo(grafico As Chart, titulo As String)
         grafico.Series.Clear()
         grafico.Titles.Clear()
         grafico.Legends.Clear()
+
         grafico.Titles.Add(titulo)
         grafico.Titles(0).Font = New Font("Microsoft Sans Serif", 10, FontStyle.Bold)
-        Dim leyenda As New Legend("Leyenda")
-        leyenda.Docking = Docking.Bottom
-        leyenda.Alignment = StringAlignment.Center
-        grafico.Legends.Add(leyenda)
+
+        ' Configuramos el área del gráfico limpia (sin cuadrícula recargada)
+        If grafico.ChartAreas.Count > 0 Then
+            With grafico.ChartAreas(0)
+                .AxisX.MajorGrid.Enabled = False
+                .AxisX.Interval = 1 ' Obliga a mostrar TODAS las etiquetas del eje X sin saltarse ninguna
+                .AxisX.LabelStyle.Font = New Font("Microsoft Sans Serif", 8, FontStyle.Regular)
+                .AxisX.LabelStyle.Angle = -35 ' Inclina ligeramente los nombres largos para que no choquen
+                .AxisY.MajorGrid.LineColor = Color.Gainsboro
+                .AxisY.LabelStyle.Format = "N0"
+                .AxisY.Maximum = Double.NaN
+                .AxisY.Minimum = 0
+            End With
+        End If
+
         Dim serie As New Series("Datos")
-        serie.ChartType = SeriesChartType.Doughnut
-        serie("DoughnutRadius") = "60"
-        serie("PieLabelStyle") = "Disabled" ' Evita textos montados encima del anillo
-        serie.LegendText = "#VALX (#PERCENT{P0})"
+        serie.ChartType = SeriesChartType.Column ' Cambia a SeriesChartType.Bar si prefieres barras horizontales
+        serie.IsValueShownAsLabel = True         ' Muestra el importe exacto encima de cada columna
+        serie.LabelFormat = "N0"
+        serie.Font = New Font("Microsoft Sans Serif", 8, FontStyle.Bold)
+        serie.Palette = ChartColorPalette.BrightPastel
         serie.ToolTip = "#VALX: #VALY{N2} " & vMoneda & " (#PERCENT{P1})"
         grafico.Series.Add(serie)
     End Sub
+
     Private Sub AgregarPuntoAnillo(grafico As Chart, etiqueta As String, valor As Decimal)
-        Dim idx As Integer = grafico.Series("Datos").Points.AddXY(etiqueta, Math.Round(valor, 2))
-        grafico.Series("Datos").Points(idx).LegendText = String.Format("{0} ({1:N0} {2})", etiqueta, valor, vMoneda)
+        grafico.Series("Datos").Points.AddXY(etiqueta, Math.Round(valor, 2))
     End Sub
+
     Private Function ObtenerSumaSQL(sql As String) As Decimal
         Using cmd As New OleDbCommand(sql, conexion1)
             Dim res As Object = cmd.ExecuteScalar()
@@ -350,5 +420,25 @@ Public Class AnalisisGastos
             Return Nombre
         End Function
     End Class
+
+    Private Sub BtnSalir_Click(sender As Object, e As EventArgs) Handles BtnSalir.Click
+        Me.Close()
+    End Sub
+
+    Private Sub AnalisisGastos_FormClosed(sender As Object, e As FormClosedEventArgs) Handles Me.FormClosed
+        frmPrincipal.TsLabelFormulario.Text = resManager.GetString("Usuario") & ": " & txtAvisoBdActiva.Trim() & " " & frmPrincipal.rmse.GetString("MsgEspera")
+    End Sub
+
+    Private Sub Main_FormClosing(sender As Object, e As FormClosingEventArgs) Handles MyBase.FormClosing
+        ' Si el formulario está minimizado o maximizado, guardamos su estado "Normal"
+        ' para evitar que la próxima vez se abra deformado.
+        If Me.WindowState = FormWindowState.Normal Then
+            My.Settings.FormPosicionAnalisis = Me.Location
+        Else
+            My.Settings.FormPosicionAnalisis = Me.RestoreBounds.Location
+        End If
+        ' Guardar los cambios en el disco duro
+        My.Settings.Save()
+    End Sub
 
 End Class

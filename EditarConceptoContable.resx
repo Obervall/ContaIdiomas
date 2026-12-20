@@ -157,12 +157,15 @@
     <value>ESENCIAL</value>
   </data>
   <data name="CmbClasificacion.Items1" xml:space="preserve">
-    <value>OPCIONAL</value>
+    <value>ESENCIAL</value>
   </data>
   <data name="CmbClasificacion.Items2" xml:space="preserve">
-    <value>DEUDA</value>
+    <value>OPCIONAL</value>
   </data>
   <data name="CmbClasificacion.Items3" xml:space="preserve">
+    <value>DEUDA</value>
+  </data>
+  <data name="CmbClasificacion.Items4" xml:space="preserve">
     <value>AHORRO</value>
   </data>
   <data name="CmbClasificacion.Location" type="System.Drawing.Point, System.Drawing">
@@ -635,5 +638,32 @@
   </data>
   <data name="&gt;&gt;$this.Type" xml:space="preserve">
     <value>System.Windows.Forms.Form, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="LblEliminando" xml:space="preserve">
+    <value>¡¡ ELIMINAR CONCEPTO CONTABLE !!</value>
+  </data>
+  <data name="EliminarConcepto" xml:space="preserve">
+    <value>¿Estás seguro de Eliminar el Concepto Contable</value>
+  </data>
+  <data name="EliminarConcepto2" xml:space="preserve">
+    <value>y todos sus Apuntes de Todos los Ejercicios?.</value>
+  </data>
+  <data name="EliminarConcepto3" xml:space="preserve">
+    <value>Registro Concepto Contable, Borrado !!</value>
+  </data>
+  <data name="EliminarConcepto4" xml:space="preserve">
+    <value>Error al Eliminar el Registro del Concepto Contable</value>
+  </data>
+  <data name="ToolTipDescripcion" xml:space="preserve">
+    <value>Descripción del Concepto</value>
+  </data>
+  <data name="ConceptoSistemaNoBorrar" xml:space="preserve">
+    <value>Concepto del Sistema, No se puede Eliminar</value>
+  </data>
+  <data name="Concepto_No_Editable" xml:space="preserve">
+    <value>Este Concepto No es Editable, pertenece al Sistema</value>
+  </data>
+  <data name="AdvertenciaBorradoCascada" xml:space="preserve">
+    <value>⚠️ ADVERTENCIA: Esta acción eliminará de forma irreversible todos los apuntes históricos, apuntes periódicos y presupuestos asociados a este concepto</value>
   </data>
 </root>

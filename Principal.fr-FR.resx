@@ -782,4 +782,7 @@ Pour en saisir davantage, vous pouvez passer
   <data name="OrdenadoPorDescripciónToolStripMenuItem.Text" xml:space="preserve">
     <value>Par description</value>
   </data>
+  <data name="AnálisisGastosToolStripMenuItem.Text" xml:space="preserve">
+    <value>Analyse des dépenses</value>
+  </data>
 </root>

@@ -782,4 +782,7 @@ alla versione Premium in qualsiasi momento.</value>
   <data name="OrdenadoPorDescripciónToolStripMenuItem.Text" xml:space="preserve">
     <value>Per descrizione</value>
   </data>
+  <data name="AnálisisGastosToolStripMenuItem.Text" xml:space="preserve">
+    <value>Analisi delle spese</value>
+  </data>
 </root>

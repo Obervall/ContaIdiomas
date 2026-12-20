@@ -14,7 +14,7 @@ Public Class ApuntesContables
     Public vRow, vRowSeguir, vCampo, vContador, vCantidadFilas, PrintLine, Contador, filaSelec As Integer
     Public fechaformatomin, fechaformatomax As Date
     Public x, y, z, filaInicio, colFecha, colConcepto, colImporte, idBanco, colSaldo As Integer
-    Public TL(29) As ToolTip
+    Public TL(30) As ToolTip
     Public rmse As New System.ComponentModel.ComponentResourceManager(Me.GetType())
     Private menuFiltro As New ContextMenuStrip()
     Private descripcionAFiltrar As String = ""
@@ -141,6 +141,8 @@ Public Class ApuntesContables
         TL(28).SetToolTip(Me.BtnImportarBanco, rmse.GetString("ToolTipImportarBanco"))
         TL(29) = New ToolTip
         TL(29).SetToolTip(Me.BtnManualBancarioPdf, rmse.GetString("ToolTipManualBancarioPdf"))
+        TL(30) = New ToolTip
+        TL(30).SetToolTip(Me.BtnAnalisis, rmse.GetString("ToolTipAnalisis"))
 
 
         ' Añade una línea por cada GroupBox donde tengas estos botones:
@@ -2248,6 +2250,10 @@ Public Class ApuntesContables
                 TraducirGridApuntesBD(Me.DgvApuntes)
             End If
         End If
+    End Sub
+
+	Private Sub BtnAnalisis_Click(sender As Object, e As EventArgs) Handles BtnAnalisis.Click
+        frmPrincipal.AnálisisGastosToolStripMenuItem.PerformClick()
     End Sub
 
     Private Sub BtnImportarBanco_Click(sender As Object, e As EventArgs) Handles BtnImportarBanco.Click

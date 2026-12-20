@@ -318,8 +318,8 @@ Public Class Principal
             ValorarToolStripMenuItem.Enabled = False
         End If
 
-        My.Settings.Version = "3.5.2"
-		My.Settings.Save()
+        My.Settings.Version = "3.5.3"
+        My.Settings.Save()
 
         ' *************** IMPORTANTE: MODO DEBUG vs RELEASE ***********************
         ' Mientras se MODIFICA el código, para que no busque en PCloud, hay que trabajar con DEBUG, no con RELEASE.
@@ -2672,18 +2672,20 @@ Public Class Principal
 
     Private Sub AnálisisGastosToolStripMenuItem_Click(sender As Object, e As EventArgs) Handles AnálisisGastosToolStripMenuItem.Click
         TsLabelFormulario.Text = If(resManager.GetString("AnalisisGastos"), "Analisis Gastos")
-        ' Comprobamos si existe un identificador asociado.
+
+        ' Comprobamos si ya está abierto; si no lo está, lo creamos
         If ((frmAnalisisGastos Is Nothing) OrElse (Not frmAnalisisGastos.IsHandleCreated)) Then
             frmAnalisisGastos = New AnalisisGastos
+            ActualizarTextosFormulario(frmAnalisisGastos)
+            frmAnalisisGastos.Show(Me) ' Pasar 'Me' lo mantiene siempre por delante de la ventana principal sin bloquearla
+        Else
+            ' Si ya estaba abierto en segundo plano, lo traemos al frente y lo refrescamos
+            If frmAnalisisGastos.WindowState = FormWindowState.Minimized Then
+                frmAnalisisGastos.WindowState = FormWindowState.Normal
+            End If
+            frmAnalisisGastos.BringToFront()
+            frmAnalisisGastos.ActualizarAnalisisCompleto()
         End If
-        ' 3. Forzar la traducción y el tamaño correcto antes de medir la ventana
-        ActualizarTextosFormulario(frmAnalisisGastos)
-        ' Llamamos al formulario de manera modal.
-        frmAnalisisGastos.ShowDialog()
-        'MessageBox.Show("Se ha cerrado el formulario.")
-        ' Destruimos el formulario.
-        frmAnalisisGastos.Dispose()
-        Me.TsLabelFormulario.Text = resManager.GetString("Usuario") & ": " & txtAvisoBdActiva.Trim() & " " & rmse.GetString("MsgEspera")
     End Sub
 
     Private Sub CambiarColorBarraMenu()

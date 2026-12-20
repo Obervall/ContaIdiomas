@@ -61,7 +61,7 @@ Public Class ConceptosContables
 
         ' 3. Ahora que ya tiene filas, seleccionamos de forma segura la primera
         CmbTipoConcepto.SelectedIndex = 0
-        CmbClasificacion.SelectedIndex = 0
+        CmbClasificacion.SelectedIndex = 1
 
         ' 4. Cargar los datos puros de la BD y traducirlos inmediatamente
         CargarYTraducirGridCompleto()
@@ -93,7 +93,15 @@ Public Class ConceptosContables
         If e.ColumnIndex = ObtenerIndiceColumnaGrid(DgvConceptos, "ClasificacionCON") AndAlso e.Value IsNot Nothing Then
             Select Case e.Value.ToString().Trim()
                 Case "1"
-                    e.Value = If(resManager.GetString("ClasificacionEsencial"), "Esencial").ToUpper()
+                    Dim idxTipo As Integer = ObtenerIndiceColumnaGrid(DgvConceptos, "TipoCON")
+                    Dim textoTipoFila As String = If(idxTipo >= 0 AndAlso DgvConceptos.Rows(e.RowIndex).Cells(idxTipo).Value IsNot Nothing, DgvConceptos.Rows(e.RowIndex).Cells(idxTipo).Value.ToString().Trim().ToUpper(), "")
+                    Dim textoIngresoResx As String = If(resManager.GetString("Tipo_Ingreso"), "INGRESO").Trim().ToUpper()
+
+                    If textoTipoFila = "INGRESO" OrElse textoTipoFila = textoIngresoResx Then
+                        e.Value = If(resManager.GetString("ClasificacionIncluir"), "Incluir").ToUpper()
+                    Else
+                        e.Value = If(resManager.GetString("ClasificacionEsencial"), "Esencial").ToUpper()
+                    End If
                     e.FormattingApplied = True
                 Case "2"
                     e.Value = If(resManager.GetString("ClasificacionOpcional"), "Opcional").ToUpper()
@@ -114,9 +122,6 @@ Public Class ConceptosContables
     Private Sub FiltrarYTraducirGrid()
         Dim tipoParaDB As String = ""
 
-        ' Limpiamos visualmente el combo de Tipo para que no confunda al usuario
-        'CmbClasificacion.SelectedIndex = -1
-
         Select Case CmbTipoConcepto.SelectedIndex
             Case 0 : tipoParaDB = "GASTO"
             Case 1 : tipoParaDB = "INGRESO"
@@ -136,10 +141,7 @@ Public Class ConceptosContables
         ' Como los índices del combo empiezan en 0 (Esencial=0, Opcional=1, Deuda=2, Ahorro=3)
         ' y en la BD los guardaste como 1, 2, 3 y 4, basta con sumar 1 al SelectedIndex:
         If CmbClasificacion.SelectedIndex < 0 Then Exit Sub
-        Dim naturalezaParaDB As Integer = CmbClasificacion.SelectedIndex + 1
-
-        ' Limpiamos visualmente el combo de Tipo para que no confunda al usuario
-        'CmbTipoConcepto.SelectedIndex = -1
+        Dim naturalezaParaDB As Integer = CmbClasificacion.SelectedIndex
 
         vtipoSql = "Select conceptos.TipoCON, conceptos.CodigoCON, conceptos.DescripcionCON, conceptos.ClasificacionCON, conceptos.NotasCON, conceptos.IdConceptoCON FROM conceptos " &
                    "WHERE conceptos.ClasificacionCON = " & naturalezaParaDB.ToString() & " " &

@@ -185,4 +185,7 @@ Poden ser Números (1, 2, 3, 4...) o Lletres
   <data name="SeleccionarClasificacion" xml:space="preserve">
     <value>Selecciona la classificació de l'element comptable</value>
   </data>
+  <data name="CmbClasificacion.Items4" xml:space="preserve">
+    <value>ESTALVIS</value>
+  </data>
 </root>
