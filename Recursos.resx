@@ -1273,4 +1273,10 @@ Puede hacerlo saliendo y volviendo a entrar al programa.</value>
   <data name="DelGasto" xml:space="preserve">
     <value>del gasto</value>
   </data>
+  <data name="ClasificacionGasto" xml:space="preserve">
+    <value>Clasificación</value>
+  </data>
+  <data name="Otros" xml:space="preserve">
+    <value>Otros</value>
+  </data>
 </root>

@@ -114,7 +114,7 @@ Public Class ConceptosContables
                     e.FormattingApplied = True
                 Case "0"
                     ' Para los Ingresos (0), dejamos la celda en blanco o con un guion limpio
-                    e.Value = "-"
+                    e.Value = If(resManager.GetString("SinAnalisis"), "Sin Análisis").ToUpper()
                     e.FormattingApplied = True
             End Select
         End If
@@ -138,8 +138,8 @@ Public Class ConceptosContables
     End Sub
 
     Private Sub FiltrarYTraducirGridClasificacion()
-        ' Como los índices del combo empiezan en 0 (Esencial=0, Opcional=1, Deuda=2, Ahorro=3)
-        ' y en la BD los guardaste como 1, 2, 3 y 4, basta con sumar 1 al SelectedIndex:
+        ' Como los índices del combo empiezan en 0 (Sin Análisis=0, Esencial=1, Opcional=2, Deuda=3, Ahorro=4)
+        ' y en la BD los guardaste como 0, 1, 2, 3 y 4, basta con sumar 1 al SelectedIndex:
         If CmbClasificacion.SelectedIndex < 0 Then Exit Sub
         Dim naturalezaParaDB As Integer = CmbClasificacion.SelectedIndex
 

@@ -1494,10 +1494,10 @@ Module Funciones
             combo.Items.Clear()
 
             If esIngreso Then
-                combo.Items.Add("-") ' Posición 0 -> Guarda 0 (Excluido del análisis)
+                combo.Items.Add(If(resManager.GetString("SinAnalisis"), "Sin Análisis").ToUpper())     ' Posición 0 -> Guarda 0
                 combo.Items.Add(If(resManager.GetString("ClasificacionIncluir"), "Incluir").ToUpper()) ' Posición 1 -> Guarda 1 (Computable)
             Else
-                combo.Items.Add("-") ' Posición 0 -> Guarda 0 (Excluido del análisis)
+                combo.Items.Add(If(resManager.GetString("SinAnalisis"), "Sin Análisis").ToUpper())       ' Posición 0 -> Guarda 0
                 combo.Items.Add(If(resManager.GetString("ClasificacionEsencial"), "Esencial").ToUpper()) ' Posición 1 -> Guarda 1
                 combo.Items.Add(If(resManager.GetString("ClasificacionOpcional"), "Opcional").ToUpper()) ' Posición 2 -> Guarda 2
                 combo.Items.Add(If(resManager.GetString("ClasificacionDeuda"), "Deuda").ToUpper())       ' Posición 3 -> Guarda 3

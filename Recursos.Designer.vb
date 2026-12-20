@@ -429,6 +429,15 @@ Friend Class Recursos
     End Property
     
     '''<summary>
+    '''  Busca una cadena traducida similar a Clasificación.
+    '''</summary>
+    Friend Shared ReadOnly Property ClasificacionGasto() As String
+        Get
+            Return ResourceManager.GetString("ClasificacionGasto", resourceCulture)
+        End Get
+    End Property
+    
+    '''<summary>
     '''  Busca una cadena traducida similar a OPCIONAL.
     '''</summary>
     Friend Shared ReadOnly Property ClasificacionOpcional() As String
@@ -2531,6 +2540,15 @@ Friend Class Recursos
     Friend Shared ReadOnly Property Origen() As String
         Get
             Return ResourceManager.GetString("Origen", resourceCulture)
+        End Get
+    End Property
+    
+    '''<summary>
+    '''  Busca una cadena traducida similar a Otros.
+    '''</summary>
+    Friend Shared ReadOnly Property Otros() As String
+        Get
+            Return ResourceManager.GetString("Otros", resourceCulture)
         End Get
     End Property
     

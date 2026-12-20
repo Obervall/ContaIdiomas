@@ -1273,4 +1273,10 @@ You can do this by exiting and re-entering the program.</value>
   <data name="DelGasto" xml:space="preserve">
     <value>of expenses</value>
   </data>
+  <data name="ClasificacionGasto" xml:space="preserve">
+    <value>Classification</value>
+  </data>
+  <data name="Otros" xml:space="preserve">
+    <value>Others</value>
+  </data>
 </root>
