@@ -1279,4 +1279,10 @@ Pots fer-ho sortint i tornant a entrar al programa.</value>
   <data name="Otros" xml:space="preserve">
     <value>Altres</value>
   </data>
+  <data name="SinAnalisis" xml:space="preserve">
+    <value>Sense anàlisi</value>
+  </data>
+  <data name="ClasificacionIncluir" xml:space="preserve">
+    <value>INCLOURE</value>
+  </data>
 </root>

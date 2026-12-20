@@ -1279,4 +1279,10 @@ Vous pouvez le faire en quittant et en rentrant dans le programme.</value>
   <data name="Otros" xml:space="preserve">
     <value>Autres</value>
   </data>
+  <data name="SinAnalisis" xml:space="preserve">
+    <value>Aucune analyse</value>
+  </data>
+  <data name="ClasificacionIncluir" xml:space="preserve">
+    <value>INCLURE</value>
+  </data>
 </root>
